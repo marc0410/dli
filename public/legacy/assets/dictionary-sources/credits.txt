@@ -1,0 +1,5 @@
+English-French FreeDict Dictionary, version 0.1.6. Copyright 1999–2017, contributors identified in the TEI file. GNU GPL v2 or later. https://freedict.org/
+
+WordNet 3.0, Princeton University. https://wordnet.princeton.edu/
+
+The site uses a derived English-French word list limited to the texts in the reader. The unmodified FreeDict TEI source is included in this folder.

@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  --dli-ink: #211e1e;
+  --dli-wine: #6b303b;
+  --dli-paper: #fcfaf7;
+  --dli-muted: #77716f;
+  --dli-line: #e7e0d8;
+}
+
+@theme inline {
+  --color-ink: var(--dli-ink);
+  --color-wine: var(--dli-wine);
+  --color-paper: var(--dli-paper);
+  --color-muted: var(--dli-muted);
+  --color-line: var(--dli-line);
+}
+
+html { scroll-behavior: smooth; background: var(--dli-paper); }
+body { min-height: 100vh; margin: 0; color: var(--dli-ink); background: var(--dli-paper); }
+::selection { color: white; background: var(--dli-wine); }
+.masthead nav a[aria-current="page"] { color: var(--dli-wine); box-shadow: inset 0 -2px var(--dli-wine); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
