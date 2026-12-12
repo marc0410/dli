@@ -1,0 +1,268 @@
+{
+  "method": "First 50000 characters after Gutenberg header; exact surface-token match plus conservative phrase candidates; no semantic or comprehension coverage inferred.",
+  "limitations": [
+    "Only literary genre tested; independent dialogues, general articles, professional texts and written conversations remain to be benchmarked.",
+    "Morphological variants are not exhaustive.",
+    "Candidate expressions may have another sense.",
+    "A matched word is not proof of learner comprehension."
+  ],
+  "samples": [
+    {
+      "book": "wuthering-heights",
+      "sampleCharacters": 50000,
+      "tokens": 8854,
+      "matchedSurfaceTokens": 422,
+      "multiwordCandidates": [
+        {
+          "unitId": "m0004",
+          "matched": "used to"
+        },
+        {
+          "unitId": "m0016",
+          "matched": "was about to"
+        },
+        {
+          "unitId": "m0029",
+          "matched": "bring up"
+        },
+        {
+          "unitId": "m0039",
+          "matched": "instead of"
+        },
+        {
+          "unitId": "m0046",
+          "matched": "look after"
+        },
+        {
+          "unitId": "m0048",
+          "matched": "at least"
+        },
+        {
+          "unitId": "m0082",
+          "matched": "as soon as"
+        },
+        {
+          "unitId": "m0084",
+          "matched": "of course"
+        },
+        {
+          "unitId": "m0085",
+          "matched": "No wonder"
+        },
+        {
+          "unitId": "m0088",
+          "matched": "so far"
+        },
+        {
+          "unitId": "m0092",
+          "matched": "In fact"
+        }
+      ],
+      "grammarComprehension": null
+    },
+    {
+      "book": "persuasion",
+      "sampleCharacters": 50000,
+      "tokens": 8777,
+      "matchedSurfaceTokens": 579,
+      "multiwordCandidates": [
+        {
+          "unitId": "m0004",
+          "matched": "use to"
+        },
+        {
+          "unitId": "m0028",
+          "matched": "given up"
+        },
+        {
+          "unitId": "m0039",
+          "matched": "Instead of"
+        },
+        {
+          "unitId": "m0047",
+          "matched": "looked\nup"
+        },
+        {
+          "unitId": "m0048",
+          "matched": "at least"
+        },
+        {
+          "unitId": "m0082",
+          "matched": "as soon as"
+        },
+        {
+          "unitId": "m0084",
+          "matched": "of course"
+        },
+        {
+          "unitId": "m0086",
+          "matched": "not at all"
+        },
+        {
+          "unitId": "m0087",
+          "matched": "after all"
+        },
+        {
+          "unitId": "m0088",
+          "matched": "so\nfar"
+        },
+        {
+          "unitId": "m0089",
+          "matched": "in\na way"
+        },
+        {
+          "unitId": "m0092",
+          "matched": "in fact"
+        }
+      ],
+      "grammarComprehension": null
+    },
+    {
+      "book": "jane-eyre",
+      "sampleCharacters": 50000,
+      "tokens": 9041,
+      "matchedSurfaceTokens": 445,
+      "multiwordCandidates": [
+        {
+          "unitId": "m0014",
+          "matched": "found it\nout"
+        },
+        {
+          "unitId": "m0029",
+          "matched": "brought up"
+        },
+        {
+          "unitId": "m0048",
+          "matched": "at least"
+        },
+        {
+          "unitId": "m0087",
+          "matched": "after all"
+        },
+        {
+          "unitId": "m0088",
+          "matched": "so far"
+        },
+        {
+          "unitId": "m0092",
+          "matched": "in fact"
+        }
+      ],
+      "grammarComprehension": null
+    },
+    {
+      "book": "the-age-of-innocence",
+      "sampleCharacters": 50000,
+      "tokens": 8732,
+      "matchedSurfaceTokens": 410,
+      "multiwordCandidates": [
+        {
+          "unitId": "m0004",
+          "matched": "used to"
+        },
+        {
+          "unitId": "m0020",
+          "matched": "was supposed to"
+        },
+        {
+          "unitId": "m0029",
+          "matched": "brought up"
+        },
+        {
+          "unitId": "m0030",
+          "matched": "looked forward to"
+        },
+        {
+          "unitId": "m0039",
+          "matched": "instead of"
+        },
+        {
+          "unitId": "m0048",
+          "matched": "at least"
+        },
+        {
+          "unitId": "m0082",
+          "matched": "As soon as"
+        },
+        {
+          "unitId": "m0084",
+          "matched": "of course"
+        },
+        {
+          "unitId": "m0087",
+          "matched": "After all"
+        },
+        {
+          "unitId": "m0088",
+          "matched": "So far"
+        },
+        {
+          "unitId": "m0091",
+          "matched": "as usual"
+        },
+        {
+          "unitId": "m0092",
+          "matched": "in fact"
+        }
+      ],
+      "grammarComprehension": null
+    },
+    {
+      "book": "the-great-gatsby",
+      "sampleCharacters": 50000,
+      "tokens": 9003,
+      "matchedSurfaceTokens": 408,
+      "multiwordCandidates": [
+        {
+          "unitId": "m0004",
+          "matched": "used to"
+        },
+        {
+          "unitId": "m0016",
+          "matched": "was about to"
+        },
+        {
+          "unitId": "m0028",
+          "matched": "give up"
+        },
+        {
+          "unitId": "m0036",
+          "matched": "I've been trying to"
+        },
+        {
+          "unitId": "m0039",
+          "matched": "Instead of"
+        },
+        {
+          "unitId": "m0046",
+          "matched": "look after"
+        },
+        {
+          "unitId": "m0047",
+          "matched": "looking up"
+        },
+        {
+          "unitId": "m0048",
+          "matched": "at least"
+        },
+        {
+          "unitId": "m0084",
+          "matched": "Of course"
+        },
+        {
+          "unitId": "m0087",
+          "matched": "after all"
+        },
+        {
+          "unitId": "m0089",
+          "matched": "in a way"
+        },
+        {
+          "unitId": "m0092",
+          "matched": "in fact"
+        }
+      ],
+      "grammarComprehension": null
+    }
+  ]
+}

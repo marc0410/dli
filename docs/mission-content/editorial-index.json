@@ -1,0 +1,836 @@
+{
+  "nextRank": 127,
+  "existing": [
+    {
+      "id": "m0001",
+      "rank": 1,
+      "canonical": "get",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0002",
+      "rank": 2,
+      "canonical": "figure out",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0003",
+      "rank": 3,
+      "canonical": "never mind",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0004",
+      "rank": 4,
+      "canonical": "used to",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0005",
+      "rank": 5,
+      "canonical": "make a decision",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0006",
+      "rank": 6,
+      "canonical": "a piece of cake",
+      "category": "Idiomes"
+    },
+    {
+      "id": "m0007",
+      "rank": 7,
+      "canonical": "although",
+      "category": "Connecteurs"
+    },
+    {
+      "id": "m0008",
+      "rank": 8,
+      "canonical": "since",
+      "category": "Prépositions et combinaisons"
+    },
+    {
+      "id": "m0009",
+      "rank": 9,
+      "canonical": "likely",
+      "category": "Adjectifs"
+    },
+    {
+      "id": "m0010",
+      "rank": 10,
+      "canonical": "already",
+      "category": "Adverbes"
+    },
+    {
+      "id": "m0011",
+      "rank": 11,
+      "canonical": "reason",
+      "category": "Noms"
+    },
+    {
+      "id": "m0012",
+      "rank": 12,
+      "canonical": "I'd",
+      "category": "Pronoms, auxiliaires, contractions"
+    },
+    {
+      "id": "m0013",
+      "rank": 13,
+      "canonical": "take",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0014",
+      "rank": 14,
+      "canonical": "find out",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0015",
+      "rank": 15,
+      "canonical": "it depends",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0016",
+      "rank": 16,
+      "canonical": "be about to",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0017",
+      "rank": 17,
+      "canonical": "keep",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0018",
+      "rank": 18,
+      "canonical": "end up",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0019",
+      "rank": 19,
+      "canonical": "even though",
+      "category": "Connecteurs"
+    },
+    {
+      "id": "m0020",
+      "rank": 20,
+      "canonical": "be supposed to",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0021",
+      "rank": 21,
+      "canonical": "make",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0022",
+      "rank": 22,
+      "canonical": "do",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0023",
+      "rank": 23,
+      "canonical": "have",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0024",
+      "rank": 24,
+      "canonical": "go",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0025",
+      "rank": 25,
+      "canonical": "mean",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0026",
+      "rank": 26,
+      "canonical": "seem",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0027",
+      "rank": 27,
+      "canonical": "let",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0028",
+      "rank": 28,
+      "canonical": "give up",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0029",
+      "rank": 29,
+      "canonical": "bring up",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0030",
+      "rank": 30,
+      "canonical": "look forward to",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0031",
+      "rank": 31,
+      "canonical": "run out of",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0032",
+      "rank": 32,
+      "canonical": "that's the thing",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0033",
+      "rank": 33,
+      "canonical": "as far as I know",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0034",
+      "rank": 34,
+      "canonical": "I wish I had",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0035",
+      "rank": 35,
+      "canonical": "I didn't mean to",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0036",
+      "rank": 36,
+      "canonical": "I've been trying to",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0037",
+      "rank": 37,
+      "canonical": "unless",
+      "category": "Connecteurs"
+    },
+    {
+      "id": "m0038",
+      "rank": 38,
+      "canonical": "despite",
+      "category": "Prépositions et combinaisons"
+    },
+    {
+      "id": "m0039",
+      "rank": 39,
+      "canonical": "instead of",
+      "category": "Prépositions et combinaisons"
+    },
+    {
+      "id": "m0040",
+      "rank": 40,
+      "canonical": "for",
+      "category": "Prépositions et combinaisons"
+    },
+    {
+      "id": "m0041",
+      "rank": 41,
+      "canonical": "be used to",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0042",
+      "rank": 42,
+      "canonical": "get used to",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0043",
+      "rank": 43,
+      "canonical": "stop doing",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0044",
+      "rank": 44,
+      "canonical": "stop to do",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0045",
+      "rank": 45,
+      "canonical": "look for",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0046",
+      "rank": 46,
+      "canonical": "look after",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0047",
+      "rank": 47,
+      "canonical": "look up",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0048",
+      "rank": 48,
+      "canonical": "at least",
+      "category": "Adverbes"
+    },
+    {
+      "id": "m0049",
+      "rank": 49,
+      "canonical": "make sense",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0050",
+      "rank": 50,
+      "canonical": "opportunity",
+      "category": "Noms"
+    },
+    {
+      "id": "m0051",
+      "rank": 51,
+      "canonical": "available",
+      "category": "Adjectifs"
+    },
+    {
+      "id": "m0052",
+      "rank": 52,
+      "canonical": "aware",
+      "category": "Adjectifs"
+    },
+    {
+      "id": "m0053",
+      "rank": 53,
+      "canonical": "careful",
+      "category": "Adjectifs"
+    },
+    {
+      "id": "m0054",
+      "rank": 54,
+      "canonical": "enough",
+      "category": "Adjectifs"
+    },
+    {
+      "id": "m0055",
+      "rank": 55,
+      "canonical": "whole",
+      "category": "Adjectifs"
+    },
+    {
+      "id": "m0056",
+      "rank": 56,
+      "canonical": "own",
+      "category": "Adjectifs"
+    },
+    {
+      "id": "m0057",
+      "rank": 57,
+      "canonical": "able",
+      "category": "Adjectifs"
+    },
+    {
+      "id": "m0058",
+      "rank": 58,
+      "canonical": "quiet",
+      "category": "Adjectifs"
+    },
+    {
+      "id": "m0059",
+      "rank": 59,
+      "canonical": "wrong",
+      "category": "Adjectifs"
+    },
+    {
+      "id": "m0060",
+      "rank": 60,
+      "canonical": "worth",
+      "category": "Adjectifs"
+    },
+    {
+      "id": "m0061",
+      "rank": 61,
+      "canonical": "message",
+      "category": "Noms"
+    },
+    {
+      "id": "m0062",
+      "rank": 62,
+      "canonical": "advice",
+      "category": "Noms"
+    },
+    {
+      "id": "m0063",
+      "rank": 63,
+      "canonical": "information",
+      "category": "Noms"
+    },
+    {
+      "id": "m0064",
+      "rank": 64,
+      "canonical": "issue",
+      "category": "Noms"
+    },
+    {
+      "id": "m0065",
+      "rank": 65,
+      "canonical": "change",
+      "category": "Noms"
+    },
+    {
+      "id": "m0066",
+      "rank": 66,
+      "canonical": "choice",
+      "category": "Noms"
+    },
+    {
+      "id": "m0067",
+      "rank": 67,
+      "canonical": "effort",
+      "category": "Noms"
+    },
+    {
+      "id": "m0068",
+      "rank": 68,
+      "canonical": "evidence",
+      "category": "Noms"
+    },
+    {
+      "id": "m0069",
+      "rank": 69,
+      "canonical": "purpose",
+      "category": "Noms"
+    },
+    {
+      "id": "m0070",
+      "rank": 70,
+      "canonical": "relationship",
+      "category": "Noms"
+    },
+    {
+      "id": "m0071",
+      "rank": 71,
+      "canonical": "still",
+      "category": "Adverbes"
+    },
+    {
+      "id": "m0072",
+      "rank": 72,
+      "canonical": "yet",
+      "category": "Adverbes"
+    },
+    {
+      "id": "m0073",
+      "rank": 73,
+      "canonical": "almost",
+      "category": "Adverbes"
+    },
+    {
+      "id": "m0074",
+      "rank": 74,
+      "canonical": "actually",
+      "category": "Adverbes"
+    },
+    {
+      "id": "m0075",
+      "rank": 75,
+      "canonical": "perhaps",
+      "category": "Adverbes"
+    },
+    {
+      "id": "m0076",
+      "rank": 76,
+      "canonical": "nearly",
+      "category": "Adverbes"
+    },
+    {
+      "id": "m0077",
+      "rank": 77,
+      "canonical": "rather",
+      "category": "Adverbes"
+    },
+    {
+      "id": "m0078",
+      "rank": 78,
+      "canonical": "however",
+      "category": "Connecteurs"
+    },
+    {
+      "id": "m0079",
+      "rank": 79,
+      "canonical": "therefore",
+      "category": "Connecteurs"
+    },
+    {
+      "id": "m0080",
+      "rank": 80,
+      "canonical": "otherwise",
+      "category": "Connecteurs"
+    },
+    {
+      "id": "m0081",
+      "rank": 81,
+      "canonical": "whereas",
+      "category": "Connecteurs"
+    },
+    {
+      "id": "m0082",
+      "rank": 82,
+      "canonical": "as soon as",
+      "category": "Connecteurs"
+    },
+    {
+      "id": "m0083",
+      "rank": 83,
+      "canonical": "by the way",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0084",
+      "rank": 84,
+      "canonical": "of course",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0085",
+      "rank": 85,
+      "canonical": "no wonder",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0086",
+      "rank": 86,
+      "canonical": "not at all",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0087",
+      "rank": 87,
+      "canonical": "after all",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0088",
+      "rank": 88,
+      "canonical": "so far",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0089",
+      "rank": 89,
+      "canonical": "in a way",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0090",
+      "rank": 90,
+      "canonical": "at the moment",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0091",
+      "rank": 91,
+      "canonical": "as usual",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0092",
+      "rank": 92,
+      "canonical": "in fact",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0093",
+      "rank": 93,
+      "canonical": "pay attention",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0094",
+      "rank": 94,
+      "canonical": "take a break",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0095",
+      "rank": 95,
+      "canonical": "make a mistake",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0096",
+      "rank": 96,
+      "canonical": "keep in touch",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0097",
+      "rank": 97,
+      "canonical": "catch a cold",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0098",
+      "rank": 98,
+      "canonical": "it's",
+      "category": "Pronoms, auxiliaires, contractions"
+    },
+    {
+      "id": "m0099",
+      "rank": 99,
+      "canonical": "they",
+      "category": "Pronoms, auxiliaires, contractions"
+    },
+    {
+      "id": "m0100",
+      "rank": 100,
+      "canonical": "suddenly",
+      "category": "Adverbes"
+    },
+    {
+      "id": "m0101",
+      "rank": 101,
+      "canonical": "receipt",
+      "category": "Noms"
+    },
+    {
+      "id": "m0102",
+      "rank": 102,
+      "canonical": "deadline",
+      "category": "Noms"
+    },
+    {
+      "id": "m0103",
+      "rank": 103,
+      "canonical": "drawer",
+      "category": "Noms"
+    },
+    {
+      "id": "m0104",
+      "rank": 104,
+      "canonical": "shelf",
+      "category": "Noms"
+    },
+    {
+      "id": "m0105",
+      "rank": 105,
+      "canonical": "appointment",
+      "category": "Noms"
+    },
+    {
+      "id": "m0106",
+      "rank": 106,
+      "canonical": "permission",
+      "category": "Noms"
+    },
+    {
+      "id": "m0107",
+      "rank": 107,
+      "canonical": "feature",
+      "category": "Noms"
+    },
+    {
+      "id": "m0108",
+      "rank": 108,
+      "canonical": "request",
+      "category": "Noms"
+    },
+    {
+      "id": "m0109",
+      "rank": 109,
+      "canonical": "reply",
+      "category": "Noms"
+    },
+    {
+      "id": "m0110",
+      "rank": 110,
+      "canonical": "knowledge",
+      "category": "Noms"
+    },
+    {
+      "id": "m0111",
+      "rank": 111,
+      "canonical": "behaviour",
+      "category": "Noms"
+    },
+    {
+      "id": "m0112",
+      "rank": 112,
+      "canonical": "progress",
+      "category": "Noms"
+    },
+    {
+      "id": "m0113",
+      "rank": 113,
+      "canonical": "background",
+      "category": "Noms"
+    },
+    {
+      "id": "m0114",
+      "rank": 114,
+      "canonical": "realize",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0115",
+      "rank": 115,
+      "canonical": "reliable",
+      "category": "Adjectifs"
+    },
+    {
+      "id": "m0116",
+      "rank": 116,
+      "canonical": "willing",
+      "category": "Adjectifs"
+    },
+    {
+      "id": "m0117",
+      "rank": 117,
+      "canonical": "accurate",
+      "category": "Adjectifs"
+    },
+    {
+      "id": "m0118",
+      "rank": 118,
+      "canonical": "brief",
+      "category": "Adjectifs"
+    },
+    {
+      "id": "m0119",
+      "rank": 119,
+      "canonical": "entire",
+      "category": "Adjectifs"
+    },
+    {
+      "id": "m0120",
+      "rank": 120,
+      "canonical": "former",
+      "category": "Adjectifs"
+    },
+    {
+      "id": "m0121",
+      "rank": 121,
+      "canonical": "latter",
+      "category": "Adjectifs"
+    },
+    {
+      "id": "m0122",
+      "rank": 122,
+      "canonical": "roughly",
+      "category": "Adverbes"
+    },
+    {
+      "id": "m0123",
+      "rank": 123,
+      "canonical": "hardly",
+      "category": "Adverbes"
+    },
+    {
+      "id": "m0124",
+      "rank": 124,
+      "canonical": "eventually",
+      "category": "Adverbes"
+    },
+    {
+      "id": "m0125",
+      "rank": 125,
+      "canonical": "currently",
+      "category": "Adverbes"
+    },
+    {
+      "id": "m0126",
+      "rank": 126,
+      "canonical": "previously",
+      "category": "Adverbes"
+    }
+  ],
+  "remainingQuotas": [
+    {
+      "category": "Verbes",
+      "to400": 39,
+      "to1000": 89,
+      "to2000": 189
+    },
+    {
+      "category": "Phrasal verbs",
+      "to400": 40,
+      "to1000": 90,
+      "to2000": 140
+    },
+    {
+      "category": "Expressions quotidiennes",
+      "to400": 46,
+      "to1000": 136,
+      "to2000": 236
+    },
+    {
+      "category": "Structures grammaticales",
+      "to400": 50,
+      "to1000": 110,
+      "to2000": 190
+    },
+    {
+      "category": "Collocations",
+      "to400": 23,
+      "to1000": 73,
+      "to2000": 143
+    },
+    {
+      "category": "Idiomes",
+      "to400": 19,
+      "to1000": 49,
+      "to2000": 99
+    },
+    {
+      "category": "Connecteurs",
+      "to400": 17,
+      "to1000": 42,
+      "to2000": 72
+    },
+    {
+      "category": "Prépositions et combinaisons",
+      "to400": 16,
+      "to1000": 36,
+      "to2000": 66
+    },
+    {
+      "category": "Adjectifs",
+      "to400": 7,
+      "to1000": 62,
+      "to2000": 162
+    },
+    {
+      "category": "Adverbes",
+      "to400": 5,
+      "to1000": 45,
+      "to2000": 105
+    },
+    {
+      "category": "Noms",
+      "to400": 0,
+      "to1000": 115,
+      "to2000": 425
+    },
+    {
+      "category": "Pronoms, auxiliaires, contractions",
+      "to400": 12,
+      "to1000": 27,
+      "to2000": 47
+    }
+  ],
+  "instructions": "Select and deduplicate canonical units against this index before writing examples. Read only the required existing unit when checking a possible semantic duplicate. Do not regenerate published batches."
+}

@@ -33,3 +33,22 @@ Puis ouvrir `http://localhost:3000`.
 Iconsax fournit les icônes React et les icônes insérées par les anciens gabarits DOM via son Web Component. Motion anime les transitions entre espaces. GSAP SplitText anime les titres et les révélations de lecture avec prise en charge de « réduire les animations ». Les animations d’entrée historiques en CSS ont été retirées. Tailwind sert aux composants partagés ; les règles détaillées de mise en page et de typographie des lecteurs restent dans `src/app/legacy.css`.
 
 Les moteurs historiques et leurs données ont quitté `public` et sont maintenant chargés comme modules TypeScript. Certaines vues utilisent encore des gabarits DOM historiques ; leurs types ne sont pas encore vérifiés strictement et leur conversion en composants React/TSX reste à faire.
+
+## Mission 2000
+
+Le nouvel espace `/mission` propose des sessions adaptatives, une bibliothèque, des révisions, des contrastes grammaticaux, des lectures décomposées et des évaluations indépendantes. Il conserve les espaces historiques. La progression reste locale dans IndexedDB, avec export/import et préparation hors ligne volontaire.
+
+**Le corpus de 2 000 unités est encore incomplet.** Les compteurs affichent uniquement le contenu réellement disponible. Consulter [le fonctionnement et les limites](docs/mission-implementation.md), [l’audit initial](docs/mission-audit.md) et [les effectifs générés](docs/mission-content/coverage.json).
+
+```bash
+npm ci
+npm run typecheck
+npm run lint
+npm test
+npm run content:validate
+npm run build
+npx playwright install chromium
+npm run test:e2e
+```
+
+Les tests navigateur utilisent un serveur de production sur le port 3100, sur ordinateur et mobile. Si Chromium est déjà installé, `PLAYWRIGHT_EXECUTABLE_PATH` permet de préciser son exécutable. Construire avant les tests navigateur. Le corpus et les données de progression ont des validations séparées : `content:import` concerne les lots éditoriaux, l’import dans l’interface concerne les sauvegardes de l’apprenant.

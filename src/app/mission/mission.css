@@ -1,0 +1,371 @@
+.mission-root {
+  --mission-paper: var(--paper);
+  --mission-ink: var(--ink);
+  --mission-muted: #655e59;
+  --mission-line: var(--line);
+  --mission-accent: var(--wine);
+  background: var(--mission-paper);
+  color: var(--mission-ink);
+  min-height: 85dvh;
+}
+.mission-dark {
+  --mission-paper: #242322;
+  --mission-ink: #f2e9df;
+  --mission-muted: #c2b8af;
+  --mission-line: #514b47;
+  --mission-accent: #e6a9b9;
+  --color-ink: #f2e9df;
+  --color-muted: #c2b8af;
+  --color-line: #514b47;
+  --color-wine: #963f57;
+  --color-paper: #242322;
+}
+.mission-shell {
+  max-width: 1160px;
+  margin: auto;
+  padding: 48px 28px 72px;
+  min-height: 60dvh;
+}
+.mission-nav {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--mission-line);
+  padding: 16px max(24px, calc((100vw - 1104px) / 2));
+  font-size: 14px;
+}
+.mission-nav a {
+  padding: 8px 0;
+  min-height: 40px;
+}
+.mission-nav a[aria-current] {
+  border-bottom: 2px solid var(--mission-accent);
+  color: var(--mission-accent);
+}
+.mission-head {
+  margin-bottom: 40px;
+}
+.mission-head h1 {
+  font-size: clamp(48px, 6vw, 76px);
+  margin: 12px 0 18px;
+  line-height: 0.98;
+}
+.mission-head p {
+  max-width: 65ch;
+}
+.mission-kicker {
+  color: var(--mission-accent);
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.mission-stack {
+  display: grid;
+  gap: 24px;
+}
+.mission-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.mission-muted {
+  color: var(--mission-muted);
+  font-size: 14px;
+}
+.mission-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  gap: 48px;
+}
+.mission-panel {
+  padding: 24px 0;
+  border-top: 1px solid var(--mission-line);
+}
+.mission-panel h2 {
+  font-size: 38px;
+  margin-bottom: 16px;
+}
+.mission-panel h3 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+.mission-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--mission-line);
+}
+.mission-row > div {
+  min-width: 0;
+}
+.mission-row p {
+  margin-top: 6px;
+}
+.mission-statistics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-block: 1px solid var(--mission-line);
+  margin: 28px 0;
+}
+.mission-statistics div {
+  padding: 20px 12px;
+}
+.mission-statistics strong {
+  display: block;
+  font: 40px var(--serif);
+}
+.mission-statistics span {
+  font-size: 13px;
+  color: var(--mission-muted);
+}
+.mission-timeline {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 7px;
+}
+.mission-timeline button {
+  min-height: 66px;
+  border: 1px solid var(--mission-line);
+  background: transparent;
+  font-size: 13px;
+}
+.mission-timeline button[aria-pressed="true"] {
+  border: 2px solid var(--mission-accent);
+}
+.mission-timeline small {
+  display: block;
+  font-size: 10px;
+}
+.mission-timeline .completed {
+  background: var(--mission-accent);
+  color: var(--mission-paper);
+}
+.mission-root label {
+  display: grid;
+  gap: 8px;
+  font-size: 14px;
+}
+.mission-root input:not([type="checkbox"]),
+.mission-root select,
+.mission-root textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--mission-line);
+  border-radius: 4px;
+  background: var(--mission-paper);
+  color: var(--mission-ink);
+}
+.mission-root textarea {
+  resize: vertical;
+  line-height: 1.6;
+}
+.mission-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.mission-root input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--mission-accent);
+}
+.mission-root label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.mission-root progress {
+  width: 100%;
+  height: 5px;
+  accent-color: var(--mission-accent);
+}
+.mission-root details {
+  border-top: 1px solid var(--mission-line);
+  padding-top: 16px;
+}
+.mission-root summary {
+  cursor: pointer;
+  min-height: 40px;
+  color: var(--mission-accent);
+}
+.mission-root a:not(.mission-nav a):hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.mission-root :focus-visible {
+  outline: 2px solid var(--mission-accent);
+  outline-offset: 4px;
+}
+.mission-root button:active {
+  transform: translateY(1px);
+}
+.mission-session {
+  max-width: 800px;
+  margin: auto;
+  min-height: 65dvh;
+}
+.mission-session:fullscreen {
+  background: var(--mission-paper);
+  padding: 32px;
+  overflow: auto;
+  max-width: none;
+}
+.mission-session:fullscreen > div {
+  max-width: 800px;
+  margin: auto;
+}
+.mission-sentence {
+  font-family: var(--serif);
+  font-size: var(--mission-font, 32px);
+  line-height: var(--mission-leading, 1.55);
+  letter-spacing: -0.01em;
+}
+.mission-prompt {
+  min-height: 160px;
+  display: grid;
+  align-content: center;
+  padding: 28px 0;
+}
+.mission-translation {
+  font-size: 17px;
+  color: var(--mission-muted);
+  line-height: 1.6;
+  min-height: 28px;
+}
+.mission-feedback {
+  min-height: 140px;
+  padding: 24px 0;
+  border-top: 1px solid var(--mission-line);
+}
+.mission-feedback p + p {
+  margin-top: 12px;
+}
+.mission-session-footer {
+  position: sticky;
+  bottom: 0;
+  background: var(--mission-paper);
+  border-top: 1px solid var(--mission-line);
+  padding: 16px 0;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.mission-prose {
+  line-height: 1.75;
+  max-width: 72ch;
+}
+.mission-prose p + p {
+  margin-top: 16px;
+}
+.mission-alert {
+  padding: 16px 28px;
+  border: 1px solid var(--mission-accent);
+}
+.mission-alert button {
+  text-decoration: underline;
+  padding: 8px;
+}
+.mission-save-status {
+  font-size: 12px;
+  color: var(--mission-muted);
+  text-align: center;
+  padding: 20px;
+}
+.mission-root mark {
+  background: transparent;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--mission-accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
+}
+.mission-root table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 14px;
+}
+.mission-root th,
+.mission-root td {
+  text-align: left;
+  padding: 12px 8px;
+  border-bottom: 1px solid var(--mission-line);
+}
+.mission-scroll {
+  overflow: auto;
+}
+.mission-note {
+  border-left: 2px solid var(--mission-accent);
+  padding: 12px 20px;
+}
+.mission-empty {
+  padding: 50px 0;
+}
+.mission-root [data-testid="answer"] {
+  font-family: var(--sans);
+}
+@media (max-width: 700px) {
+  .mission-shell {
+    padding: 28px 20px 48px;
+  }
+  .mission-split {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .mission-fields {
+    grid-template-columns: 1fr;
+  }
+  .mission-statistics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .mission-nav {
+    gap: 12px;
+    padding: 12px 20px;
+    font-size: 13px;
+  }
+  .mission-timeline {
+    gap: 4px;
+  }
+  .mission-timeline button {
+    min-height: 58px;
+  }
+  .mission-timeline small {
+    font-size: 9px;
+  }
+  .mission-row {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .mission-prompt {
+    min-height: 150px;
+  }
+  .mission-session:fullscreen {
+    padding: 20px;
+  }
+  .mission-root .mission-sentence {
+    font-size: min(var(--mission-font), 32px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mission-root * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+.mission-root[data-reduced-motion="true"] * {
+  animation: none !important;
+  transition: none !important;
+}
+
+/* Keep Mission button contrast despite the unlayered legacy form reset. */
+.mission-root button.bg-wine {
+  background: var(--mission-accent);
+  color: #fff;
+}
+.mission-root button.bg-white {
+  background: var(--mission-paper);
+  color: var(--mission-ink);
+}

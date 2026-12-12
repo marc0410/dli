@@ -3,6 +3,7 @@
 import { useEffect } from "react";
 import { motion, useReducedMotion } from "motion/react";
 import { AnimatedReadingSurface } from "@/components/animated-reading-surface";
+import { MissionReadingBridge } from "@/components/mission-reading-bridge";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteArea, SiteHeader } from "@/components/site-header";
 
@@ -55,7 +56,7 @@ export function LegacyPage({ area }: { area: SiteArea }) {
   return <motion.div className="min-h-screen" initial={reduceMotion ? false : { opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: reduceMotion ? 0 : 0.32, ease: "easeOut" }}>
     <SiteHeader area={area}/>
     <AnimatedReadingSurface id={mainId}><p className="loading px-6 py-20 text-center text-muted">Ouverture de l’espace…</p></AnimatedReadingSurface>
-    <SiteFooter title={config.footer}/>
+    <MissionReadingBridge mainId={mainId}/><SiteFooter title={config.footer}/>
     {area === "keats" || area === "fiction" ? <><dialog id="dialog" aria-labelledby="dialog-title"/><div id="lookup" className="lookup" hidden/><div id="toast" className="toast" role="status" aria-live="polite"/></> : null}
   </motion.div>;
 }

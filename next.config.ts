@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  async headers() { return [{ source: "/mission/sw.js", headers: [{ key: "Service-Worker-Allowed", value: "/mission" }, { key: "Cache-Control", value: "no-cache" }] }]; },
   async rewrites() {
     return [
       { source: "/index.html", destination: "/" },
