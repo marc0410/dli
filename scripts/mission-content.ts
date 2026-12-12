@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import { mkdirSync, readFileSync, writeFileSync, existsSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync, existsSync, readdirSync, unlinkSync } from "node:fs";
 import { units, examples } from "../src/features/mission/content/catalogue";
 import { passages } from "../src/features/mission/content/reading";
 import { normalize } from "../src/features/mission/engine/progress";
@@ -55,12 +55,36 @@ writeFileSync(
   ) + "\n",
 );
 if (!report.errors.length && process.argv.includes("--export")) {
-  writeFileSync("docs/mission-content/editorial-index.json", JSON.stringify({
-    nextRank: units.length + 1,
-    existing: units.map(({id, rank, canonical, category}) => ({id, rank, canonical, category})),
-    remainingQuotas: report.categories.map(c => ({category:c.category, to400:c.target400-units.filter(u=>u.rank<=400&&u.category===c.category).length, to1000:c.target1000-units.filter(u=>u.rank<=1000&&u.category===c.category).length, to2000:c.target2000-c.available})),
-    instructions: "Select and deduplicate canonical units against this index before writing examples. Read only the required existing unit when checking a possible semantic duplicate. Do not regenerate published batches."
-  }, null, 2) + "\n");
+  writeFileSync(
+    "docs/mission-content/editorial-index.json",
+    JSON.stringify(
+      {
+        nextRank: units.length + 1,
+        existing: units.map(({ id, rank, canonical, category }) => ({
+          id,
+          rank,
+          canonical,
+          category,
+        })),
+        remainingQuotas: report.categories.map((c) => ({
+          category: c.category,
+          to400:
+            c.target400 -
+            units.filter((u) => u.rank <= 400 && u.category === c.category)
+              .length,
+          to1000:
+            c.target1000 -
+            units.filter((u) => u.rank <= 1000 && u.category === c.category)
+              .length,
+          to2000: c.target2000 - c.available,
+        })),
+        instructions:
+          "Select and deduplicate canonical units against this index before writing examples. Read only the required existing unit when checking a possible semantic duplicate. Do not regenerate published batches.",
+      },
+      null,
+      2,
+    ) + "\n",
+  );
   mkdirSync("docs/mission-content/batches", { recursive: true });
   const checkpoint = [];
   for (let start = 0; start < units.length; start += 50) {
@@ -81,6 +105,11 @@ if (!report.errors.length && process.argv.includes("--export")) {
     if (!existsSync(path) || readFileSync(path, "utf8") !== body)
       writeFileSync(path, body);
     checkpoint.push({ path, sha256: hash, units: subset.length });
+  }
+  const activeBatchPaths = new Set(checkpoint.map(b => b.path));
+  for (const file of readdirSync("docs/mission-content/batches")) {
+    const path = `docs/mission-content/batches/${file}`;
+    if (/^\d{4}-\d{4}\.json$/.test(file) && !activeBatchPaths.has(path)) unlinkSync(path);
   }
   writeFileSync(
     "docs/mission-content/checkpoint.json",

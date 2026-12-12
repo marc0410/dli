@@ -1,4 +1,7 @@
 import { senseRules } from "./polysemy";
+import { batch0201 } from "./batch-0201";
+import { batch0177 } from "./batch-0177";
+import { batch0127 } from "./batch-0127";
 import { batch0101 } from "./batch-0101";
 import { batch0051 } from "./batch-0051";
 import { additional } from "./additional";
@@ -294,6 +297,9 @@ rows.push(
   ...(additional as Row[]),
   ...(batch0051 as Row[]),
   ...(batch0101 as Row[]),
+  ...(batch0127 as Row[]),
+  ...(batch0177 as Row[]),
+  ...(batch0201 as Row[]),
 );
 
 export const units: Unit[] = rows.map((r, i) => ({
@@ -328,17 +334,24 @@ export const units: Unit[] = rows.map((r, i) => ({
   reviewed: false,
   ...(r[1] === "Phrasal verbs"
     ? {
-        separability:
-          r[0] === "end up"
-            ? ("intransitive" as const)
-            : [
-                  "look forward to",
-                  "run out of",
-                  "look for",
-                  "look after",
-                ].includes(r[0])
-              ? ("inseparable" as const)
-              : ("separable" as const),
+        separability: [
+          "end up",
+          "carry on",
+          "go on",
+          "come back",
+          "go away",
+          "get up",
+          "break down",
+        ].includes(r[0])
+          ? ("intransitive" as const)
+          : [
+                "look forward to",
+                "run out of",
+                "look for",
+                "look after",
+              ].includes(r[0])
+            ? ("inseparable" as const)
+            : ("separable" as const),
       }
     : {}),
 }));
@@ -353,14 +366,7 @@ export const examples: Example[] = rows.flatMap((r, i) =>
       en,
       fr,
       target,
-      context: [
-        "quotidien",
-        "relations",
-        "travail",
-        "récit",
-        "études",
-        "émotions",
-      ][j],
+      context: `Lecture guidée · cycle ${Math.floor(j / 2) + 1}`,
       recycledUnitIds: [],
       difficulty: Math.floor(j / 2) + 1,
       version: 1,
@@ -392,12 +398,29 @@ for (const group of [
   ["m0043", "m0044"],
   ["m0045", "m0046", "m0047"],
   ["m0021", "m0022"],
+  ["m0201", "m0202"],
+  ["m0203", "m0204"],
+  ["m0205", "m0206"],
+  ["m0214", "m0215"],
+  ["m0216", "m0217"],
+  ["m0226", "m0227"],
+  ["m0233", "m0234"],
+  ["m0235", "m0236", "m0237"],
+  ["m0241", "m0242", "m0243"],
+  ["m0244", "m0245"],
+  ["m0248", "m0249"],
 ])
   for (const id of group) {
     const u = units.find((u) => u.id === id);
     if (u) u.related = group.filter((x) => x !== id);
   }
 const recycled: Record<string, string[]> = {
+  "m0201-c3-1": ["m0007"],
+  "m0202-c3-2": ["m0082"],
+  "m0211-c3-1": ["m0171"],
+  "m0213-c3-1": ["m0102"],
+  "m0218-c3-1": ["m0007"],
+  "m0221-c3-1": ["m0007"],
   "m0033-c2-1": ["m0008"],
   "m0042-c2-2": ["m0013"],
   "m0046-c3-2": ["m0007"],
@@ -411,6 +434,17 @@ for (const [id, prerequisites] of Object.entries({
   m0041: ["m0004"],
   m0042: ["m0041"],
   m0044: ["m0043"],
+  m0203: ["m0139"],
+  m0204: ["m0013"],
+  m0206: ["m0139"],
+  m0211: ["m0149"],
+  m0213: ["m0139"],
+  m0215: ["m0024"],
+  m0216: ["m0131"],
+  m0217: ["m0024"],
+  m0219: ["m0001"],
+  m0228: ["m0136"],
+  m0238: ["m0019"],
 })) {
   units.find((u) => u.id === id)!.prerequisites = prerequisites;
 }
@@ -419,3 +453,37 @@ for (const [id, prerequisites] of Object.entries({
 import imported from "./imported.json";
 units.push(...(imported.units as Unit[]));
 examples.push(...(imported.examples as Example[]));
+
+const irregularForms: Record<string, string> = {
+  be: "be–was/were–been",
+  get: "get–got–got/gotten",
+  take: "take–took–taken",
+  keep: "keep–kept–kept",
+  make: "make–made–made",
+  do: "do–did–done",
+  have: "have–had–had",
+  go: "go–went–gone",
+  mean: "mean–meant–meant",
+  let: "let–let–let",
+  know: "know–knew–known",
+  think: "think–thought–thought",
+  see: "see–saw–seen",
+  come: "come–came–come",
+  feel: "feel–felt–felt",
+  say: "say–said–said",
+  tell: "tell–told–told",
+  leave: "leave–left–left",
+  put: "put–put–put",
+  bring: "bring–brought–brought",
+  find: "find–found–found",
+  read: "read–read–read",
+  write: "write–wrote–written",
+  forget: "forget–forgot–forgotten",
+  understand: "understand–understood–understood",
+  choose: "choose–chose–chosen",
+  send: "send–sent–sent",
+  become: "become–became–become",
+};
+for (const unit of units)
+  if (unit.category === "Verbes" && irregularForms[unit.canonical])
+    unit.irregular = irregularForms[unit.canonical];

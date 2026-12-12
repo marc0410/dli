@@ -362,7 +362,7 @@
 
 /* Keep Mission button contrast despite the unlayered legacy form reset. */
 .mission-root button.bg-wine {
-  background: var(--mission-accent);
+  background: var(--dli-wine);
   color: #fff;
 }
 .mission-root button.bg-white {

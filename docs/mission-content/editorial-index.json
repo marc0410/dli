@@ -1,5 +1,5 @@
 {
-  "nextRank": 127,
+  "nextRank": 251,
   "existing": [
     {
       "id": "m0001",
@@ -756,26 +756,770 @@
       "rank": 126,
       "canonical": "previously",
       "category": "Adverbes"
+    },
+    {
+      "id": "m0127",
+      "rank": 127,
+      "canonical": "be",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0128",
+      "rank": 128,
+      "canonical": "know",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0129",
+      "rank": 129,
+      "canonical": "think",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0130",
+      "rank": 130,
+      "canonical": "see",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0131",
+      "rank": 131,
+      "canonical": "come",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0132",
+      "rank": 132,
+      "canonical": "want",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0133",
+      "rank": 133,
+      "canonical": "need",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0134",
+      "rank": 134,
+      "canonical": "feel",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0135",
+      "rank": 135,
+      "canonical": "say",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0136",
+      "rank": 136,
+      "canonical": "tell",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0137",
+      "rank": 137,
+      "canonical": "ask",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0138",
+      "rank": 138,
+      "canonical": "leave",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0139",
+      "rank": 139,
+      "canonical": "put",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0140",
+      "rank": 140,
+      "canonical": "bring",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0141",
+      "rank": 141,
+      "canonical": "find",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0142",
+      "rank": 142,
+      "canonical": "work",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0143",
+      "rank": 143,
+      "canonical": "try",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0144",
+      "rank": 144,
+      "canonical": "use",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0145",
+      "rank": 145,
+      "canonical": "help",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0146",
+      "rank": 146,
+      "canonical": "call",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0147",
+      "rank": 147,
+      "canonical": "wait",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0148",
+      "rank": 148,
+      "canonical": "read",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0149",
+      "rank": 149,
+      "canonical": "write",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0150",
+      "rank": 150,
+      "canonical": "remember",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0151",
+      "rank": 151,
+      "canonical": "forget",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0152",
+      "rank": 152,
+      "canonical": "understand",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0153",
+      "rank": 153,
+      "canonical": "believe",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0154",
+      "rank": 154,
+      "canonical": "expect",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0155",
+      "rank": 155,
+      "canonical": "hope",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0156",
+      "rank": 156,
+      "canonical": "decide",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0157",
+      "rank": 157,
+      "canonical": "choose",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0158",
+      "rank": 158,
+      "canonical": "allow",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0159",
+      "rank": 159,
+      "canonical": "offer",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0160",
+      "rank": 160,
+      "canonical": "send",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0161",
+      "rank": 161,
+      "canonical": "receive",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0162",
+      "rank": 162,
+      "canonical": "happen",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0163",
+      "rank": 163,
+      "canonical": "become",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0164",
+      "rank": 164,
+      "canonical": "remain",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0165",
+      "rank": 165,
+      "canonical": "appear",
+      "category": "Verbes"
+    },
+    {
+      "id": "m0166",
+      "rank": 166,
+      "canonical": "sounds good",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0167",
+      "rank": 167,
+      "canonical": "fair enough",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0168",
+      "rank": 168,
+      "canonical": "that makes two of us",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0169",
+      "rank": 169,
+      "canonical": "take your time",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0170",
+      "rank": 170,
+      "canonical": "it's up to you",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0171",
+      "rank": 171,
+      "canonical": "just in case",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0172",
+      "rank": 172,
+      "canonical": "as you wish",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0173",
+      "rank": 173,
+      "canonical": "no problem",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0174",
+      "rank": 174,
+      "canonical": "to be honest",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0175",
+      "rank": 175,
+      "canonical": "if you like",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0176",
+      "rank": 176,
+      "canonical": "in other words",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0177",
+      "rank": 177,
+      "canonical": "I",
+      "category": "Pronoms, auxiliaires, contractions"
+    },
+    {
+      "id": "m0178",
+      "rank": 178,
+      "canonical": "you",
+      "category": "Pronoms, auxiliaires, contractions"
+    },
+    {
+      "id": "m0179",
+      "rank": 179,
+      "canonical": "he",
+      "category": "Pronoms, auxiliaires, contractions"
+    },
+    {
+      "id": "m0180",
+      "rank": 180,
+      "canonical": "she",
+      "category": "Pronoms, auxiliaires, contractions"
+    },
+    {
+      "id": "m0181",
+      "rank": 181,
+      "canonical": "it",
+      "category": "Pronoms, auxiliaires, contractions"
+    },
+    {
+      "id": "m0182",
+      "rank": 182,
+      "canonical": "we",
+      "category": "Pronoms, auxiliaires, contractions"
+    },
+    {
+      "id": "m0183",
+      "rank": 183,
+      "canonical": "I'm",
+      "category": "Pronoms, auxiliaires, contractions"
+    },
+    {
+      "id": "m0184",
+      "rank": 184,
+      "canonical": "you're",
+      "category": "Pronoms, auxiliaires, contractions"
+    },
+    {
+      "id": "m0185",
+      "rank": 185,
+      "canonical": "we're",
+      "category": "Pronoms, auxiliaires, contractions"
+    },
+    {
+      "id": "m0186",
+      "rank": 186,
+      "canonical": "don't",
+      "category": "Pronoms, auxiliaires, contractions"
+    },
+    {
+      "id": "m0187",
+      "rank": 187,
+      "canonical": "can't",
+      "category": "Pronoms, auxiliaires, contractions"
+    },
+    {
+      "id": "m0188",
+      "rank": 188,
+      "canonical": "won't",
+      "category": "Pronoms, auxiliaires, contractions"
+    },
+    {
+      "id": "m0189",
+      "rank": 189,
+      "canonical": "often",
+      "category": "Adverbes"
+    },
+    {
+      "id": "m0190",
+      "rank": 190,
+      "canonical": "usually",
+      "category": "Adverbes"
+    },
+    {
+      "id": "m0191",
+      "rank": 191,
+      "canonical": "always",
+      "category": "Adverbes"
+    },
+    {
+      "id": "m0192",
+      "rank": 192,
+      "canonical": "never",
+      "category": "Adverbes"
+    },
+    {
+      "id": "m0193",
+      "rank": 193,
+      "canonical": "soon",
+      "category": "Adverbes"
+    },
+    {
+      "id": "m0194",
+      "rank": 194,
+      "canonical": "important",
+      "category": "Adjectifs"
+    },
+    {
+      "id": "m0195",
+      "rank": 195,
+      "canonical": "different",
+      "category": "Adjectifs"
+    },
+    {
+      "id": "m0196",
+      "rank": 196,
+      "canonical": "same",
+      "category": "Adjectifs"
+    },
+    {
+      "id": "m0197",
+      "rank": 197,
+      "canonical": "easy",
+      "category": "Adjectifs"
+    },
+    {
+      "id": "m0198",
+      "rank": 198,
+      "canonical": "difficult",
+      "category": "Adjectifs"
+    },
+    {
+      "id": "m0199",
+      "rank": 199,
+      "canonical": "possible",
+      "category": "Adjectifs"
+    },
+    {
+      "id": "m0200",
+      "rank": 200,
+      "canonical": "necessary",
+      "category": "Adjectifs"
+    },
+    {
+      "id": "m0201",
+      "rank": 201,
+      "canonical": "turn on",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0202",
+      "rank": 202,
+      "canonical": "turn off",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0203",
+      "rank": 203,
+      "canonical": "put on",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0204",
+      "rank": 204,
+      "canonical": "take off",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0205",
+      "rank": 205,
+      "canonical": "pick up",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0206",
+      "rank": 206,
+      "canonical": "put down",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0207",
+      "rank": 207,
+      "canonical": "fill in",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0208",
+      "rank": 208,
+      "canonical": "hand in",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0209",
+      "rank": 209,
+      "canonical": "give back",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0210",
+      "rank": 210,
+      "canonical": "call back",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0211",
+      "rank": 211,
+      "canonical": "write down",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0212",
+      "rank": 212,
+      "canonical": "throw away",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0213",
+      "rank": 213,
+      "canonical": "put off",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0214",
+      "rank": 214,
+      "canonical": "carry on",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0215",
+      "rank": 215,
+      "canonical": "go on",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0216",
+      "rank": 216,
+      "canonical": "come back",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0217",
+      "rank": 217,
+      "canonical": "go away",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0218",
+      "rank": 218,
+      "canonical": "wake up",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0219",
+      "rank": 219,
+      "canonical": "get up",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0220",
+      "rank": 220,
+      "canonical": "break down",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0221",
+      "rank": 221,
+      "canonical": "take care of",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0222",
+      "rank": 222,
+      "canonical": "pay a visit",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0223",
+      "rank": 223,
+      "canonical": "have a look",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0224",
+      "rank": 224,
+      "canonical": "do your best",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0225",
+      "rank": 225,
+      "canonical": "make an effort",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0226",
+      "rank": 226,
+      "canonical": "save time",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0227",
+      "rank": 227,
+      "canonical": "waste time",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0228",
+      "rank": 228,
+      "canonical": "tell the truth",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0229",
+      "rank": 229,
+      "canonical": "keep a promise",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0230",
+      "rank": 230,
+      "canonical": "take part in",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0231",
+      "rank": 231,
+      "canonical": "because",
+      "category": "Connecteurs"
+    },
+    {
+      "id": "m0232",
+      "rank": 232,
+      "canonical": "so",
+      "category": "Connecteurs"
+    },
+    {
+      "id": "m0233",
+      "rank": 233,
+      "canonical": "while",
+      "category": "Connecteurs"
+    },
+    {
+      "id": "m0234",
+      "rank": 234,
+      "canonical": "when",
+      "category": "Connecteurs"
+    },
+    {
+      "id": "m0235",
+      "rank": 235,
+      "canonical": "before",
+      "category": "Connecteurs"
+    },
+    {
+      "id": "m0236",
+      "rank": 236,
+      "canonical": "after",
+      "category": "Connecteurs"
+    },
+    {
+      "id": "m0237",
+      "rank": 237,
+      "canonical": "until",
+      "category": "Connecteurs"
+    },
+    {
+      "id": "m0238",
+      "rank": 238,
+      "canonical": "even if",
+      "category": "Connecteurs"
+    },
+    {
+      "id": "m0239",
+      "rank": 239,
+      "canonical": "as long as",
+      "category": "Connecteurs"
+    },
+    {
+      "id": "m0240",
+      "rank": 240,
+      "canonical": "in addition",
+      "category": "Connecteurs"
+    },
+    {
+      "id": "m0241",
+      "rank": 241,
+      "canonical": "at",
+      "category": "Prépositions et combinaisons"
+    },
+    {
+      "id": "m0242",
+      "rank": 242,
+      "canonical": "in",
+      "category": "Prépositions et combinaisons"
+    },
+    {
+      "id": "m0243",
+      "rank": 243,
+      "canonical": "on",
+      "category": "Prépositions et combinaisons"
+    },
+    {
+      "id": "m0244",
+      "rank": 244,
+      "canonical": "to",
+      "category": "Prépositions et combinaisons"
+    },
+    {
+      "id": "m0245",
+      "rank": 245,
+      "canonical": "from",
+      "category": "Prépositions et combinaisons"
+    },
+    {
+      "id": "m0246",
+      "rank": 246,
+      "canonical": "with",
+      "category": "Prépositions et combinaisons"
+    },
+    {
+      "id": "m0247",
+      "rank": 247,
+      "canonical": "without",
+      "category": "Prépositions et combinaisons"
+    },
+    {
+      "id": "m0248",
+      "rank": 248,
+      "canonical": "between",
+      "category": "Prépositions et combinaisons"
+    },
+    {
+      "id": "m0249",
+      "rank": 249,
+      "canonical": "among",
+      "category": "Prépositions et combinaisons"
+    },
+    {
+      "id": "m0250",
+      "rank": 250,
+      "canonical": "through",
+      "category": "Prépositions et combinaisons"
     }
   ],
   "remainingQuotas": [
     {
       "category": "Verbes",
-      "to400": 39,
-      "to1000": 89,
-      "to2000": 189
+      "to400": 0,
+      "to1000": 50,
+      "to2000": 150
     },
     {
       "category": "Phrasal verbs",
-      "to400": 40,
-      "to1000": 90,
-      "to2000": 140
+      "to400": 20,
+      "to1000": 70,
+      "to2000": 120
     },
     {
       "category": "Expressions quotidiennes",
-      "to400": 46,
-      "to1000": 136,
-      "to2000": 236
+      "to400": 35,
+      "to1000": 125,
+      "to2000": 225
     },
     {
       "category": "Structures grammaticales",
@@ -785,9 +1529,9 @@
     },
     {
       "category": "Collocations",
-      "to400": 23,
-      "to1000": 73,
-      "to2000": 143
+      "to400": 13,
+      "to1000": 63,
+      "to2000": 133
     },
     {
       "category": "Idiomes",
@@ -797,27 +1541,27 @@
     },
     {
       "category": "Connecteurs",
-      "to400": 17,
-      "to1000": 42,
-      "to2000": 72
+      "to400": 7,
+      "to1000": 32,
+      "to2000": 62
     },
     {
       "category": "Prépositions et combinaisons",
-      "to400": 16,
-      "to1000": 36,
-      "to2000": 66
+      "to400": 6,
+      "to1000": 26,
+      "to2000": 56
     },
     {
       "category": "Adjectifs",
-      "to400": 7,
-      "to1000": 62,
-      "to2000": 162
+      "to400": 0,
+      "to1000": 55,
+      "to2000": 155
     },
     {
       "category": "Adverbes",
-      "to400": 5,
-      "to1000": 45,
-      "to2000": 105
+      "to400": 0,
+      "to1000": 40,
+      "to2000": 100
     },
     {
       "category": "Noms",
@@ -827,9 +1571,9 @@
     },
     {
       "category": "Pronoms, auxiliaires, contractions",
-      "to400": 12,
-      "to1000": 27,
-      "to2000": 47
+      "to400": 0,
+      "to1000": 15,
+      "to2000": 35
     }
   ],
   "instructions": "Select and deduplicate canonical units against this index before writing examples. Read only the required existing unit when checking a possible semantic duplicate. Do not regenerate published batches."

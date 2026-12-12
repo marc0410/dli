@@ -1597,7 +1597,7 @@
       "en": "Is this seat available?",
       "fr": "Cette place est-elle libre ?",
       "target": "available",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -1610,7 +1610,7 @@
       "en": "I am available tomorrow morning.",
       "fr": "Je suis disponible demain matin.",
       "target": "available",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -1623,7 +1623,7 @@
       "en": "The report is available on our website.",
       "fr": "Le rapport est disponible sur notre site.",
       "target": "available",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -1636,7 +1636,7 @@
       "en": "There are no rooms available tonight.",
       "fr": "Il n’y a aucune chambre disponible ce soir.",
       "target": "available",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -1649,7 +1649,7 @@
       "en": "She used the information available at the time.",
       "fr": "Elle a utilisé les informations disponibles à ce moment-là.",
       "target": "available",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -1662,7 +1662,7 @@
       "en": "We can meet on Thursday if you are available.",
       "fr": "Nous pouvons nous voir jeudi si tu es disponible.",
       "target": "available",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -1675,7 +1675,7 @@
       "en": "I was not aware of the problem.",
       "fr": "Je n’étais pas au courant du problème.",
       "target": "aware",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -1688,7 +1688,7 @@
       "en": "Are you aware that the shop is closed?",
       "fr": "Sais-tu que le magasin est fermé ?",
       "target": "aware",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -1701,7 +1701,7 @@
       "en": "She is aware of the risks.",
       "fr": "Elle est consciente des risques.",
       "target": "aware",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -1714,7 +1714,7 @@
       "en": "We became aware of a strange noise.",
       "fr": "Nous avons pris conscience d’un bruit étrange.",
       "target": "aware",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -1727,7 +1727,7 @@
       "en": "He was aware that his words could hurt her.",
       "fr": "Il savait que ses paroles pouvaient la blesser.",
       "target": "aware",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -1740,7 +1740,7 @@
       "en": "Make sure everyone is aware of the new date.",
       "fr": "Assure-toi que tout le monde connaît la nouvelle date.",
       "target": "aware",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -1753,7 +1753,7 @@
       "en": "Be careful with that glass.",
       "fr": "Fais attention à ce verre.",
       "target": "careful",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -1766,7 +1766,7 @@
       "en": "She is a careful driver.",
       "fr": "Elle conduit prudemment.",
       "target": "careful",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -1779,7 +1779,7 @@
       "en": "A careful reader will notice the difference.",
       "fr": "Un lecteur attentif remarquera la différence.",
       "target": "careful",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -1792,7 +1792,7 @@
       "en": "He was careful to lock the door.",
       "fr": "Il a pris soin de fermer la porte à clé.",
       "target": "careful",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -1805,7 +1805,7 @@
       "en": "We need to be careful about what we promise.",
       "fr": "Nous devons faire attention à ce que nous promettons.",
       "target": "careful",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -1818,7 +1818,7 @@
       "en": "After a careful search, they found the missing page.",
       "fr": "Après une recherche minutieuse, ils ont trouvé la page manquante.",
       "target": "careful",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -1831,7 +1831,7 @@
       "en": "We have enough bread for everyone.",
       "fr": "Nous avons assez de pain pour tout le monde.",
       "target": "enough",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -1844,7 +1844,7 @@
       "en": "Is there enough water in the bottle?",
       "fr": "Y a-t-il assez d’eau dans la bouteille ?",
       "target": "enough",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -1857,7 +1857,7 @@
       "en": "She did not have enough time to finish.",
       "fr": "Elle n’a pas eu assez de temps pour terminer.",
       "target": "enough",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -1870,7 +1870,7 @@
       "en": "There are enough chairs in the other room.",
       "fr": "Il y a assez de chaises dans l’autre pièce.",
       "target": "enough",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -1883,7 +1883,7 @@
       "en": "I saved enough money to pay for the course.",
       "fr": "J’ai économisé assez d’argent pour payer la formation.",
       "target": "enough",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -1896,7 +1896,7 @@
       "en": "We cannot decide without enough information.",
       "fr": "Nous ne pouvons pas décider sans assez d’informations.",
       "target": "enough",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -1909,7 +1909,7 @@
       "en": "I read the whole letter.",
       "fr": "J’ai lu toute la lettre.",
       "target": "whole",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -1922,7 +1922,7 @@
       "en": "The whole family came to dinner.",
       "fr": "Toute la famille est venue dîner.",
       "target": "whole",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -1935,7 +1935,7 @@
       "en": "We spent the whole morning in the garden.",
       "fr": "Nous avons passé toute la matinée dans le jardin.",
       "target": "whole",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -1948,7 +1948,7 @@
       "en": "She wanted to hear the whole story.",
       "fr": "Elle voulait entendre toute l’histoire.",
       "target": "whole",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -1961,7 +1961,7 @@
       "en": "A single mistake changed the whole plan.",
       "fr": "Une seule erreur a changé tout le projet.",
       "target": "whole",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -1974,7 +1974,7 @@
       "en": "He stayed awake for the whole journey.",
       "fr": "Il est resté éveillé pendant tout le trajet.",
       "target": "whole",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -1987,7 +1987,7 @@
       "en": "I have my own room.",
       "fr": "J’ai ma propre chambre.",
       "target": "own",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2000,7 +2000,7 @@
       "en": "Bring your own cup.",
       "fr": "Apporte ta propre tasse.",
       "target": "own",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2013,7 +2013,7 @@
       "en": "She wants to start her own business.",
       "fr": "Elle veut créer sa propre entreprise.",
       "target": "own",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2026,7 +2026,7 @@
       "en": "We each wrote our own version of the story.",
       "fr": "Nous avons chacun écrit notre propre version de l’histoire.",
       "target": "own",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2039,7 +2039,7 @@
       "en": "He made the decision for his own reasons.",
       "fr": "Il a pris cette décision pour des raisons qui lui sont propres.",
       "target": "own",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -2052,7 +2052,7 @@
       "en": "They grow their own vegetables behind the house.",
       "fr": "Ils cultivent leurs propres légumes derrière la maison.",
       "target": "own",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -2065,7 +2065,7 @@
       "en": "I am able to read this without help.",
       "fr": "Je suis capable de lire ceci sans aide.",
       "target": "able",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2078,7 +2078,7 @@
       "en": "Will you be able to come?",
       "fr": "Pourras-tu venir ?",
       "target": "able",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2091,7 +2091,7 @@
       "en": "She was able to open the window.",
       "fr": "Elle a réussi à ouvrir la fenêtre.",
       "target": "able",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2104,7 +2104,7 @@
       "en": "We have not been able to contact him.",
       "fr": "Nous n’avons pas pu le joindre.",
       "target": "able",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2117,7 +2117,7 @@
       "en": "With more time, they would be able to finish.",
       "fr": "Avec plus de temps, ils pourraient terminer.",
       "target": "able",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -2130,7 +2130,7 @@
       "en": "He hopes to be able to work from home next year.",
       "fr": "Il espère pouvoir travailler de chez lui l’année prochaine.",
       "target": "able",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -2143,7 +2143,7 @@
       "en": "This is a quiet street.",
       "fr": "C’est une rue calme.",
       "target": "quiet",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2156,7 +2156,7 @@
       "en": "Please be quiet while she reads.",
       "fr": "Fais silence pendant qu’elle lit, s’il te plaît.",
       "target": "quiet",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2169,7 +2169,7 @@
       "en": "We found a quiet corner in the café.",
       "fr": "Nous avons trouvé un coin tranquille dans le café.",
       "target": "quiet",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2182,7 +2182,7 @@
       "en": "He was unusually quiet during dinner.",
       "fr": "Il était inhabituellement silencieux pendant le dîner.",
       "target": "quiet",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2195,7 +2195,7 @@
       "en": "After a busy week, she wanted a quiet evening.",
       "fr": "Après une semaine chargée, elle voulait une soirée tranquille.",
       "target": "quiet",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -2208,7 +2208,7 @@
       "en": "The house became quiet once the visitors had left.",
       "fr": "La maison est devenue silencieuse une fois les visiteurs partis.",
       "target": "quiet",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -2221,7 +2221,7 @@
       "en": "This is the wrong address.",
       "fr": "Ce n’est pas la bonne adresse.",
       "target": "wrong",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2234,7 +2234,7 @@
       "en": "Your answer is wrong.",
       "fr": "Ta réponse est fausse.",
       "target": "wrong",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2247,7 +2247,7 @@
       "en": "I took the wrong turn at the bridge.",
       "fr": "J’ai pris la mauvaise direction au pont.",
       "target": "wrong",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2260,7 +2260,7 @@
       "en": "She realised that the date was wrong.",
       "fr": "Elle s’est rendu compte que la date était incorrecte.",
       "target": "wrong",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2273,7 +2273,7 @@
       "en": "We were wrong to assume that everyone agreed.",
       "fr": "Nous avons eu tort de supposer que tout le monde était d’accord.",
       "target": "wrong",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -2286,7 +2286,7 @@
       "en": "If something is wrong, please tell me.",
       "fr": "Si quelque chose ne va pas, dis-le-moi, s’il te plaît.",
       "target": "wrong",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -2299,7 +2299,7 @@
       "en": "This book is worth reading.",
       "fr": "Ce livre mérite d’être lu.",
       "target": "worth",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2312,7 +2312,7 @@
       "en": "The old table is worth fifty pounds.",
       "fr": "La vieille table vaut cinquante livres sterling.",
       "target": "worth",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2325,7 +2325,7 @@
       "en": "Is the exhibition worth a visit?",
       "fr": "L’exposition mérite-t-elle une visite ?",
       "target": "worth",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2338,7 +2338,7 @@
       "en": "Her advice was worth more than she realised.",
       "fr": "Ses conseils valaient plus qu’elle ne le pensait.",
       "target": "worth",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2351,7 +2351,7 @@
       "en": "It is worth checking the address before leaving.",
       "fr": "Cela vaut la peine de vérifier l’adresse avant de partir.",
       "target": "worth",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -2364,7 +2364,7 @@
       "en": "Although the journey was long, it was worth the effort.",
       "fr": "Même si le trajet était long, cela valait l’effort.",
       "target": "worth",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -2377,7 +2377,7 @@
       "en": "I left a message on your desk.",
       "fr": "J’ai laissé un message sur ton bureau.",
       "target": "message",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2390,7 +2390,7 @@
       "en": "Did you read my message?",
       "fr": "As-tu lu mon message ?",
       "target": "message",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2403,7 +2403,7 @@
       "en": "There were three messages on her phone.",
       "fr": "Il y avait trois messages sur son téléphone.",
       "target": "messages",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2416,7 +2416,7 @@
       "en": "His message arrived after I had left.",
       "fr": "Son message est arrivé après mon départ.",
       "target": "message",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2429,7 +2429,7 @@
       "en": "The message was short, but its meaning was clear.",
       "fr": "Le message était court, mais son sens était clair.",
       "target": "message",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -2442,7 +2442,7 @@
       "en": "She kept the messages because they reminded her of him.",
       "fr": "Elle a gardé les messages parce qu’ils lui rappelaient cet homme.",
       "target": "messages",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -2455,7 +2455,7 @@
       "en": "I need some advice.",
       "fr": "J’ai besoin de conseils.",
       "target": "advice",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2468,7 +2468,7 @@
       "en": "Thank you for your advice.",
       "fr": "Merci pour tes conseils.",
       "target": "advice",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2481,7 +2481,7 @@
       "en": "She gave me a useful piece of advice.",
       "fr": "Elle m’a donné un conseil utile.",
       "target": "advice",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2494,7 +2494,7 @@
       "en": "We asked for advice on choosing a course.",
       "fr": "Nous avons demandé des conseils pour choisir une formation.",
       "target": "advice",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2507,7 +2507,7 @@
       "en": "His advice helped me make a difficult decision.",
       "fr": "Ses conseils m’ont aidé à prendre une décision difficile.",
       "target": "advice",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -2520,7 +2520,7 @@
       "en": "Although I understood her advice, I chose another path.",
       "fr": "Même si je comprenais ses conseils, j’ai choisi une autre voie.",
       "target": "advice",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -2533,7 +2533,7 @@
       "en": "I need more information.",
       "fr": "J’ai besoin de plus d’informations.",
       "target": "information",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2546,7 +2546,7 @@
       "en": "The information is on the first page.",
       "fr": "Les informations se trouvent sur la première page.",
       "target": "information",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2559,7 +2559,7 @@
       "en": "Can you send me some information about the course?",
       "fr": "Peux-tu m’envoyer des renseignements sur la formation ?",
       "target": "information",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2572,7 +2572,7 @@
       "en": "We checked the information before sharing it.",
       "fr": "Nous avons vérifié les informations avant de les partager.",
       "target": "information",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2585,7 +2585,7 @@
       "en": "The letter contained information she had never seen before.",
       "fr": "La lettre contenait des informations qu’elle n’avait jamais vues.",
       "target": "information",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -2598,7 +2598,7 @@
       "en": "Without reliable information, it is hard to choose.",
       "fr": "Sans informations fiables, il est difficile de choisir.",
       "target": "information",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -2611,7 +2611,7 @@
       "en": "There is an issue with the payment.",
       "fr": "Il y a un problème avec le paiement.",
       "target": "issue",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2624,7 +2624,7 @@
       "en": "We need to discuss this issue.",
       "fr": "Nous devons discuter de cette question.",
       "target": "issue",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2637,7 +2637,7 @@
       "en": "The main issue is lack of time.",
       "fr": "Le principal problème est le manque de temps.",
       "target": "issue",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2650,7 +2650,7 @@
       "en": "She raised several issues during the meeting.",
       "fr": "Elle a soulevé plusieurs questions pendant la réunion.",
       "target": "issues",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2663,7 +2663,7 @@
       "en": "Before we start, we should deal with the safety issue.",
       "fr": "Avant de commencer, nous devrions régler le problème de sécurité.",
       "target": "issue",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -2676,7 +2676,7 @@
       "en": "The report explains why the issue matters to local families.",
       "fr": "Le rapport explique pourquoi cette question compte pour les familles du quartier.",
       "target": "issue",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -2689,7 +2689,7 @@
       "en": "I noticed a change in her voice.",
       "fr": "J’ai remarqué un changement dans sa voix.",
       "target": "change",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2702,7 +2702,7 @@
       "en": "We need a change of plan.",
       "fr": "Nous devons changer de plan.",
       "target": "change",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2715,7 +2715,7 @@
       "en": "The changes will begin next month.",
       "fr": "Les changements commenceront le mois prochain.",
       "target": "changes",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2728,7 +2728,7 @@
       "en": "She made one small change to the letter.",
       "fr": "Elle a apporté une petite modification à la lettre.",
       "target": "change",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2741,7 +2741,7 @@
       "en": "A change in the weather forced us to return.",
       "fr": "Un changement de temps nous a forcés à rentrer.",
       "target": "change",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -2754,7 +2754,7 @@
       "en": "Even a small change can make the instructions clearer.",
       "fr": "Même une petite modification peut rendre les consignes plus claires.",
       "target": "change",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -2767,7 +2767,7 @@
       "en": "You have a choice.",
       "fr": "Tu as le choix.",
       "target": "choice",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2780,7 +2780,7 @@
       "en": "That was a good choice.",
       "fr": "C’était un bon choix.",
       "target": "choice",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2793,7 +2793,7 @@
       "en": "We had to make a choice between two schools.",
       "fr": "Nous avons dû choisir entre deux écoles.",
       "target": "choice",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2806,7 +2806,7 @@
       "en": "The menu offers several choices for lunch.",
       "fr": "Le menu propose plusieurs choix pour le déjeuner.",
       "target": "choices",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2819,7 +2819,7 @@
       "en": "She had no choice but to wait for the next train.",
       "fr": "Elle n’avait pas d’autre choix que d’attendre le train suivant.",
       "target": "choice",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -2832,7 +2832,7 @@
       "en": "He explained his choice in a short letter.",
       "fr": "Il a expliqué son choix dans une courte lettre.",
       "target": "choice",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -2845,7 +2845,7 @@
       "en": "It takes effort to learn something new.",
       "fr": "Apprendre quelque chose de nouveau demande des efforts.",
       "target": "effort",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2858,7 +2858,7 @@
       "en": "Thank you for your efforts.",
       "fr": "Merci pour tes efforts.",
       "target": "efforts",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2871,7 +2871,7 @@
       "en": "She made an effort to remember every name.",
       "fr": "Elle a fait un effort pour retenir chaque nom.",
       "target": "effort",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2884,7 +2884,7 @@
       "en": "The result was worth the effort.",
       "fr": "Le résultat valait les efforts fournis.",
       "target": "effort",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2897,7 +2897,7 @@
       "en": "Despite their efforts, they could not find the owner.",
       "fr": "Malgré leurs efforts, ils n’ont pas trouvé le propriétaire.",
       "target": "efforts",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -2910,7 +2910,7 @@
       "en": "A little effort each day can help you build a habit.",
       "fr": "Un petit effort quotidien peut aider à créer une habitude.",
       "target": "effort",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -2923,7 +2923,7 @@
       "en": "We need evidence before we decide.",
       "fr": "Nous avons besoin de preuves avant de décider.",
       "target": "evidence",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2936,7 +2936,7 @@
       "en": "There is no evidence of damage.",
       "fr": "Il n’y a aucun signe de dégâts.",
       "target": "evidence",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -2949,7 +2949,7 @@
       "en": "The photograph provided useful evidence.",
       "fr": "La photographie a fourni des éléments utiles.",
       "target": "evidence",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2962,7 +2962,7 @@
       "en": "She found evidence that the dates were wrong.",
       "fr": "Elle a trouvé des preuves que les dates étaient fausses.",
       "target": "evidence",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -2975,7 +2975,7 @@
       "en": "They examined every piece of evidence carefully.",
       "fr": "Ils ont examiné attentivement chaque élément de preuve.",
       "target": "evidence",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -2988,7 +2988,7 @@
       "en": "The report separates the evidence from the writer’s opinion.",
       "fr": "Le rapport distingue les preuves de l’opinion de l’auteur.",
       "target": "evidence",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -3001,7 +3001,7 @@
       "en": "What is the purpose of this meeting?",
       "fr": "Quel est le but de cette réunion ?",
       "target": "purpose",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3014,7 +3014,7 @@
       "en": "The room has two purposes.",
       "fr": "La pièce remplit deux fonctions.",
       "target": "purposes",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3027,7 +3027,7 @@
       "en": "She explained the purpose of her visit.",
       "fr": "Elle a expliqué le but de sa visite.",
       "target": "purpose",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3040,7 +3040,7 @@
       "en": "The purpose of the exercise is to understand the message.",
       "fr": "Le but de l’exercice est de comprendre le message.",
       "target": "purpose",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3053,7 +3053,7 @@
       "en": "We kept the old boxes for another purpose.",
       "fr": "Nous avons gardé les vieilles boîtes pour un autre usage.",
       "target": "purpose",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -3066,7 +3066,7 @@
       "en": "Once I understood its purpose, the rule made sense.",
       "fr": "Une fois son but compris, la règle m’a paru logique.",
       "target": "purpose",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -3079,7 +3079,7 @@
       "en": "They have a close relationship.",
       "fr": "Ils ont une relation proche.",
       "target": "relationship",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3092,7 +3092,7 @@
       "en": "Her relationship with her brother is important to her.",
       "fr": "Sa relation avec son frère compte pour elle.",
       "target": "relationship",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3105,7 +3105,7 @@
       "en": "We discussed the relationship between sleep and memory.",
       "fr": "Nous avons discuté du lien entre le sommeil et la mémoire.",
       "target": "relationship",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3118,7 +3118,7 @@
       "en": "The company wants to build better relationships with customers.",
       "fr": "L’entreprise veut améliorer ses relations avec ses clients.",
       "target": "relationships",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3131,7 +3131,7 @@
       "en": "Their relationship changed after they started working together.",
       "fr": "Leur relation a changé après qu’ils ont commencé à travailler ensemble.",
       "target": "relationship",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -3144,7 +3144,7 @@
       "en": "The letters show how the relationship developed over time.",
       "fr": "Les lettres montrent comment la relation a évolué avec le temps.",
       "target": "relationship",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -3157,7 +3157,7 @@
       "en": "I still live here.",
       "fr": "J’habite toujours ici.",
       "target": "still",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3170,7 +3170,7 @@
       "en": "She is still asleep.",
       "fr": "Elle dort encore.",
       "target": "still",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3183,7 +3183,7 @@
       "en": "Do you still have my book?",
       "fr": "As-tu toujours mon livre ?",
       "target": "still",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3196,7 +3196,7 @@
       "en": "We still need to check the last page.",
       "fr": "Nous devons encore vérifier la dernière page.",
       "target": "still",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3209,7 +3209,7 @@
       "en": "Although he had apologised, she was still upset.",
       "fr": "Même s’il s’était excusé, elle était encore contrariée.",
       "target": "still",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -3222,7 +3222,7 @@
       "en": "After twenty years, they still write to each other.",
       "fr": "Après vingt ans, ils s’écrivent toujours.",
       "target": "still",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -3235,7 +3235,7 @@
       "en": "I have not finished yet.",
       "fr": "Je n’ai pas encore terminé.",
       "target": "yet",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3248,7 +3248,7 @@
       "en": "Is dinner ready yet?",
       "fr": "Le dîner est-il déjà prêt ?",
       "target": "yet",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3261,7 +3261,7 @@
       "en": "She has not replied to my letter yet.",
       "fr": "Elle n’a pas encore répondu à ma lettre.",
       "target": "yet",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3274,7 +3274,7 @@
       "en": "Have you chosen a date yet?",
       "fr": "As-tu déjà choisi une date ?",
       "target": "yet",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3287,7 +3287,7 @@
       "en": "We do not know yet whether the shop will reopen.",
       "fr": "Nous ne savons pas encore si le magasin rouvrira.",
       "target": "yet",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -3300,7 +3300,7 @@
       "en": "The report is almost complete, but it has not been checked yet.",
       "fr": "Le rapport est presque terminé, mais il n’a pas encore été vérifié.",
       "target": "yet",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -3313,7 +3313,7 @@
       "en": "I almost missed the bus.",
       "fr": "J’ai failli rater le bus.",
       "target": "almost",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3326,7 +3326,7 @@
       "en": "The room is almost empty.",
       "fr": "La pièce est presque vide.",
       "target": "almost",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3339,7 +3339,7 @@
       "en": "We have almost finished the work.",
       "fr": "Nous avons presque terminé le travail.",
       "target": "almost",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3352,7 +3352,7 @@
       "en": "She waited for almost an hour.",
       "fr": "Elle a attendu près d’une heure.",
       "target": "almost",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3365,7 +3365,7 @@
       "en": "He almost gave up before finding the solution.",
       "fr": "Il a failli abandonner avant de trouver la solution.",
       "target": "almost",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -3378,7 +3378,7 @@
       "en": "Almost everyone understood the instructions on the first reading.",
       "fr": "Presque tout le monde a compris les consignes à la première lecture.",
       "target": "Almost",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -3391,7 +3391,7 @@
       "en": "Actually, I live next door.",
       "fr": "En fait, j’habite à côté.",
       "target": "Actually",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3404,7 +3404,7 @@
       "en": "Did you actually read the letter?",
       "fr": "As-tu vraiment lu la lettre ?",
       "target": "actually",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3417,7 +3417,7 @@
       "en": "The room looks small, but it is actually quite large.",
       "fr": "La pièce paraît petite, mais elle est en fait assez grande.",
       "target": "actually",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3430,7 +3430,7 @@
       "en": "I thought she was angry; actually, she was worried.",
       "fr": "Je pensais qu’elle était en colère ; en fait, elle était inquiète.",
       "target": "actually",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3443,7 +3443,7 @@
       "en": "We need to check what the report actually says.",
       "fr": "Nous devons vérifier ce que dit réellement le rapport.",
       "target": "actually",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -3456,7 +3456,7 @@
       "en": "Although the plan sounds simple, it is actually difficult to follow.",
       "fr": "Même si le projet paraît simple, il est en réalité difficile à suivre.",
       "target": "actually",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -3469,7 +3469,7 @@
       "en": "Perhaps she is at the library.",
       "fr": "Elle est peut-être à la bibliothèque.",
       "target": "Perhaps",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3482,7 +3482,7 @@
       "en": "We could perhaps leave earlier.",
       "fr": "Nous pourrions peut-être partir plus tôt.",
       "target": "perhaps",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3495,7 +3495,7 @@
       "en": "Perhaps you left your keys in the kitchen.",
       "fr": "Tu as peut-être laissé tes clés dans la cuisine.",
       "target": "Perhaps",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3508,7 +3508,7 @@
       "en": "The message is perhaps less clear than we thought.",
       "fr": "Le message est peut-être moins clair que nous le pensions.",
       "target": "perhaps",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3521,7 +3521,7 @@
       "en": "Perhaps he did not reply because he never received the letter.",
       "fr": "Il n’a peut-être pas répondu parce qu’il n’a jamais reçu la lettre.",
       "target": "Perhaps",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -3534,7 +3534,7 @@
       "en": "If we ask again, perhaps they will explain the change.",
       "fr": "Si nous redemandons, peut-être expliqueront-ils le changement.",
       "target": "perhaps",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -3547,7 +3547,7 @@
       "en": "It is nearly six o’clock.",
       "fr": "Il est presque six heures.",
       "target": "nearly",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3560,7 +3560,7 @@
       "en": "I nearly forgot your birthday.",
       "fr": "J’ai failli oublier ton anniversaire.",
       "target": "nearly",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3573,7 +3573,7 @@
       "en": "We have lived here for nearly ten years.",
       "fr": "Nous habitons ici depuis près de dix ans.",
       "target": "nearly",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3586,7 +3586,7 @@
       "en": "The book is nearly twice as long as the first one.",
       "fr": "Le livre est presque deux fois plus long que le premier.",
       "target": "nearly",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3599,7 +3599,7 @@
       "en": "She nearly missed the detail that changed the whole story.",
       "fr": "Elle a failli manquer le détail qui changeait toute l’histoire.",
       "target": "nearly",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -3612,7 +3612,7 @@
       "en": "By the time we arrived, the meeting was nearly over.",
       "fr": "Quand nous sommes arrivés, la réunion était presque terminée.",
       "target": "nearly",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -3625,7 +3625,7 @@
       "en": "The room is rather cold.",
       "fr": "La pièce est plutôt froide.",
       "target": "rather",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3638,7 +3638,7 @@
       "en": "That seems rather expensive.",
       "fr": "Cela paraît assez cher.",
       "target": "rather",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3651,7 +3651,7 @@
       "en": "She answered rather quickly.",
       "fr": "Elle a répondu assez vite.",
       "target": "rather",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3664,7 +3664,7 @@
       "en": "I found the ending rather sad.",
       "fr": "J’ai trouvé la fin plutôt triste.",
       "target": "rather",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3677,7 +3677,7 @@
       "en": "The instructions were rather difficult for a beginner.",
       "fr": "Les consignes étaient assez difficiles pour un débutant.",
       "target": "rather",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -3690,7 +3690,7 @@
       "en": "He looked rather surprised when he saw the letter.",
       "fr": "Il a paru plutôt surpris en voyant la lettre.",
       "target": "rather",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -3703,7 +3703,7 @@
       "en": "The room is small. However, it is comfortable.",
       "fr": "La pièce est petite. Elle est toutefois confortable.",
       "target": "However",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3716,7 +3716,7 @@
       "en": "I agree with the idea. However, the timing is wrong.",
       "fr": "Je suis d’accord avec l’idée. Le moment est cependant mal choisi.",
       "target": "However",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3729,7 +3729,7 @@
       "en": "The train was late. We arrived on time, however.",
       "fr": "Le train était en retard. Nous sommes pourtant arrivés à l’heure.",
       "target": "however",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3742,7 +3742,7 @@
       "en": "She wanted to help. However, she did not know how.",
       "fr": "Elle voulait aider. Elle ne savait toutefois pas comment.",
       "target": "However",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3755,7 +3755,7 @@
       "en": "The first report was clear; the second, however, raised new questions.",
       "fr": "Le premier rapport était clair ; le second a toutefois soulevé de nouvelles questions.",
       "target": "however",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -3768,7 +3768,7 @@
       "en": "The plan may work. However, we need more evidence before deciding.",
       "fr": "Le projet peut fonctionner. Il nous faut toutefois plus de preuves avant de décider.",
       "target": "However",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -3781,7 +3781,7 @@
       "en": "The shop is closed. Therefore, we must return tomorrow.",
       "fr": "Le magasin est fermé. Nous devons donc revenir demain.",
       "target": "Therefore",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3794,7 +3794,7 @@
       "en": "It was raining; therefore, we stayed inside.",
       "fr": "Il pleuvait ; nous sommes donc restés à l’intérieur.",
       "target": "therefore",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3807,7 +3807,7 @@
       "en": "She had no key and therefore could not enter.",
       "fr": "Elle n’avait pas de clé et ne pouvait donc pas entrer.",
       "target": "therefore",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3820,7 +3820,7 @@
       "en": "The figures are incomplete. Therefore, the result may change.",
       "fr": "Les chiffres sont incomplets. Le résultat peut donc changer.",
       "target": "Therefore",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3833,7 +3833,7 @@
       "en": "He had already paid and therefore kept the receipt.",
       "fr": "Il avait déjà payé et avait donc gardé le reçu.",
       "target": "therefore",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -3846,7 +3846,7 @@
       "en": "The two words have different meanings; they are therefore not always interchangeable.",
       "fr": "Les deux mots ont des sens différents ; ils ne sont donc pas toujours interchangeables.",
       "target": "therefore",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -3859,7 +3859,7 @@
       "en": "Leave now; otherwise, you will miss the bus.",
       "fr": "Pars maintenant ; sinon, tu rateras le bus.",
       "target": "otherwise",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3872,7 +3872,7 @@
       "en": "Write it down. Otherwise, you may forget.",
       "fr": "Note-le. Sinon, tu risques d’oublier.",
       "target": "Otherwise",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3885,7 +3885,7 @@
       "en": "We need another chair; otherwise, someone will have to stand.",
       "fr": "Il nous faut une autre chaise ; sinon, quelqu’un devra rester debout.",
       "target": "otherwise",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3898,7 +3898,7 @@
       "en": "Check the address; otherwise, the letter may go to the wrong house.",
       "fr": "Vérifie l’adresse ; sinon, la lettre risque d’arriver à la mauvaise maison.",
       "target": "otherwise",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3911,7 +3911,7 @@
       "en": "Please reply by Friday. Otherwise, we will offer the place to someone else.",
       "fr": "Réponds avant vendredi, s’il te plaît. Sinon, nous proposerons la place à quelqu’un d’autre.",
       "target": "Otherwise",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -3924,7 +3924,7 @@
       "en": "She explained the joke; otherwise, I would not have understood it.",
       "fr": "Elle a expliqué la plaisanterie ; sinon, je ne l’aurais pas comprise.",
       "target": "otherwise",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -3937,7 +3937,7 @@
       "en": "I like tea, whereas she prefers coffee.",
       "fr": "J’aime le thé, tandis qu’elle préfère le café.",
       "target": "whereas",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3950,7 +3950,7 @@
       "en": "This room faces north, whereas that one faces south.",
       "fr": "Cette pièce donne au nord, alors que l’autre donne au sud.",
       "target": "whereas",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -3963,7 +3963,7 @@
       "en": "He reads quickly, whereas I need more time.",
       "fr": "Il lit vite, tandis que j’ai besoin de plus de temps.",
       "target": "whereas",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3976,7 +3976,7 @@
       "en": "The first letter was formal, whereas the second was friendly.",
       "fr": "La première lettre était formelle, tandis que la seconde était amicale.",
       "target": "whereas",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -3989,7 +3989,7 @@
       "en": "The old system stored files locally, whereas the new one uses a shared server.",
       "fr": "L’ancien système stockait les fichiers localement, alors que le nouveau utilise un serveur partagé.",
       "target": "whereas",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4002,7 +4002,7 @@
       "en": "Some people understood the rule at once, whereas others needed examples.",
       "fr": "Certaines personnes ont compris la règle immédiatement, tandis que d’autres avaient besoin d’exemples.",
       "target": "whereas",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4015,7 +4015,7 @@
       "en": "Call me as soon as you arrive.",
       "fr": "Appelle-moi dès que tu arrives.",
       "target": "as soon as",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4028,7 +4028,7 @@
       "en": "She smiled as soon as she saw him.",
       "fr": "Elle a souri dès qu’elle l’a vu.",
       "target": "as soon as",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4041,7 +4041,7 @@
       "en": "We will leave as soon as the rain stops.",
       "fr": "Nous partirons dès que la pluie s’arrêtera.",
       "target": "as soon as",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -4054,7 +4054,7 @@
       "en": "I understood the problem as soon as I read the message.",
       "fr": "J’ai compris le problème dès que j’ai lu le message.",
       "target": "as soon as",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -4067,7 +4067,7 @@
       "en": "As soon as the report is ready, I will send you a copy.",
       "fr": "Dès que le rapport sera prêt, je t’en enverrai une copie.",
       "target": "As soon as",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4080,7 +4080,7 @@
       "en": "He began looking for another job as soon as he heard the news.",
       "fr": "Il a commencé à chercher un autre emploi dès qu’il a appris la nouvelle.",
       "target": "as soon as",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4093,7 +4093,7 @@
       "en": "By the way, I found your scarf.",
       "fr": "Au fait, j’ai retrouvé ton écharpe.",
       "target": "By the way",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4106,7 +4106,7 @@
       "en": "The café is closed today, by the way.",
       "fr": "Au fait, le café est fermé aujourd’hui.",
       "target": "by the way",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4119,7 +4119,7 @@
       "en": "By the way, did you finish the book?",
       "fr": "Au fait, as-tu terminé le livre ?",
       "target": "By the way",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -4132,7 +4132,7 @@
       "en": "I enjoyed your letter. By the way, your handwriting is easy to read.",
       "fr": "J’ai aimé ta lettre. Au fait, ton écriture est facile à lire.",
       "target": "By the way",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -4145,7 +4145,7 @@
       "en": "By the way, we have changed the meeting to Thursday.",
       "fr": "Au fait, nous avons déplacé la réunion à jeudi.",
       "target": "By the way",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4158,7 +4158,7 @@
       "en": "She is moving next month, by the way, so use her new address.",
       "fr": "Au fait, elle déménage le mois prochain ; utilise donc sa nouvelle adresse.",
       "target": "by the way",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4171,7 +4171,7 @@
       "en": "Of course you can borrow my pen.",
       "fr": "Bien sûr, tu peux emprunter mon stylo.",
       "target": "Of course",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4184,7 +4184,7 @@
       "en": "I remember you, of course.",
       "fr": "Bien sûr que je me souviens de toi.",
       "target": "of course",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4197,7 +4197,7 @@
       "en": "Of course, we will help if we can.",
       "fr": "Bien sûr, nous aiderons si nous le pouvons.",
       "target": "Of course",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -4210,7 +4210,7 @@
       "en": "The answer was on the next page, of course.",
       "fr": "La réponse se trouvait sur la page suivante, évidemment.",
       "target": "of course",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -4223,7 +4223,7 @@
       "en": "Of course I was worried; she had not called for days.",
       "fr": "Bien sûr que j’étais inquiet ; elle n’avait pas appelé depuis des jours.",
       "target": "Of course",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4236,7 +4236,7 @@
       "en": "You can change your mind, of course, but please tell us soon.",
       "fr": "Tu peux bien sûr changer d’avis, mais préviens-nous rapidement.",
       "target": "of course",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4249,7 +4249,7 @@
       "en": "No wonder you are tired; you worked all night.",
       "fr": "Pas étonnant que tu sois fatigué ; tu as travaillé toute la nuit.",
       "target": "No wonder",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4262,7 +4262,7 @@
       "en": "The door was locked. No wonder we could not open it.",
       "fr": "La porte était fermée à clé. Pas étonnant que nous ne puissions pas l’ouvrir.",
       "target": "No wonder",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4275,7 +4275,7 @@
       "en": "No wonder she knows the city; she grew up here.",
       "fr": "Pas étonnant qu’elle connaisse la ville ; elle a grandi ici.",
       "target": "No wonder",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -4288,7 +4288,7 @@
       "en": "He had the wrong address. No wonder the letter came back.",
       "fr": "Il avait la mauvaise adresse. Pas étonnant que la lettre soit revenue.",
       "target": "No wonder",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -4301,7 +4301,7 @@
       "en": "No wonder the report made no sense; a page was missing.",
       "fr": "Pas étonnant que le rapport soit incompréhensible ; il manquait une page.",
       "target": "No wonder",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4314,7 +4314,7 @@
       "en": "They had practised for months, so it was no wonder they felt confident.",
       "fr": "Ils s’étaient entraînés pendant des mois ; il n’était donc pas étonnant qu’ils soient confiants.",
       "target": "no wonder",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4327,7 +4327,7 @@
       "en": "Are you tired? Not at all.",
       "fr": "Tu es fatigué ? Pas du tout.",
       "target": "Not at all",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4340,7 +4340,7 @@
       "en": "The room was not at all cold.",
       "fr": "La pièce n’était pas du tout froide.",
       "target": "not at all",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4353,7 +4353,7 @@
       "en": "Do you mind if I sit here? Not at all.",
       "fr": "Cela te dérange si je m’assieds ici ? Pas du tout.",
       "target": "Not at all",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -4366,7 +4366,7 @@
       "en": "She was not at all surprised by the news.",
       "fr": "La nouvelle ne l’a pas du tout surprise.",
       "target": "not at all",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -4379,7 +4379,7 @@
       "en": "The second letter was not at all like the first.",
       "fr": "La seconde lettre ne ressemblait pas du tout à la première.",
       "target": "not at all",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4392,7 +4392,7 @@
       "en": "I was not at all sure that I had understood the question.",
       "fr": "Je n’étais pas du tout certain d’avoir compris la question.",
       "target": "not at all",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4405,7 +4405,7 @@
       "en": "I decided to go after all.",
       "fr": "Finalement, j’ai décidé d’y aller.",
       "target": "after all",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4418,7 +4418,7 @@
       "en": "After all, we have plenty of time.",
       "fr": "Après tout, nous avons largement le temps.",
       "target": "After all",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4431,7 +4431,7 @@
       "en": "The shop was open after all.",
       "fr": "Le magasin était ouvert, finalement.",
       "target": "after all",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -4444,7 +4444,7 @@
       "en": "We should ask her; after all, she wrote the report.",
       "fr": "Nous devrions lui demander ; après tout, c’est elle qui a écrit le rapport.",
       "target": "after all",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -4457,7 +4457,7 @@
       "en": "He found the book at home, so he did not need to buy another copy after all.",
       "fr": "Il a retrouvé le livre chez lui ; il n’a donc finalement pas eu besoin d’en acheter un autre.",
       "target": "after all",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4470,7 +4470,7 @@
       "en": "After all, we had agreed to give the idea a chance.",
       "fr": "Après tout, nous avions accepté de donner sa chance à cette idée.",
       "target": "After all",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4483,7 +4483,7 @@
       "en": "So far, everything is fine.",
       "fr": "Jusqu’ici, tout va bien.",
       "target": "So far",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4496,7 +4496,7 @@
       "en": "I have read three chapters so far.",
       "fr": "J’ai lu trois chapitres pour le moment.",
       "target": "so far",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4509,7 +4509,7 @@
       "en": "How is the course? Good so far.",
       "fr": "Comment se passe la formation ? Bien pour l’instant.",
       "target": "so far",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -4522,7 +4522,7 @@
       "en": "We have received only two replies so far.",
       "fr": "Nous n’avons reçu que deux réponses jusqu’ici.",
       "target": "so far",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -4535,7 +4535,7 @@
       "en": "So far, none of the changes has caused a problem.",
       "fr": "Jusqu’ici, aucun des changements n’a posé de problème.",
       "target": "So far",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4548,7 +4548,7 @@
       "en": "The story has raised several questions so far, but it has answered very few.",
       "fr": "Jusqu’ici, l’histoire a soulevé plusieurs questions, mais elle en a résolu très peu.",
       "target": "so far",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4561,7 +4561,7 @@
       "en": "In a way, you are right.",
       "fr": "D’une certaine façon, tu as raison.",
       "target": "In a way",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4574,7 +4574,7 @@
       "en": "The delay helped us, in a way.",
       "fr": "Le retard nous a aidés, d’une certaine façon.",
       "target": "in a way",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4587,7 +4587,7 @@
       "en": "In a way, the letter was an apology.",
       "fr": "D’une certaine manière, la lettre était une excuse.",
       "target": "In a way",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -4600,7 +4600,7 @@
       "en": "She felt relieved, in a way, when the meeting was cancelled.",
       "fr": "D’une certaine façon, elle s’est sentie soulagée quand la réunion a été annulée.",
       "target": "in a way",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -4613,7 +4613,7 @@
       "en": "In a way, making the mistake helped him understand the rule.",
       "fr": "D’une certaine façon, cette erreur l’a aidé à comprendre la règle.",
       "target": "In a way",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4626,7 +4626,7 @@
       "en": "The two stories are similar in a way, although their endings differ.",
       "fr": "Les deux histoires se ressemblent d’une certaine manière, même si leurs fins diffèrent.",
       "target": "in a way",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4639,7 +4639,7 @@
       "en": "I am busy at the moment.",
       "fr": "Je suis occupé en ce moment.",
       "target": "at the moment",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4652,7 +4652,7 @@
       "en": "She is staying with friends at the moment.",
       "fr": "Elle habite chez des amis pour l’instant.",
       "target": "at the moment",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4665,7 +4665,7 @@
       "en": "At the moment, we have no more information.",
       "fr": "Pour le moment, nous n’avons pas plus d’informations.",
       "target": "At the moment",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -4678,7 +4678,7 @@
       "en": "The library is closed at the moment because of repairs.",
       "fr": "La bibliothèque est fermée en ce moment à cause de travaux.",
       "target": "at the moment",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -4691,7 +4691,7 @@
       "en": "He is looking for a job at the moment.",
       "fr": "Il cherche du travail en ce moment.",
       "target": "at the moment",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4704,7 +4704,7 @@
       "en": "At the moment, our main concern is finding a place to meet.",
       "fr": "Pour l’instant, notre principale préoccupation est de trouver un lieu de rencontre.",
       "target": "At the moment",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4717,7 +4717,7 @@
       "en": "As usual, she arrived early.",
       "fr": "Comme d’habitude, elle est arrivée tôt.",
       "target": "As usual",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4730,7 +4730,7 @@
       "en": "The bus was late, as usual.",
       "fr": "Le bus était en retard, comme d’habitude.",
       "target": "as usual",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4743,7 +4743,7 @@
       "en": "We met at the café as usual.",
       "fr": "Nous nous sommes retrouvés au café comme d’habitude.",
       "target": "as usual",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -4756,7 +4756,7 @@
       "en": "As usual, he read the last page first.",
       "fr": "Comme d’habitude, il a lu la dernière page en premier.",
       "target": "As usual",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -4769,7 +4769,7 @@
       "en": "The office opened at nine as usual, despite the snow.",
       "fr": "Le bureau a ouvert à neuf heures comme d’habitude, malgré la neige.",
       "target": "as usual",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4782,7 +4782,7 @@
       "en": "She wrote a short note, as usual, but this time the message was different.",
       "fr": "Elle a écrit un petit mot, comme d’habitude, mais cette fois le message était différent.",
       "target": "as usual",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4795,7 +4795,7 @@
       "en": "I thought it was old. In fact, it is new.",
       "fr": "Je pensais que c’était vieux. En fait, c’est neuf.",
       "target": "In fact",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4808,7 +4808,7 @@
       "en": "She is not angry; in fact, she is pleased.",
       "fr": "Elle n’est pas en colère ; en réalité, elle est contente.",
       "target": "in fact",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4821,7 +4821,7 @@
       "en": "In fact, we have met before.",
       "fr": "En fait, nous nous sommes déjà rencontrés.",
       "target": "In fact",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -4834,7 +4834,7 @@
       "en": "The journey was shorter than expected. In fact, it took only an hour.",
       "fr": "Le trajet était plus court que prévu. En fait, il n’a duré qu’une heure.",
       "target": "In fact",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -4847,7 +4847,7 @@
       "en": "He seemed to ignore the letter, but in fact he had already replied.",
       "fr": "Il semblait ignorer la lettre, mais en réalité il avait déjà répondu.",
       "target": "in fact",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4860,7 +4860,7 @@
       "en": "In fact, the evidence suggests the opposite of what we first believed.",
       "fr": "En réalité, les preuves suggèrent le contraire de ce que nous pensions au départ.",
       "target": "In fact",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4873,7 +4873,7 @@
       "en": "Please pay attention to the question.",
       "fr": "Fais attention à la question, s’il te plaît.",
       "target": "pay attention",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4886,7 +4886,7 @@
       "en": "She paid attention to every word.",
       "fr": "Elle a prêté attention à chaque mot.",
       "target": "paid attention",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4899,7 +4899,7 @@
       "en": "I was not paying attention when he spoke.",
       "fr": "Je n’étais pas attentif quand il a parlé.",
       "target": "paying attention",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -4912,7 +4912,7 @@
       "en": "Pay attention to the date at the top of the letter.",
       "fr": "Fais attention à la date en haut de la lettre.",
       "target": "Pay attention",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -4925,7 +4925,7 @@
       "en": "We need to pay attention to how these words are used.",
       "fr": "Nous devons faire attention à la manière dont ces mots sont employés.",
       "target": "pay attention",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4938,7 +4938,7 @@
       "en": "If he had paid attention to the warning, he might have avoided the mistake.",
       "fr": "S’il avait prêté attention à l’avertissement, il aurait peut-être évité l’erreur.",
       "target": "paid attention",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -4951,7 +4951,7 @@
       "en": "Let us take a break.",
       "fr": "Faisons une pause.",
       "target": "take a break",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4964,7 +4964,7 @@
       "en": "She took a break after the meeting.",
       "fr": "Elle a fait une pause après la réunion.",
       "target": "took a break",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -4977,7 +4977,7 @@
       "en": "You should take a break from the screen.",
       "fr": "Tu devrais faire une pause loin de l’écran.",
       "target": "take a break",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -4990,7 +4990,7 @@
       "en": "We had not taken a break all morning.",
       "fr": "Nous n’avions pas fait de pause de toute la matinée.",
       "target": "taken a break",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -5003,7 +5003,7 @@
       "en": "When the text becomes tiring, take a break and return later.",
       "fr": "Quand le texte devient fatigant, fais une pause et reviens plus tard.",
       "target": "take a break",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -5016,7 +5016,7 @@
       "en": "He took a break from writing to read the letter again.",
       "fr": "Il a interrompu un moment son écriture pour relire la lettre.",
       "target": "took a break",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -5029,7 +5029,7 @@
       "en": "Everyone can make a mistake.",
       "fr": "Tout le monde peut faire une erreur.",
       "target": "make a mistake",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -5042,7 +5042,7 @@
       "en": "I made a mistake in the address.",
       "fr": "J’ai fait une erreur dans l’adresse.",
       "target": "made a mistake",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -5055,7 +5055,7 @@
       "en": "She was afraid of making a mistake.",
       "fr": "Elle avait peur de faire une erreur.",
       "target": "making a mistake",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -5068,7 +5068,7 @@
       "en": "We make mistakes when we rush.",
       "fr": "Nous faisons des erreurs quand nous nous précipitons.",
       "target": "make mistakes",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -5081,7 +5081,7 @@
       "en": "He realised that he had made a mistake by leaving early.",
       "fr": "Il a compris qu’il avait fait une erreur en partant tôt.",
       "target": "made a mistake",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -5094,7 +5094,7 @@
       "en": "If you make a mistake, try to explain what led you to that answer.",
       "fr": "Si tu fais une erreur, essaie d’expliquer ce qui t’a conduit à cette réponse.",
       "target": "make a mistake",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -5107,7 +5107,7 @@
       "en": "Let us keep in touch.",
       "fr": "Restons en contact.",
       "target": "keep in touch",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -5120,7 +5120,7 @@
       "en": "Do you keep in touch with your classmates?",
       "fr": "Restes-tu en contact avec tes camarades de classe ?",
       "target": "keep in touch",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -5133,7 +5133,7 @@
       "en": "We kept in touch after she moved.",
       "fr": "Nous sommes restés en contact après son déménagement.",
       "target": "kept in touch",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -5146,7 +5146,7 @@
       "en": "Keeping in touch is easier when you write regularly.",
       "fr": "Il est plus facile de rester en contact quand on écrit régulièrement.",
       "target": "Keeping in touch",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -5159,7 +5159,7 @@
       "en": "They had kept in touch for years without meeting again.",
       "fr": "Ils étaient restés en contact pendant des années sans se revoir.",
       "target": "kept in touch",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -5172,7 +5172,7 @@
       "en": "Although their lives changed, they found a way to keep in touch.",
       "fr": "Même si leurs vies ont changé, ils ont trouvé un moyen de rester en contact.",
       "target": "keep in touch",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -5185,7 +5185,7 @@
       "en": "I think I have caught a cold.",
       "fr": "Je crois que j’ai attrapé un rhume.",
       "target": "caught a cold",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -5198,7 +5198,7 @@
       "en": "She caught a cold last week.",
       "fr": "Elle a attrapé un rhume la semaine dernière.",
       "target": "caught a cold",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -5211,7 +5211,7 @@
       "en": "You can catch a cold at any time of year.",
       "fr": "On peut attraper un rhume à n’importe quelle période de l’année.",
       "target": "catch a cold",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -5224,7 +5224,7 @@
       "en": "He stayed at home because he had caught a cold.",
       "fr": "Il est resté chez lui parce qu’il avait attrapé un rhume.",
       "target": "caught a cold",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -5237,7 +5237,7 @@
       "en": "We postponed the visit after our friend caught a cold.",
       "fr": "Nous avons reporté la visite après que notre ami a attrapé un rhume.",
       "target": "caught a cold",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -5250,7 +5250,7 @@
       "en": "If you catch a cold before the trip, we can change the date.",
       "fr": "Si tu attrapes un rhume avant le voyage, nous pouvons changer la date.",
       "target": "catch a cold",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -5263,7 +5263,7 @@
       "en": "It's cold in here.",
       "fr": "Il fait froid ici.",
       "target": "It's",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -5276,7 +5276,7 @@
       "en": "It's been a long day.",
       "fr": "La journée a été longue.",
       "target": "It's",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -5289,7 +5289,7 @@
       "en": "It's a letter from my sister.",
       "fr": "C’est une lettre de ma sœur.",
       "target": "It's",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -5302,7 +5302,7 @@
       "en": "It's taken us an hour to find the house.",
       "fr": "Il nous a fallu une heure pour trouver la maison.",
       "target": "It's",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -5315,7 +5315,7 @@
       "en": "It's important to read the whole sentence.",
       "fr": "Il est important de lire la phrase entière.",
       "target": "It's",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -5328,7 +5328,7 @@
       "en": "It's become harder to find a quiet place.",
       "fr": "Il est devenu plus difficile de trouver un endroit calme.",
       "target": "It's",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -5341,7 +5341,7 @@
       "en": "The children are here. They are in the garden.",
       "fr": "Les enfants sont là. Ils sont dans le jardin.",
       "target": "They",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -5354,7 +5354,7 @@
       "en": "I met my neighbours. They were friendly.",
       "fr": "J’ai rencontré mes voisins. Ils étaient sympathiques.",
       "target": "They",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -5367,7 +5367,7 @@
       "en": "Someone left their bag. They may come back for it.",
       "fr": "Quelqu’un a laissé son sac. Cette personne reviendra peut-être le chercher.",
       "target": "They",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -5380,7 +5380,7 @@
       "en": "The letters were old, but they were easy to read.",
       "fr": "Les lettres étaient anciennes, mais elles étaient faciles à lire.",
       "target": "they",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -5393,7 +5393,7 @@
       "en": "If a reader needs help, they can open the glossary.",
       "fr": "Si une personne a besoin d’aide pour lire, elle peut ouvrir le glossaire.",
       "target": "they",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -5406,7 +5406,7 @@
       "en": "My colleagues disagreed at first, but they eventually found a solution.",
       "fr": "Mes collègues n’étaient pas d’accord au début, mais ils ont fini par trouver une solution.",
       "target": "they",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -5419,7 +5419,7 @@
       "en": "The door suddenly opened.",
       "fr": "La porte s’est ouverte soudainement.",
       "target": "suddenly",
-      "context": "quotidien",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -5432,7 +5432,7 @@
       "en": "Suddenly, the lights went out.",
       "fr": "Tout à coup, les lumières se sont éteintes.",
       "target": "Suddenly",
-      "context": "relations",
+      "context": "Lecture guidée · cycle 1",
       "recycledUnitIds": [],
       "difficulty": 1,
       "version": 1
@@ -5445,7 +5445,7 @@
       "en": "She suddenly remembered where she had left the book.",
       "fr": "Elle s’est soudain rappelé où elle avait laissé le livre.",
       "target": "suddenly",
-      "context": "travail",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -5458,7 +5458,7 @@
       "en": "The room suddenly became quiet.",
       "fr": "La pièce est devenue soudain silencieuse.",
       "target": "suddenly",
-      "context": "récit",
+      "context": "Lecture guidée · cycle 2",
       "recycledUnitIds": [],
       "difficulty": 2,
       "version": 1
@@ -5471,7 +5471,7 @@
       "en": "While reading the letter, he suddenly understood why she had left.",
       "fr": "En lisant la lettre, il a soudain compris pourquoi elle était partie.",
       "target": "suddenly",
-      "context": "études",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
@@ -5484,7 +5484,7 @@
       "en": "The conversation suddenly changed when someone mentioned the missing report.",
       "fr": "La conversation a brusquement changé quand quelqu’un a évoqué le rapport manquant.",
       "target": "suddenly",
-      "context": "émotions",
+      "context": "Lecture guidée · cycle 3",
       "recycledUnitIds": [],
       "difficulty": 3,
       "version": 1
