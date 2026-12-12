@@ -68,6 +68,7 @@ function UnitDetail({ unit }: { unit: Unit }) {
         <p>{unit.fr}</p>
       </header>
       <p>{unit.construction}</p>
+      {unit.irregular && <p lang="en">{unit.irregular}</p>}
       <p className="mission-note">{unit.notes}</p>
       {unit.related.length > 0 && (
         <div className="mission-stack">

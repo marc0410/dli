@@ -23,3 +23,11 @@ body { min-height: 100vh; margin: 0; color: var(--dli-ink); background: var(--dl
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* One permanent entry point for all Mission modules. */
+.masthead .mission-mobile-entry { display: inline-flex; align-items: center; min-height: 44px; border-bottom: 2px solid var(--dli-wine); color: var(--dli-wine); font-size: 14px; text-decoration: none; }
+.masthead nav .mission-desktop-entry { display: none; }
+@media (min-width: 768px) {
+  .masthead .mission-mobile-entry { display: none; }
+  .masthead nav .mission-desktop-entry { display: inline-flex; color: var(--dli-wine); border-bottom: 2px solid var(--dli-wine); }
+}

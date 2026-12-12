@@ -228,9 +228,7 @@ test("offline prepared session survives a reload without network", async ({
     .getByRole("button", { name: "Préparer la mission hors ligne" })
     .click();
   await expect(
-    page.getByText("126 unités et les pages Mission sont prêtes hors ligne.", {
-      exact: false,
-    }),
+    page.getByText(/\d+ unités et les pages Mission sont prêtes hors ligne\./),
   ).toBeVisible({ timeout: 35000 });
   await page.reload();
   await page
@@ -281,19 +279,66 @@ test("a complete bounded block reaches summary without counting skips as success
   ).toBeVisible();
 });
 
-test("validated backup restores notes and rejects unsupported versions without data loss", async ({ page }) => {
-  const { initialState } = await import("../../src/features/mission/engine/session");
+test("validated backup restores notes and rejects unsupported versions without data loss", async ({
+  page,
+}) => {
+  const { initialState } =
+    await import("../../src/features/mission/engine/session");
   const backup = initialState();
-  backup.saved = [{unitId: "m0004", favorite: true, note: "Habitude passée, distincte de be used to."}];
+  backup.saved = [
+    {
+      unitId: "m0004",
+      favorite: true,
+      note: "Habitude passée, distincte de be used to.",
+    },
+  ];
   await page.goto("/mission");
-  await page.getByText("Sauvegarde locale et import", {exact:true}).click();
-  await page.getByLabel("Choisir une sauvegarde JSON").setInputFiles({name:"valid.json",mimeType:"application/json",buffer:Buffer.from(JSON.stringify(backup))});
-  await expect(page.getByText("Sauvegarde vérifiée.", {exact:false})).toBeVisible();
-  await page.getByRole("button", {name:"Fusionner et reprendre la session importée"}).click();
-  await page.getByLabel("Choisir une sauvegarde JSON").setInputFiles({name:"future.json",mimeType:"application/json",buffer:Buffer.from(JSON.stringify({...backup,version:99}))});
-  await expect(page.getByText("version non prise en charge", {exact:false})).toBeVisible();
+  await page.getByText("Sauvegarde locale et import", { exact: true }).click();
+  await page
+    .getByLabel("Choisir une sauvegarde JSON")
+    .setInputFiles({
+      name: "valid.json",
+      mimeType: "application/json",
+      buffer: Buffer.from(JSON.stringify(backup)),
+    });
+  await expect(
+    page.getByText("Sauvegarde vérifiée.", { exact: false }),
+  ).toBeVisible();
+  await page
+    .getByRole("button", { name: "Fusionner et reprendre la session importée" })
+    .click();
+  await page
+    .getByLabel("Choisir une sauvegarde JSON")
+    .setInputFiles({
+      name: "future.json",
+      mimeType: "application/json",
+      buffer: Buffer.from(JSON.stringify({ ...backup, version: 99 })),
+    });
+  await expect(
+    page.getByText("version non prise en charge", { exact: false }),
+  ).toBeVisible();
   await page.goto("/mission/library?unit=m0004");
-  await expect(page.getByLabel("Votre carnet", {exact:true})).toHaveValue(backup.saved[0].note);
-  await page.getByRole("link", {name:"be used to",exact:true}).click();
-  await expect(page.getByRole("heading", {name:"be used to",exact:true})).toBeVisible();
+  await expect(page.getByLabel("Votre carnet", { exact: true })).toHaveValue(
+    backup.saved[0].note,
+  );
+  await page.getByRole("link", { name: "be used to", exact: true }).click();
+  await expect(
+    page.getByRole("heading", { name: "be used to", exact: true }),
+  ).toBeVisible();
+});
+
+
+test("new complete batch exposes unit 250 and separability without content errors", async ({ page }) => {
+  const errors: string[] = [];
+  page.on("pageerror", e => errors.push(e.message));
+  await page.goto("/mission/library?unit=m0250");
+  await expect(page.getByRole("heading", {name:"through",exact:true})).toBeVisible();
+  await expect(page.locator("#unit-detail article")).toHaveCount(6);
+  await expect(page.getByText("We walked through the park.", {exact:true})).toBeVisible();
+  await expect(page.getByText("Nous avons traversé le parc à pied.", {exact:true})).toBeVisible();
+  await page.goto("/mission/library?unit=m0216");
+  await expect(page.getByRole("heading", {name:"come back",exact:true})).toBeVisible();
+  await expect(page.locator("#unit-detail").getByText("Construction : intransitive", {exact:false})).toBeVisible();
+  await expect(page.locator("#unit-detail article")).toHaveCount(6);
+  expect(errors).toEqual([]);
 });

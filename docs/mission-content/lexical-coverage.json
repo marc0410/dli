@@ -11,7 +11,7 @@
       "book": "wuthering-heights",
       "sampleCharacters": 50000,
       "tokens": 8854,
-      "matchedSurfaceTokens": 422,
+      "matchedSurfaceTokens": 2220,
       "multiwordCandidates": [
         {
           "unitId": "m0004",
@@ -56,6 +56,26 @@
         {
           "unitId": "m0092",
           "matched": "In fact"
+        },
+        {
+          "unitId": "m0205",
+          "matched": "pick it up"
+        },
+        {
+          "unitId": "m0215",
+          "matched": "went on"
+        },
+        {
+          "unitId": "m0219",
+          "matched": "get up"
+        },
+        {
+          "unitId": "m0225",
+          "matched": "make an effort"
+        },
+        {
+          "unitId": "m0239",
+          "matched": "as long as"
         }
       ],
       "grammarComprehension": null
@@ -64,7 +84,7 @@
       "book": "persuasion",
       "sampleCharacters": 50000,
       "tokens": 8777,
-      "matchedSurfaceTokens": 579,
+      "matchedSurfaceTokens": 2361,
       "multiwordCandidates": [
         {
           "unitId": "m0004",
@@ -113,6 +133,14 @@
         {
           "unitId": "m0092",
           "matched": "in fact"
+        },
+        {
+          "unitId": "m0212",
+          "matched": "throwing away"
+        },
+        {
+          "unitId": "m0215",
+          "matched": "gone on"
         }
       ],
       "grammarComprehension": null
@@ -121,7 +149,7 @@
       "book": "jane-eyre",
       "sampleCharacters": 50000,
       "tokens": 9041,
-      "matchedSurfaceTokens": 445,
+      "matchedSurfaceTokens": 2419,
       "multiwordCandidates": [
         {
           "unitId": "m0014",
@@ -146,6 +174,42 @@
         {
           "unitId": "m0092",
           "matched": "in fact"
+        },
+        {
+          "unitId": "m0202",
+          "matched": "turn you off"
+        },
+        {
+          "unitId": "m0203",
+          "matched": "put it on"
+        },
+        {
+          "unitId": "m0204",
+          "matched": "take them off"
+        },
+        {
+          "unitId": "m0208",
+          "matched": "hand in"
+        },
+        {
+          "unitId": "m0216",
+          "matched": "come\nback"
+        },
+        {
+          "unitId": "m0218",
+          "matched": "waking up"
+        },
+        {
+          "unitId": "m0219",
+          "matched": "got up"
+        },
+        {
+          "unitId": "m0220",
+          "matched": "broken down"
+        },
+        {
+          "unitId": "m0238",
+          "matched": "even if"
         }
       ],
       "grammarComprehension": null
@@ -154,7 +218,7 @@
       "book": "the-age-of-innocence",
       "sampleCharacters": 50000,
       "tokens": 8732,
-      "matchedSurfaceTokens": 410,
+      "matchedSurfaceTokens": 2073,
       "multiwordCandidates": [
         {
           "unitId": "m0004",
@@ -203,6 +267,26 @@
         {
           "unitId": "m0092",
           "matched": "in fact"
+        },
+        {
+          "unitId": "m0203",
+          "matched": "putting\non"
+        },
+        {
+          "unitId": "m0215",
+          "matched": "went on"
+        },
+        {
+          "unitId": "m0216",
+          "matched": "came back"
+        },
+        {
+          "unitId": "m0238",
+          "matched": "even if"
+        },
+        {
+          "unitId": "m0240",
+          "matched": "In addition"
         }
       ],
       "grammarComprehension": null
@@ -211,7 +295,7 @@
       "book": "the-great-gatsby",
       "sampleCharacters": 50000,
       "tokens": 9003,
-      "matchedSurfaceTokens": 408,
+      "matchedSurfaceTokens": 2363,
       "multiwordCandidates": [
         {
           "unitId": "m0004",
@@ -260,6 +344,38 @@
         {
           "unitId": "m0092",
           "matched": "in fact"
+        },
+        {
+          "unitId": "m0208",
+          "matched": "hands in"
+        },
+        {
+          "unitId": "m0214",
+          "matched": "carries on"
+        },
+        {
+          "unitId": "m0215",
+          "matched": "went on"
+        },
+        {
+          "unitId": "m0216",
+          "matched": "came back"
+        },
+        {
+          "unitId": "m0218",
+          "matched": "woke up"
+        },
+        {
+          "unitId": "m0219",
+          "matched": "get up"
+        },
+        {
+          "unitId": "m0238",
+          "matched": "Even\nif"
+        },
+        {
+          "unitId": "m0239",
+          "matched": "as long\nas"
         }
       ],
       "grammarComprehension": null

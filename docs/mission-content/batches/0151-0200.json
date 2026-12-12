@@ -1,0 +1,5588 @@
+{
+  "version": 1,
+  "units": [
+    {
+      "id": "m0151",
+      "rank": 151,
+      "senses": [
+        {
+          "id": "m0151-memory",
+          "fr": "ne plus se souvenir",
+          "construction": "forget + nom ; forget to + verbe ; forget about",
+          "notes": "forget–forgot–forgotten. Forget to = omettre une action ; forget doing = ne plus en avoir le souvenir."
+        },
+        {
+          "id": "m0151-omission",
+          "fr": "omettre une action",
+          "construction": "forget + nom ; forget to + verbe ; forget about",
+          "notes": "forget–forgot–forgotten. Forget to = omettre une action ; forget doing = ne plus en avoir le souvenir."
+        }
+      ],
+      "canonical": "forget",
+      "category": "Verbes",
+      "fr": "oublier",
+      "construction": "forget + nom ; forget to + verbe ; forget about",
+      "notes": "forget–forgot–forgotten. Forget to = omettre une action ; forget doing = ne plus en avoir le souvenir.",
+      "variants": [
+        "forget",
+        "forgets",
+        "forgot",
+        "forgotten",
+        "forgetting"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false,
+      "irregular": "forget–forgot–forgotten"
+    },
+    {
+      "id": "m0152",
+      "rank": 152,
+      "senses": [
+        {
+          "id": "m0152-main",
+          "fr": "comprendre",
+          "construction": "understand + nom ; understand why / how / that",
+          "notes": "understand–understood–understood. Compréhension du sens ; généralement sans forme progressive."
+        }
+      ],
+      "canonical": "understand",
+      "category": "Verbes",
+      "fr": "comprendre",
+      "construction": "understand + nom ; understand why / how / that",
+      "notes": "understand–understood–understood. Compréhension du sens ; généralement sans forme progressive.",
+      "variants": [
+        "understand",
+        "understands",
+        "understood",
+        "understanding"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false,
+      "irregular": "understand–understood–understood"
+    },
+    {
+      "id": "m0153",
+      "rank": 153,
+      "senses": [
+        {
+          "id": "m0153-truth",
+          "fr": "croire une affirmation",
+          "construction": "believe someone ; believe that ; believe in",
+          "notes": "Believe someone = croire ses propos ; believe in someone = avoir confiance en cette personne."
+        },
+        {
+          "id": "m0153-trust",
+          "fr": "avoir confiance en quelqu’un",
+          "construction": "believe someone ; believe that ; believe in",
+          "notes": "Believe someone = croire ses propos ; believe in someone = avoir confiance en cette personne."
+        }
+      ],
+      "canonical": "believe",
+      "category": "Verbes",
+      "fr": "croire ; tenir pour vrai",
+      "construction": "believe someone ; believe that ; believe in",
+      "notes": "Believe someone = croire ses propos ; believe in someone = avoir confiance en cette personne.",
+      "variants": [
+        "believe",
+        "believes",
+        "believed",
+        "believing"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0154",
+      "rank": 154,
+      "senses": [
+        {
+          "id": "m0154-main",
+          "fr": "s’attendre à ; attendre comme probable",
+          "construction": "expect + nom ; expect to ; expect someone to",
+          "notes": "Prévision ou attente, pas nécessairement un espoir. Distinguer expect et hope."
+        }
+      ],
+      "canonical": "expect",
+      "category": "Verbes",
+      "fr": "s’attendre à ; attendre comme probable",
+      "construction": "expect + nom ; expect to ; expect someone to",
+      "notes": "Prévision ou attente, pas nécessairement un espoir. Distinguer expect et hope.",
+      "variants": [
+        "expect",
+        "expects",
+        "expected",
+        "expecting"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0155",
+      "rank": 155,
+      "senses": [
+        {
+          "id": "m0155-main",
+          "fr": "espérer",
+          "construction": "hope to + verbe ; hope that + proposition ; hope for",
+          "notes": "Hope exprime un résultat souhaité. Pas de hope someone to ; dire hope that someone will."
+        }
+      ],
+      "canonical": "hope",
+      "category": "Verbes",
+      "fr": "espérer",
+      "construction": "hope to + verbe ; hope that + proposition ; hope for",
+      "notes": "Hope exprime un résultat souhaité. Pas de hope someone to ; dire hope that someone will.",
+      "variants": [
+        "hope",
+        "hopes",
+        "hoped",
+        "hoping"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0156",
+      "rank": 156,
+      "senses": [
+        {
+          "id": "m0156-main",
+          "fr": "décider ; se décider",
+          "construction": "decide to + verbe ; decide on + nom ; decide whether",
+          "notes": "To devant une action ; on pour un choix. Decide against + -ing pour écarter une option."
+        }
+      ],
+      "canonical": "decide",
+      "category": "Verbes",
+      "fr": "décider ; se décider",
+      "construction": "decide to + verbe ; decide on + nom ; decide whether",
+      "notes": "To devant une action ; on pour un choix. Decide against + -ing pour écarter une option.",
+      "variants": [
+        "decide",
+        "decides",
+        "decided",
+        "deciding"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0157",
+      "rank": 157,
+      "senses": [
+        {
+          "id": "m0157-main",
+          "fr": "choisir",
+          "construction": "choose + nom ; choose between ; choose to + verbe",
+          "notes": "choose–chose–chosen. Choose from un ensemble ; choose between des options."
+        }
+      ],
+      "canonical": "choose",
+      "category": "Verbes",
+      "fr": "choisir",
+      "construction": "choose + nom ; choose between ; choose to + verbe",
+      "notes": "choose–chose–chosen. Choose from un ensemble ; choose between des options.",
+      "variants": [
+        "choose",
+        "chooses",
+        "chose",
+        "chosen",
+        "choosing"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false,
+      "irregular": "choose–chose–chosen"
+    },
+    {
+      "id": "m0158",
+      "rank": 158,
+      "senses": [
+        {
+          "id": "m0158-main",
+          "fr": "permettre ; autoriser",
+          "construction": "allow someone to + verbe ; allow + -ing",
+          "notes": "Destinataire suivi de to ; sans destinataire, allow doing est possible. Ne pas dire allow to seul."
+        }
+      ],
+      "canonical": "allow",
+      "category": "Verbes",
+      "fr": "permettre ; autoriser",
+      "construction": "allow someone to + verbe ; allow + -ing",
+      "notes": "Destinataire suivi de to ; sans destinataire, allow doing est possible. Ne pas dire allow to seul.",
+      "variants": [
+        "allow",
+        "allows",
+        "allowed",
+        "allowing"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0159",
+      "rank": 159,
+      "senses": [
+        {
+          "id": "m0159-main",
+          "fr": "offrir ; proposer",
+          "construction": "offer someone something ; offer to + verbe",
+          "notes": "Offer to do = proposer de faire ; offer someone a thing = proposer ou offrir une chose."
+        }
+      ],
+      "canonical": "offer",
+      "category": "Verbes",
+      "fr": "offrir ; proposer",
+      "construction": "offer someone something ; offer to + verbe",
+      "notes": "Offer to do = proposer de faire ; offer someone a thing = proposer ou offrir une chose.",
+      "variants": [
+        "offer",
+        "offers",
+        "offered",
+        "offering"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0160",
+      "rank": 160,
+      "senses": [
+        {
+          "id": "m0160-main",
+          "fr": "envoyer",
+          "construction": "send someone something ; send something to someone",
+          "notes": "send–sent–sent. Send her a letter ou send a letter to her."
+        }
+      ],
+      "canonical": "send",
+      "category": "Verbes",
+      "fr": "envoyer",
+      "construction": "send someone something ; send something to someone",
+      "notes": "send–sent–sent. Send her a letter ou send a letter to her.",
+      "variants": [
+        "send",
+        "sends",
+        "sent",
+        "sending"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false,
+      "irregular": "send–sent–sent"
+    },
+    {
+      "id": "m0161",
+      "rank": 161,
+      "senses": [
+        {
+          "id": "m0161-main",
+          "fr": "recevoir",
+          "construction": "receive + objet / information ; receive something from",
+          "notes": "Recevoir effectivement, distinct de send : l’envoi ne prouve pas la réception."
+        }
+      ],
+      "canonical": "receive",
+      "category": "Verbes",
+      "fr": "recevoir",
+      "construction": "receive + objet / information ; receive something from",
+      "notes": "Recevoir effectivement, distinct de send : l’envoi ne prouve pas la réception.",
+      "variants": [
+        "receive",
+        "receives",
+        "received",
+        "receiving"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0162",
+      "rank": 162,
+      "senses": [
+        {
+          "id": "m0162-event",
+          "fr": "se passer ; arriver",
+          "construction": "something happens ; happen to someone ; happen to + verbe",
+          "notes": "Événement sans objet direct : what happened, pas what did happen en question neutre."
+        },
+        {
+          "id": "m0162-chance",
+          "fr": "faire quelque chose par hasard",
+          "construction": "something happens ; happen to someone ; happen to + verbe",
+          "notes": "Événement sans objet direct : what happened, pas what did happen en question neutre."
+        }
+      ],
+      "canonical": "happen",
+      "category": "Verbes",
+      "fr": "se passer ; arriver",
+      "construction": "something happens ; happen to someone ; happen to + verbe",
+      "notes": "Événement sans objet direct : what happened, pas what did happen en question neutre.",
+      "variants": [
+        "happen",
+        "happens",
+        "happened",
+        "happening"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0163",
+      "rank": 163,
+      "senses": [
+        {
+          "id": "m0163-main",
+          "fr": "devenir",
+          "construction": "become + adjectif / nom",
+          "notes": "become–became–become. Changement d’état ou de rôle ; pas de to be après become."
+        }
+      ],
+      "canonical": "become",
+      "category": "Verbes",
+      "fr": "devenir",
+      "construction": "become + adjectif / nom",
+      "notes": "become–became–become. Changement d’état ou de rôle ; pas de to be après become.",
+      "variants": [
+        "become",
+        "becomes",
+        "became",
+        "becoming"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false,
+      "irregular": "become–became–become"
+    },
+    {
+      "id": "m0164",
+      "rank": 164,
+      "senses": [
+        {
+          "id": "m0164-main",
+          "fr": "rester ; demeurer",
+          "construction": "remain + adjectif / nom ; remain in / at",
+          "notes": "Plus formel que stay dans certains contextes. Ici persistance d’un état ou d’une présence."
+        }
+      ],
+      "canonical": "remain",
+      "category": "Verbes",
+      "fr": "rester ; demeurer",
+      "construction": "remain + adjectif / nom ; remain in / at",
+      "notes": "Plus formel que stay dans certains contextes. Ici persistance d’un état ou d’une présence.",
+      "variants": [
+        "remain",
+        "remains",
+        "remained",
+        "remaining"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0165",
+      "rank": 165,
+      "senses": [
+        {
+          "id": "m0165-appearance",
+          "fr": "apparaître ; paraître dans une publication",
+          "construction": "appear + adjectif ; appear to + verbe ; appear in",
+          "notes": "Apparition et impression sont des sens distincts ; appear to be n’affirme pas une certitude."
+        },
+        {
+          "id": "m0165-seem",
+          "fr": "sembler",
+          "construction": "appear + adjectif ; appear to + verbe ; appear in",
+          "notes": "Apparition et impression sont des sens distincts ; appear to be n’affirme pas une certitude."
+        }
+      ],
+      "canonical": "appear",
+      "category": "Verbes",
+      "fr": "sembler ; apparaître",
+      "construction": "appear + adjectif ; appear to + verbe ; appear in",
+      "notes": "Apparition et impression sont des sens distincts ; appear to be n’affirme pas une certitude.",
+      "variants": [
+        "appear",
+        "appears",
+        "appeared",
+        "appearing"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0166",
+      "rank": 166,
+      "senses": [
+        {
+          "id": "m0166-main",
+          "fr": "ça me va ; ça semble bien",
+          "construction": "that sounds good ; sounds good to me",
+          "notes": "Réponse écrite courante à une proposition. Exprime une appréciation favorable, pas une perception orale à entraîner."
+        }
+      ],
+      "canonical": "sounds good",
+      "category": "Expressions quotidiennes",
+      "fr": "ça me va ; ça semble bien",
+      "construction": "that sounds good ; sounds good to me",
+      "notes": "Réponse écrite courante à une proposition. Exprime une appréciation favorable, pas une perception orale à entraîner.",
+      "variants": [
+        "sounds good"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0167",
+      "rank": 167,
+      "senses": [
+        {
+          "id": "m0167-main",
+          "fr": "d’accord ; c’est compréhensible",
+          "construction": "fair enough, + réponse",
+          "notes": "Accepte une explication ou un compromis, sans nécessairement exprimer un enthousiasme."
+        }
+      ],
+      "canonical": "fair enough",
+      "category": "Expressions quotidiennes",
+      "fr": "d’accord ; c’est compréhensible",
+      "construction": "fair enough, + réponse",
+      "notes": "Accepte une explication ou un compromis, sans nécessairement exprimer un enthousiasme.",
+      "variants": [
+        "fair enough"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0168",
+      "rank": 168,
+      "senses": [
+        {
+          "id": "m0168-main",
+          "fr": "ça nous fait un point commun ; moi aussi",
+          "construction": "that makes two of us",
+          "notes": "Réponse signalant que l’on partage la même situation ou le même sentiment."
+        }
+      ],
+      "canonical": "that makes two of us",
+      "category": "Expressions quotidiennes",
+      "fr": "ça nous fait un point commun ; moi aussi",
+      "construction": "that makes two of us",
+      "notes": "Réponse signalant que l’on partage la même situation ou le même sentiment.",
+      "variants": [
+        "that makes two of us"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0169",
+      "rank": 169,
+      "senses": [
+        {
+          "id": "m0169-main",
+          "fr": "prends ton temps",
+          "construction": "take your time (with / over something)",
+          "notes": "Invitation à ne pas se presser ; ne signifie pas que la tâche est sans échéance."
+        }
+      ],
+      "canonical": "take your time",
+      "category": "Expressions quotidiennes",
+      "fr": "prends ton temps",
+      "construction": "take your time (with / over something)",
+      "notes": "Invitation à ne pas se presser ; ne signifie pas que la tâche est sans échéance.",
+      "variants": [
+        "take your time"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0170",
+      "rank": 170,
+      "senses": [
+        {
+          "id": "m0170-main",
+          "fr": "c’est à toi de décider",
+          "construction": "it is up to someone (to decide)",
+          "notes": "La décision appartient à la personne mentionnée. Ne signifie pas monter vers quelqu’un."
+        }
+      ],
+      "canonical": "it's up to you",
+      "category": "Expressions quotidiennes",
+      "fr": "c’est à toi de décider",
+      "construction": "it is up to someone (to decide)",
+      "notes": "La décision appartient à la personne mentionnée. Ne signifie pas monter vers quelqu’un.",
+      "variants": [
+        "it's up to you",
+        "it is up to you",
+        "up to you"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0171",
+      "rank": 171,
+      "senses": [
+        {
+          "id": "m0171-main",
+          "fr": "au cas où ; par précaution",
+          "construction": "just in case + proposition ; en fin de phrase",
+          "notes": "Précaution face à une possibilité ; après in case, présent pour une éventualité future ordinaire."
+        }
+      ],
+      "canonical": "just in case",
+      "category": "Expressions quotidiennes",
+      "fr": "au cas où ; par précaution",
+      "construction": "just in case + proposition ; en fin de phrase",
+      "notes": "Précaution face à une possibilité ; après in case, présent pour une éventualité future ordinaire.",
+      "variants": [
+        "just in case"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0172",
+      "rank": 172,
+      "senses": [
+        {
+          "id": "m0172-main",
+          "fr": "comme tu voudras ; comme vous voudrez",
+          "construction": "as you wish, + action acceptée",
+          "notes": "Accepte le souhait d’autrui ; le ton peut être poli, formel ou résigné selon le contexte."
+        }
+      ],
+      "canonical": "as you wish",
+      "category": "Expressions quotidiennes",
+      "fr": "comme tu voudras ; comme vous voudrez",
+      "construction": "as you wish, + action acceptée",
+      "notes": "Accepte le souhait d’autrui ; le ton peut être poli, formel ou résigné selon le contexte.",
+      "variants": [
+        "as you wish"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0173",
+      "rank": 173,
+      "senses": [
+        {
+          "id": "m0173-main",
+          "fr": "pas de problème ; de rien",
+          "construction": "no problem, + réponse",
+          "notes": "Accepte une demande ou répond à un remerciement ; contexte informel ou neutre."
+        }
+      ],
+      "canonical": "no problem",
+      "category": "Expressions quotidiennes",
+      "fr": "pas de problème ; de rien",
+      "construction": "no problem, + réponse",
+      "notes": "Accepte une demande ou répond à un remerciement ; contexte informel ou neutre.",
+      "variants": [
+        "no problem"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0174",
+      "rank": 174,
+      "senses": [
+        {
+          "id": "m0174-main",
+          "fr": "pour être honnête ; à vrai dire",
+          "construction": "to be honest, + proposition",
+          "notes": "Introduit une opinion franche, parfois délicate ; ne signifie pas que les autres propos sont faux."
+        }
+      ],
+      "canonical": "to be honest",
+      "category": "Expressions quotidiennes",
+      "fr": "pour être honnête ; à vrai dire",
+      "construction": "to be honest, + proposition",
+      "notes": "Introduit une opinion franche, parfois délicate ; ne signifie pas que les autres propos sont faux.",
+      "variants": [
+        "to be honest"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0175",
+      "rank": 175,
+      "senses": [
+        {
+          "id": "m0175-main",
+          "fr": "si tu veux ; si cela te convient",
+          "construction": "proposition + if you like",
+          "notes": "Offre ou suggestion laissant le choix ; ne porte pas nécessairement sur le goût."
+        }
+      ],
+      "canonical": "if you like",
+      "category": "Expressions quotidiennes",
+      "fr": "si tu veux ; si cela te convient",
+      "construction": "proposition + if you like",
+      "notes": "Offre ou suggestion laissant le choix ; ne porte pas nécessairement sur le goût.",
+      "variants": [
+        "if you like"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0176",
+      "rank": 176,
+      "senses": [
+        {
+          "id": "m0176-main",
+          "fr": "autrement dit ; en d’autres termes",
+          "construction": "in other words, + reformulation",
+          "notes": "Reformule le même propos ; ne sert pas normalement à introduire un argument sans lien."
+        }
+      ],
+      "canonical": "in other words",
+      "category": "Expressions quotidiennes",
+      "fr": "autrement dit ; en d’autres termes",
+      "construction": "in other words, + reformulation",
+      "notes": "Reformule le même propos ; ne sert pas normalement à introduire un argument sans lien.",
+      "variants": [
+        "in other words"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0177",
+      "rank": 177,
+      "senses": [
+        {
+          "id": "m0177-main",
+          "fr": "je",
+          "construction": "I + verbe",
+          "notes": "Pronom sujet de première personne, toujours avec une majuscule. Me est la forme complément."
+        }
+      ],
+      "canonical": "I",
+      "category": "Pronoms, auxiliaires, contractions",
+      "fr": "je",
+      "construction": "I + verbe",
+      "notes": "Pronom sujet de première personne, toujours avec une majuscule. Me est la forme complément.",
+      "variants": [
+        "I"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0178",
+      "rank": 178,
+      "senses": [
+        {
+          "id": "m0178-main",
+          "fr": "tu ; vous ; toi",
+          "construction": "you + verbe ; verbe + you",
+          "notes": "Même forme au singulier et au pluriel, sujet et complément. Le contexte détermine tutoiement ou vouvoiement."
+        }
+      ],
+      "canonical": "you",
+      "category": "Pronoms, auxiliaires, contractions",
+      "fr": "tu ; vous ; toi",
+      "construction": "you + verbe ; verbe + you",
+      "notes": "Même forme au singulier et au pluriel, sujet et complément. Le contexte détermine tutoiement ou vouvoiement.",
+      "variants": [
+        "you"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0179",
+      "rank": 179,
+      "senses": [
+        {
+          "id": "m0179-main",
+          "fr": "il",
+          "construction": "he + verbe à la troisième personne",
+          "notes": "Pronom sujet généralement masculin ; identifier son référent dans le texte. Him est la forme complément."
+        }
+      ],
+      "canonical": "he",
+      "category": "Pronoms, auxiliaires, contractions",
+      "fr": "il",
+      "construction": "he + verbe à la troisième personne",
+      "notes": "Pronom sujet généralement masculin ; identifier son référent dans le texte. Him est la forme complément.",
+      "variants": [
+        "he"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0180",
+      "rank": 180,
+      "senses": [
+        {
+          "id": "m0180-main",
+          "fr": "elle",
+          "construction": "she + verbe à la troisième personne",
+          "notes": "Pronom sujet généralement féminin ; her est la forme complément. Vérifier le référent en lecture."
+        }
+      ],
+      "canonical": "she",
+      "category": "Pronoms, auxiliaires, contractions",
+      "fr": "elle",
+      "construction": "she + verbe à la troisième personne",
+      "notes": "Pronom sujet généralement féminin ; her est la forme complément. Vérifier le référent en lecture.",
+      "variants": [
+        "she"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0181",
+      "rank": 181,
+      "senses": [
+        {
+          "id": "m0181-main",
+          "fr": "il ; elle ; le ; la pour une chose",
+          "construction": "it comme sujet ou complément",
+          "notes": "Ici reprise d’une chose singulière déjà identifiable. Les emplois impersonnels ne sont pas évalués dans ces exemples."
+        }
+      ],
+      "canonical": "it",
+      "category": "Pronoms, auxiliaires, contractions",
+      "fr": "il ; elle ; le ; la pour une chose",
+      "construction": "it comme sujet ou complément",
+      "notes": "Ici reprise d’une chose singulière déjà identifiable. Les emplois impersonnels ne sont pas évalués dans ces exemples.",
+      "variants": [
+        "it"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0182",
+      "rank": 182,
+      "senses": [
+        {
+          "id": "m0182-main",
+          "fr": "nous",
+          "construction": "we + verbe",
+          "notes": "Pronom sujet ; us est la forme complément. We peut inclure ou exclure le lecteur selon le contexte."
+        }
+      ],
+      "canonical": "we",
+      "category": "Pronoms, auxiliaires, contractions",
+      "fr": "nous",
+      "construction": "we + verbe",
+      "notes": "Pronom sujet ; us est la forme complément. We peut inclure ou exclure le lecteur selon le contexte.",
+      "variants": [
+        "we"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0183",
+      "rank": 183,
+      "senses": [
+        {
+          "id": "m0183-state",
+          "fr": "I am : état ou identité",
+          "construction": "I’m = I am",
+          "notes": "Contraction de I am, comme verbe d’état ou auxiliaire du présent progressif ; pas de I have."
+        },
+        {
+          "id": "m0183-progressive",
+          "fr": "I am : auxiliaire d’une action en cours",
+          "construction": "I’m = I am",
+          "notes": "Contraction de I am, comme verbe d’état ou auxiliaire du présent progressif ; pas de I have."
+        }
+      ],
+      "canonical": "I'm",
+      "category": "Pronoms, auxiliaires, contractions",
+      "fr": "je suis",
+      "construction": "I’m = I am",
+      "notes": "Contraction de I am, comme verbe d’état ou auxiliaire du présent progressif ; pas de I have.",
+      "variants": [
+        "I'm",
+        "I’m"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0184",
+      "rank": 184,
+      "senses": [
+        {
+          "id": "m0184-state",
+          "fr": "you are : état ou identité",
+          "construction": "you’re = you are",
+          "notes": "Ne pas confondre you’re et your, déterminant possessif. État ou auxiliaire progressif selon la suite."
+        },
+        {
+          "id": "m0184-progressive",
+          "fr": "you are : auxiliaire d’une action en cours",
+          "construction": "you’re = you are",
+          "notes": "Ne pas confondre you’re et your, déterminant possessif. État ou auxiliaire progressif selon la suite."
+        }
+      ],
+      "canonical": "you're",
+      "category": "Pronoms, auxiliaires, contractions",
+      "fr": "tu es ; vous êtes",
+      "construction": "you’re = you are",
+      "notes": "Ne pas confondre you’re et your, déterminant possessif. État ou auxiliaire progressif selon la suite.",
+      "variants": [
+        "you're",
+        "you’re"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0185",
+      "rank": 185,
+      "senses": [
+        {
+          "id": "m0185-state",
+          "fr": "we are : état ou situation",
+          "construction": "we’re = we are",
+          "notes": "Distinguer we’re, contraction, de were, passé de be. État ou action en cours selon la suite."
+        },
+        {
+          "id": "m0185-progressive",
+          "fr": "we are : auxiliaire d’une action en cours",
+          "construction": "we’re = we are",
+          "notes": "Distinguer we’re, contraction, de were, passé de be. État ou action en cours selon la suite."
+        }
+      ],
+      "canonical": "we're",
+      "category": "Pronoms, auxiliaires, contractions",
+      "fr": "nous sommes",
+      "construction": "we’re = we are",
+      "notes": "Distinguer we’re, contraction, de were, passé de be. État ou action en cours selon la suite.",
+      "variants": [
+        "we're",
+        "we’re"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0186",
+      "rank": 186,
+      "senses": [
+        {
+          "id": "m0186-negative",
+          "fr": "do not : négation au présent",
+          "construction": "don’t = do not ; don’t + base verbale",
+          "notes": "Négation au présent avec I, you, we, they, ou impératif négatif ; he/she/it emploient doesn’t."
+        },
+        {
+          "id": "m0186-imperative",
+          "fr": "do not : impératif négatif",
+          "construction": "don’t = do not ; don’t + base verbale",
+          "notes": "Négation au présent avec I, you, we, they, ou impératif négatif ; he/she/it emploient doesn’t."
+        }
+      ],
+      "canonical": "don't",
+      "category": "Pronoms, auxiliaires, contractions",
+      "fr": "ne … pas ; ne fais pas",
+      "construction": "don’t = do not ; don’t + base verbale",
+      "notes": "Négation au présent avec I, you, we, they, ou impératif négatif ; he/she/it emploient doesn’t.",
+      "variants": [
+        "don't",
+        "don’t"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0187",
+      "rank": 187,
+      "senses": [
+        {
+          "id": "m0187-ability",
+          "fr": "incapacité",
+          "construction": "can’t = cannot ; can’t + base verbale",
+          "notes": "Incapacité, interdiction ou impossibilité déduite selon le contexte. Pas de to après can’t."
+        },
+        {
+          "id": "m0187-inference",
+          "fr": "impossibilité déduite",
+          "construction": "can’t = cannot ; can’t + base verbale",
+          "notes": "Incapacité, interdiction ou impossibilité déduite selon le contexte. Pas de to après can’t."
+        },
+        {
+          "id": "m0187-permission",
+          "fr": "interdiction",
+          "construction": "can’t = cannot ; can’t + base verbale",
+          "notes": "Incapacité, interdiction ou impossibilité déduite selon le contexte. Pas de to après can’t."
+        }
+      ],
+      "canonical": "can't",
+      "category": "Pronoms, auxiliaires, contractions",
+      "fr": "ne pas pouvoir ; ce n’est pas possible",
+      "construction": "can’t = cannot ; can’t + base verbale",
+      "notes": "Incapacité, interdiction ou impossibilité déduite selon le contexte. Pas de to après can’t.",
+      "variants": [
+        "can't",
+        "can’t",
+        "cannot"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0188",
+      "rank": 188,
+      "senses": [
+        {
+          "id": "m0188-future",
+          "fr": "will not : prévision négative",
+          "construction": "won’t = will not ; won’t + base verbale",
+          "notes": "Forme négative irrégulière de will. Peut exprimer une prévision ou un refus, selon le contexte."
+        },
+        {
+          "id": "m0188-refusal",
+          "fr": "will not : refus",
+          "construction": "won’t = will not ; won’t + base verbale",
+          "notes": "Forme négative irrégulière de will. Peut exprimer une prévision ou un refus, selon le contexte."
+        }
+      ],
+      "canonical": "won't",
+      "category": "Pronoms, auxiliaires, contractions",
+      "fr": "ne … pas au futur ; refuser de",
+      "construction": "won’t = will not ; won’t + base verbale",
+      "notes": "Forme négative irrégulière de will. Peut exprimer une prévision ou un refus, selon le contexte.",
+      "variants": [
+        "won't",
+        "won’t"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0189",
+      "rank": 189,
+      "senses": [
+        {
+          "id": "m0189-main",
+          "fr": "souvent",
+          "construction": "often avant le verbe principal ; après be",
+          "notes": "Fréquence élevée, sans impliquer toujours. How often demande une fréquence."
+        }
+      ],
+      "canonical": "often",
+      "category": "Adverbes",
+      "fr": "souvent",
+      "construction": "often avant le verbe principal ; après be",
+      "notes": "Fréquence élevée, sans impliquer toujours. How often demande une fréquence.",
+      "variants": [
+        "often"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0190",
+      "rank": 190,
+      "senses": [
+        {
+          "id": "m0190-main",
+          "fr": "habituellement ; en général",
+          "construction": "usually avant le verbe principal ; après be",
+          "notes": "Décrit le cas habituel tout en laissant place aux exceptions ; distinct de always."
+        }
+      ],
+      "canonical": "usually",
+      "category": "Adverbes",
+      "fr": "habituellement ; en général",
+      "construction": "usually avant le verbe principal ; après be",
+      "notes": "Décrit le cas habituel tout en laissant place aux exceptions ; distinct de always.",
+      "variants": [
+        "usually"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0191",
+      "rank": 191,
+      "senses": [
+        {
+          "id": "m0191-main",
+          "fr": "toujours ; chaque fois",
+          "construction": "always avant le verbe principal ; après be",
+          "notes": "Sans exception dans la situation décrite ; not always signifie pas toujours, et non jamais."
+        }
+      ],
+      "canonical": "always",
+      "category": "Adverbes",
+      "fr": "toujours ; chaque fois",
+      "construction": "always avant le verbe principal ; après be",
+      "notes": "Sans exception dans la situation décrite ; not always signifie pas toujours, et non jamais.",
+      "variants": [
+        "always"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0192",
+      "rank": 192,
+      "senses": [
+        {
+          "id": "m0192-main",
+          "fr": "jamais",
+          "construction": "never avant le verbe principal ; après auxiliaire",
+          "notes": "Porte déjà la négation : I never go, sans don’t. Never have done décrit l’absence d’expérience."
+        }
+      ],
+      "canonical": "never",
+      "category": "Adverbes",
+      "fr": "jamais",
+      "construction": "never avant le verbe principal ; après auxiliaire",
+      "notes": "Porte déjà la négation : I never go, sans don’t. Never have done décrit l’absence d’expérience.",
+      "variants": [
+        "never"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0193",
+      "rank": 193,
+      "senses": [
+        {
+          "id": "m0193-main",
+          "fr": "bientôt ; peu après",
+          "construction": "soon ; soon after + événement",
+          "notes": "Proximité temporelle dépendant du contexte ; ne donne pas une durée précise."
+        }
+      ],
+      "canonical": "soon",
+      "category": "Adverbes",
+      "fr": "bientôt ; peu après",
+      "construction": "soon ; soon after + événement",
+      "notes": "Proximité temporelle dépendant du contexte ; ne donne pas une durée précise.",
+      "variants": [
+        "soon"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0194",
+      "rank": 194,
+      "senses": [
+        {
+          "id": "m0194-main",
+          "fr": "important",
+          "construction": "important to someone ; important for something ; important to do",
+          "notes": "To pour ce qui compte aux yeux de quelqu’un ; for pour l’utilité ou l’effet sur une situation."
+        }
+      ],
+      "canonical": "important",
+      "category": "Adjectifs",
+      "fr": "important",
+      "construction": "important to someone ; important for something ; important to do",
+      "notes": "To pour ce qui compte aux yeux de quelqu’un ; for pour l’utilité ou l’effet sur une situation.",
+      "variants": [
+        "important"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0195",
+      "rank": 195,
+      "senses": [
+        {
+          "id": "m0195-main",
+          "fr": "différent ; autre",
+          "construction": "different from ; different to (UK) ; different than (US)",
+          "notes": "Différence entre éléments ; a different book = un autre livre. Les variantes de préposition dépendent de l’usage régional."
+        }
+      ],
+      "canonical": "different",
+      "category": "Adjectifs",
+      "fr": "différent ; autre",
+      "construction": "different from ; different to (UK) ; different than (US)",
+      "notes": "Différence entre éléments ; a different book = un autre livre. Les variantes de préposition dépendent de l’usage régional.",
+      "variants": [
+        "different"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0196",
+      "rank": 196,
+      "senses": [
+        {
+          "id": "m0196-main",
+          "fr": "même ; identique",
+          "construction": "the same as ; the same + nom",
+          "notes": "Généralement précédé de the : the same book. Comparaison avec as, pas than."
+        }
+      ],
+      "canonical": "same",
+      "category": "Adjectifs",
+      "fr": "même ; identique",
+      "construction": "the same as ; the same + nom",
+      "notes": "Généralement précédé de the : the same book. Comparaison avec as, pas than.",
+      "variants": [
+        "same"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0197",
+      "rank": 197,
+      "senses": [
+        {
+          "id": "m0197-main",
+          "fr": "facile",
+          "construction": "easy to + verbe ; easy for someone to",
+          "notes": "Décrit une faible difficulté ; easier et easiest pour comparaison. Easy ne signifie pas nécessairement rapide."
+        }
+      ],
+      "canonical": "easy",
+      "category": "Adjectifs",
+      "fr": "facile",
+      "construction": "easy to + verbe ; easy for someone to",
+      "notes": "Décrit une faible difficulté ; easier et easiest pour comparaison. Easy ne signifie pas nécessairement rapide.",
+      "variants": [
+        "easy",
+        "easier",
+        "easiest"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0198",
+      "rank": 198,
+      "senses": [
+        {
+          "id": "m0198-main",
+          "fr": "difficile",
+          "construction": "difficult to + verbe ; difficult for someone",
+          "notes": "Difficulté de réalisation ou de compréhension ; pas de difficult for do."
+        }
+      ],
+      "canonical": "difficult",
+      "category": "Adjectifs",
+      "fr": "difficile",
+      "construction": "difficult to + verbe ; difficult for someone",
+      "notes": "Difficulté de réalisation ou de compréhension ; pas de difficult for do.",
+      "variants": [
+        "difficult",
+        "more difficult",
+        "most difficult"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0199",
+      "rank": 199,
+      "senses": [
+        {
+          "id": "m0199-main",
+          "fr": "possible",
+          "construction": "possible to + verbe ; possible that + proposition",
+          "notes": "Indique une possibilité, pas une certitude. Possible to do, plutôt que possible for do."
+        }
+      ],
+      "canonical": "possible",
+      "category": "Adjectifs",
+      "fr": "possible",
+      "construction": "possible to + verbe ; possible that + proposition",
+      "notes": "Indique une possibilité, pas une certitude. Possible to do, plutôt que possible for do.",
+      "variants": [
+        "possible"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0200",
+      "rank": 200,
+      "senses": [
+        {
+          "id": "m0200-main",
+          "fr": "nécessaire",
+          "construction": "necessary to + verbe ; necessary for + nom",
+          "notes": "Nécessité, plus forte que simple utilité. Not necessary = pas obligatoire, et non interdit."
+        }
+      ],
+      "canonical": "necessary",
+      "category": "Adjectifs",
+      "fr": "nécessaire",
+      "construction": "necessary to + verbe ; necessary for + nom",
+      "notes": "Nécessité, plus forte que simple utilité. Not necessary = pas obligatoire, et non interdit.",
+      "variants": [
+        "necessary"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    }
+  ],
+  "examples": [
+    {
+      "id": "m0151-c1-1",
+      "unitId": "m0151",
+      "senseId": "m0151-memory",
+      "cycle": 1,
+      "en": "I forgot your name.",
+      "fr": "J’ai oublié ton nom.",
+      "target": "forgot",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0151-c1-2",
+      "unitId": "m0151",
+      "senseId": "m0151-omission",
+      "cycle": 1,
+      "en": "Do not forget your coat.",
+      "fr": "N’oublie pas ton manteau.",
+      "target": "forget",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0151-c2-1",
+      "unitId": "m0151",
+      "senseId": "m0151-omission",
+      "cycle": 2,
+      "en": "She forgot to send the message.",
+      "fr": "Elle a oublié d’envoyer le message.",
+      "target": "forgot",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0151-c2-2",
+      "unitId": "m0151",
+      "senseId": "m0151-memory",
+      "cycle": 2,
+      "en": "We had forgotten about the meeting.",
+      "fr": "Nous avions oublié la réunion.",
+      "target": "forgotten",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0151-c3-1",
+      "unitId": "m0151",
+      "senseId": "m0151-omission",
+      "cycle": 3,
+      "en": "Although I had written the date down, I forgot to check my notebook that morning.",
+      "fr": "Même si j’avais noté la date, j’ai oublié de consulter mon carnet ce matin-là.",
+      "target": "forgot",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0151-c3-2",
+      "unitId": "m0151",
+      "senseId": "m0151-memory",
+      "cycle": 3,
+      "en": "He will never forget receiving the letter that told him his first story would be published.",
+      "fr": "Il n’oubliera jamais avoir reçu la lettre lui annonçant que sa première histoire serait publiée.",
+      "target": "forget",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0152-c1-1",
+      "unitId": "m0152",
+      "senseId": "m0152-main",
+      "cycle": 1,
+      "en": "I understand the question.",
+      "fr": "Je comprends la question.",
+      "target": "understand",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0152-c1-2",
+      "unitId": "m0152",
+      "senseId": "m0152-main",
+      "cycle": 1,
+      "en": "She understood immediately.",
+      "fr": "Elle a compris immédiatement.",
+      "target": "understood",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0152-c2-1",
+      "unitId": "m0152",
+      "senseId": "m0152-main",
+      "cycle": 2,
+      "en": "Do you understand why he left early?",
+      "fr": "Comprends-tu pourquoi il est parti tôt ?",
+      "target": "understand",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0152-c2-2",
+      "unitId": "m0152",
+      "senseId": "m0152-main",
+      "cycle": 2,
+      "en": "We did not understand the last part of the letter.",
+      "fr": "Nous n’avons pas compris la dernière partie de la lettre.",
+      "target": "understand",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0152-c3-1",
+      "unitId": "m0152",
+      "senseId": "m0152-main",
+      "cycle": 3,
+      "en": "Although the words were familiar, I needed the whole paragraph to understand their meaning.",
+      "fr": "Même si les mots m’étaient familiers, j’avais besoin de tout le paragraphe pour comprendre leur sens.",
+      "target": "understand",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0152-c3-2",
+      "unitId": "m0152",
+      "senseId": "m0152-main",
+      "cycle": 3,
+      "en": "Once she understood how the two events were related, the rest of the story made sense.",
+      "fr": "Une fois qu’elle a compris le lien entre les deux événements, le reste de l’histoire est devenu clair.",
+      "target": "understood",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0153-c1-1",
+      "unitId": "m0153",
+      "senseId": "m0153-truth",
+      "cycle": 1,
+      "en": "I believe you.",
+      "fr": "Je te crois.",
+      "target": "believe",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0153-c1-2",
+      "unitId": "m0153",
+      "senseId": "m0153-trust",
+      "cycle": 1,
+      "en": "She believes in her brother.",
+      "fr": "Elle croit en son frère.",
+      "target": "believes",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0153-c2-1",
+      "unitId": "m0153",
+      "senseId": "m0153-truth",
+      "cycle": 2,
+      "en": "Do you believe that the story is true?",
+      "fr": "Crois-tu que l’histoire est vraie ?",
+      "target": "believe",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0153-c2-2",
+      "unitId": "m0153",
+      "senseId": "m0153-truth",
+      "cycle": 2,
+      "en": "He believed the message had come from his bank.",
+      "fr": "Il croyait que le message venait de sa banque.",
+      "target": "believed",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0153-c3-1",
+      "unitId": "m0153",
+      "senseId": "m0153-truth",
+      "cycle": 3,
+      "en": "Although she wanted to believe him, the evidence did not support his explanation.",
+      "fr": "Même si elle voulait le croire, les éléments disponibles ne confirmaient pas son explication.",
+      "target": "believe",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0153-c3-2",
+      "unitId": "m0153",
+      "senseId": "m0153-truth",
+      "cycle": 3,
+      "en": "We believed that the report was complete until someone pointed out the missing page.",
+      "fr": "Nous pensions que le rapport était complet jusqu’à ce que quelqu’un signale la page manquante.",
+      "target": "believed",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0154-c1-1",
+      "unitId": "m0154",
+      "senseId": "m0154-main",
+      "cycle": 1,
+      "en": "We expect rain tonight.",
+      "fr": "Nous nous attendons à de la pluie ce soir.",
+      "target": "expect",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0154-c1-2",
+      "unitId": "m0154",
+      "senseId": "m0154-main",
+      "cycle": 1,
+      "en": "I did not expect this.",
+      "fr": "Je ne m’attendais pas à cela.",
+      "target": "expect",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0154-c2-1",
+      "unitId": "m0154",
+      "senseId": "m0154-main",
+      "cycle": 2,
+      "en": "She expects to finish the report tomorrow.",
+      "fr": "Elle prévoit de terminer le rapport demain.",
+      "target": "expects",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0154-c2-2",
+      "unitId": "m0154",
+      "senseId": "m0154-main",
+      "cycle": 2,
+      "en": "Do you expect me to believe that story?",
+      "fr": "T’attends-tu à ce que je croie cette histoire ?",
+      "target": "expect",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0154-c3-1",
+      "unitId": "m0154",
+      "senseId": "m0154-main",
+      "cycle": 3,
+      "en": "Although we expected a brief reply, he sent a letter explaining every detail.",
+      "fr": "Même si nous nous attendions à une réponse brève, il a envoyé une lettre expliquant chaque détail.",
+      "target": "expected",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0154-c3-2",
+      "unitId": "m0154",
+      "senseId": "m0154-main",
+      "cycle": 3,
+      "en": "The journey took longer than we had expected because the road near the village was closed.",
+      "fr": "Le trajet a pris plus de temps que prévu parce que la route près du village était fermée.",
+      "target": "expected",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0155-c1-1",
+      "unitId": "m0155",
+      "senseId": "m0155-main",
+      "cycle": 1,
+      "en": "I hope you are well.",
+      "fr": "J’espère que tu vas bien.",
+      "target": "hope",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0155-c1-2",
+      "unitId": "m0155",
+      "senseId": "m0155-main",
+      "cycle": 1,
+      "en": "We hope for good weather.",
+      "fr": "Nous espérons du beau temps.",
+      "target": "hope",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0155-c2-1",
+      "unitId": "m0155",
+      "senseId": "m0155-main",
+      "cycle": 2,
+      "en": "She hopes to find a job near home.",
+      "fr": "Elle espère trouver un emploi près de chez elle.",
+      "target": "hopes",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0155-c2-2",
+      "unitId": "m0155",
+      "senseId": "m0155-main",
+      "cycle": 2,
+      "en": "He hoped that the message would arrive in time.",
+      "fr": "Il espérait que le message arriverait à temps.",
+      "target": "hoped",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0155-c3-1",
+      "unitId": "m0155",
+      "senseId": "m0155-main",
+      "cycle": 3,
+      "en": "Although I knew the room might already be taken, I still hoped it was available.",
+      "fr": "Même si je savais que la chambre pouvait déjà être prise, j’espérais encore qu’elle était disponible.",
+      "target": "hoped",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0155-c3-2",
+      "unitId": "m0155",
+      "senseId": "m0155-main",
+      "cycle": 3,
+      "en": "They had hoped to finish before lunch, but checking the figures took the whole afternoon.",
+      "fr": "Ils avaient espéré finir avant le déjeuner, mais la vérification des chiffres a pris tout l’après-midi.",
+      "target": "hoped",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0156-c1-1",
+      "unitId": "m0156",
+      "senseId": "m0156-main",
+      "cycle": 1,
+      "en": "You decide this time.",
+      "fr": "C’est toi qui décides cette fois.",
+      "target": "decide",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0156-c1-2",
+      "unitId": "m0156",
+      "senseId": "m0156-main",
+      "cycle": 1,
+      "en": "She decided to stay.",
+      "fr": "Elle a décidé de rester.",
+      "target": "decided",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0156-c2-1",
+      "unitId": "m0156",
+      "senseId": "m0156-main",
+      "cycle": 2,
+      "en": "Have you decided on a date for the meeting?",
+      "fr": "As-tu choisi une date pour la réunion ?",
+      "target": "decided",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0156-c2-2",
+      "unitId": "m0156",
+      "senseId": "m0156-main",
+      "cycle": 2,
+      "en": "We cannot decide whether to walk or take the bus.",
+      "fr": "Nous n’arrivons pas à décider si nous allons marcher ou prendre le bus.",
+      "target": "decide",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0156-c3-1",
+      "unitId": "m0156",
+      "senseId": "m0156-main",
+      "cycle": 3,
+      "en": "After reading the entire report, he decided against sending it without another check.",
+      "fr": "Après avoir lu tout le rapport, il a décidé de ne pas l’envoyer sans une nouvelle vérification.",
+      "target": "decided",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0156-c3-2",
+      "unitId": "m0156",
+      "senseId": "m0156-main",
+      "cycle": 3,
+      "en": "Although the first room was cheaper, they decided to choose the quieter one upstairs.",
+      "fr": "Même si la première chambre était moins chère, ils ont décidé de choisir celle du haut, plus calme.",
+      "target": "decided",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0157-c1-1",
+      "unitId": "m0157",
+      "senseId": "m0157-main",
+      "cycle": 1,
+      "en": "Choose a book.",
+      "fr": "Choisis un livre.",
+      "target": "Choose",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0157-c1-2",
+      "unitId": "m0157",
+      "senseId": "m0157-main",
+      "cycle": 1,
+      "en": "She chose the blue chair.",
+      "fr": "Elle a choisi la chaise bleue.",
+      "target": "chose",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0157-c2-1",
+      "unitId": "m0157",
+      "senseId": "m0157-main",
+      "cycle": 2,
+      "en": "We must choose between these two dates.",
+      "fr": "Nous devons choisir entre ces deux dates.",
+      "target": "choose",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0157-c2-2",
+      "unitId": "m0157",
+      "senseId": "m0157-main",
+      "cycle": 2,
+      "en": "Why have you chosen to work here?",
+      "fr": "Pourquoi as-tu choisi de travailler ici ?",
+      "target": "chosen",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0157-c3-1",
+      "unitId": "m0157",
+      "senseId": "m0157-main",
+      "cycle": 3,
+      "en": "Although there were several reliable sources, he chose the one that explained the issue most clearly.",
+      "fr": "Même s’il y avait plusieurs sources fiables, il a choisi celle qui expliquait le problème le plus clairement.",
+      "target": "chose",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0157-c3-2",
+      "unitId": "m0157",
+      "senseId": "m0157-main",
+      "cycle": 3,
+      "en": "The letter does not say which option she chose, so we need to read her later reply.",
+      "fr": "La lettre ne dit pas quelle option elle a choisie, il faut donc lire sa réponse ultérieure.",
+      "target": "chose",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0158-c1-1",
+      "unitId": "m0158",
+      "senseId": "m0158-main",
+      "cycle": 1,
+      "en": "They allow dogs here.",
+      "fr": "Ils acceptent les chiens ici.",
+      "target": "allow",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0158-c1-2",
+      "unitId": "m0158",
+      "senseId": "m0158-main",
+      "cycle": 1,
+      "en": "The school allows visitors on Fridays.",
+      "fr": "L’école autorise les visites le vendredi.",
+      "target": "allows",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0158-c2-1",
+      "unitId": "m0158",
+      "senseId": "m0158-main",
+      "cycle": 2,
+      "en": "The teacher allowed us to leave early.",
+      "fr": "Le professeur nous a autorisés à partir tôt.",
+      "target": "allowed",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0158-c2-2",
+      "unitId": "m0158",
+      "senseId": "m0158-main",
+      "cycle": 2,
+      "en": "This library does not allow eating near the books.",
+      "fr": "Cette bibliothèque n’autorise pas à manger près des livres.",
+      "target": "allow",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0158-c3-1",
+      "unitId": "m0158",
+      "senseId": "m0158-main",
+      "cycle": 3,
+      "en": "Although visitors are allowed to read the letters, they must ask permission before taking photographs.",
+      "fr": "Même si les visiteurs sont autorisés à lire les lettres, ils doivent demander la permission avant de prendre des photographies.",
+      "target": "allowed",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0158-c3-2",
+      "unitId": "m0158",
+      "senseId": "m0158-main",
+      "cycle": 3,
+      "en": "The extra time allowed her to check the whole report instead of sending an incomplete version.",
+      "fr": "Le délai supplémentaire lui a permis de vérifier tout le rapport au lieu d’envoyer une version incomplète.",
+      "target": "allowed",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0159-c1-1",
+      "unitId": "m0159",
+      "senseId": "m0159-main",
+      "cycle": 1,
+      "en": "She offered me tea.",
+      "fr": "Elle m’a proposé du thé.",
+      "target": "offered",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0159-c1-2",
+      "unitId": "m0159",
+      "senseId": "m0159-main",
+      "cycle": 1,
+      "en": "He offered to help.",
+      "fr": "Il a proposé son aide.",
+      "target": "offered",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0159-c2-1",
+      "unitId": "m0159",
+      "senseId": "m0159-main",
+      "cycle": 2,
+      "en": "The shop offers free delivery on large orders.",
+      "fr": "Le magasin propose la livraison gratuite pour les grosses commandes.",
+      "target": "offers",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0159-c2-2",
+      "unitId": "m0159",
+      "senseId": "m0159-main",
+      "cycle": 2,
+      "en": "We offered them a room for the night.",
+      "fr": "Nous leur avons proposé une chambre pour la nuit.",
+      "target": "offered",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0159-c3-1",
+      "unitId": "m0159",
+      "senseId": "m0159-main",
+      "cycle": 3,
+      "en": "Although she was busy, she offered to read the letter and explain the parts I did not understand.",
+      "fr": "Même si elle était occupée, elle a proposé de lire la lettre et de m’expliquer les passages que je ne comprenais pas.",
+      "target": "offered",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0159-c3-2",
+      "unitId": "m0159",
+      "senseId": "m0159-main",
+      "cycle": 3,
+      "en": "They had offered him the job before realizing that he would not be available until June.",
+      "fr": "Ils lui avaient proposé le poste avant de se rendre compte qu’il ne serait pas disponible avant juin.",
+      "target": "offered",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0160-c1-1",
+      "unitId": "m0160",
+      "senseId": "m0160-main",
+      "cycle": 1,
+      "en": "Send me the address.",
+      "fr": "Envoie-moi l’adresse.",
+      "target": "Send",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0160-c1-2",
+      "unitId": "m0160",
+      "senseId": "m0160-main",
+      "cycle": 1,
+      "en": "She sent a postcard.",
+      "fr": "Elle a envoyé une carte postale.",
+      "target": "sent",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0160-c2-1",
+      "unitId": "m0160",
+      "senseId": "m0160-main",
+      "cycle": 2,
+      "en": "Have you sent the report to your manager?",
+      "fr": "As-tu envoyé le rapport à ton responsable ?",
+      "target": "sent",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0160-c2-2",
+      "unitId": "m0160",
+      "senseId": "m0160-main",
+      "cycle": 2,
+      "en": "We are sending the books in two boxes.",
+      "fr": "Nous envoyons les livres dans deux cartons.",
+      "target": "sending",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0160-c3-1",
+      "unitId": "m0160",
+      "senseId": "m0160-main",
+      "cycle": 3,
+      "en": "Although he had sent the message before noon, she did not receive it until the next day.",
+      "fr": "Même s’il avait envoyé le message avant midi, elle ne l’a reçu que le lendemain.",
+      "target": "sent",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0160-c3-2",
+      "unitId": "m0160",
+      "senseId": "m0160-main",
+      "cycle": 3,
+      "en": "Please check the information carefully before you send the form, because changes may delay your request.",
+      "fr": "Vérifie soigneusement les informations avant d’envoyer le formulaire, car des modifications peuvent retarder ta demande.",
+      "target": "send",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0161-c1-1",
+      "unitId": "m0161",
+      "senseId": "m0161-main",
+      "cycle": 1,
+      "en": "We received your letter.",
+      "fr": "Nous avons reçu votre lettre.",
+      "target": "received",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0161-c1-2",
+      "unitId": "m0161",
+      "senseId": "m0161-main",
+      "cycle": 1,
+      "en": "Did you receive the parcel?",
+      "fr": "As-tu reçu le colis ?",
+      "target": "receive",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0161-c2-1",
+      "unitId": "m0161",
+      "senseId": "m0161-main",
+      "cycle": 2,
+      "en": "She receives a message from him every Sunday.",
+      "fr": "Elle reçoit un message de lui tous les dimanches.",
+      "target": "receives",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0161-c2-2",
+      "unitId": "m0161",
+      "senseId": "m0161-main",
+      "cycle": 2,
+      "en": "I have not received a reply to my request.",
+      "fr": "Je n’ai pas reçu de réponse à ma demande.",
+      "target": "received",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0161-c3-1",
+      "unitId": "m0161",
+      "senseId": "m0161-main",
+      "cycle": 3,
+      "en": "Although the office had received the form, nobody had checked whether the information was complete.",
+      "fr": "Même si le bureau avait reçu le formulaire, personne n’avait vérifié si les informations étaient complètes.",
+      "target": "received",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0161-c3-2",
+      "unitId": "m0161",
+      "senseId": "m0161-main",
+      "cycle": 3,
+      "en": "Once you receive confirmation of the appointment, write the date somewhere you will see it.",
+      "fr": "Dès que tu recevras la confirmation du rendez-vous, note la date à un endroit où tu la verras.",
+      "target": "receive",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0162-c1-1",
+      "unitId": "m0162",
+      "senseId": "m0162-event",
+      "cycle": 1,
+      "en": "What happened yesterday?",
+      "fr": "Que s’est-il passé hier ?",
+      "target": "happened",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0162-c1-2",
+      "unitId": "m0162",
+      "senseId": "m0162-event",
+      "cycle": 1,
+      "en": "These mistakes happen.",
+      "fr": "Ces erreurs arrivent.",
+      "target": "happen",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0162-c2-1",
+      "unitId": "m0162",
+      "senseId": "m0162-event",
+      "cycle": 2,
+      "en": "Do you know what happened to the missing page?",
+      "fr": "Sais-tu ce qu’il est advenu de la page manquante ?",
+      "target": "happened",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0162-c2-2",
+      "unitId": "m0162",
+      "senseId": "m0162-chance",
+      "cycle": 2,
+      "en": "I happened to see her at the library.",
+      "fr": "Je l’ai vue par hasard à la bibliothèque.",
+      "target": "happened",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0162-c3-1",
+      "unitId": "m0162",
+      "senseId": "m0162-event",
+      "cycle": 3,
+      "en": "Although everyone remembered the argument, nobody could explain what had happened just before it.",
+      "fr": "Même si tout le monde se souvenait de la dispute, personne ne pouvait expliquer ce qui s’était passé juste avant.",
+      "target": "happened",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0162-c3-2",
+      "unitId": "m0162",
+      "senseId": "m0162-chance",
+      "cycle": 3,
+      "en": "If you happen to find my notebook, please leave it on the desk near the window.",
+      "fr": "Si tu trouves mon carnet par hasard, laisse-le sur le bureau près de la fenêtre, s’il te plaît.",
+      "target": "happen",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0163-c1-1",
+      "unitId": "m0163",
+      "senseId": "m0163-main",
+      "cycle": 1,
+      "en": "She became a teacher.",
+      "fr": "Elle est devenue professeure.",
+      "target": "became",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0163-c1-2",
+      "unitId": "m0163",
+      "senseId": "m0163-main",
+      "cycle": 1,
+      "en": "The room became quiet.",
+      "fr": "La pièce est devenue silencieuse.",
+      "target": "became",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0163-c2-1",
+      "unitId": "m0163",
+      "senseId": "m0163-main",
+      "cycle": 2,
+      "en": "He is becoming more confident in his reading.",
+      "fr": "Il prend de l’assurance dans sa lecture.",
+      "target": "becoming",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0163-c2-2",
+      "unitId": "m0163",
+      "senseId": "m0163-main",
+      "cycle": 2,
+      "en": "They became aware of the mistake too late.",
+      "fr": "Ils ont pris conscience de l’erreur trop tard.",
+      "target": "became",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0163-c3-1",
+      "unitId": "m0163",
+      "senseId": "m0163-main",
+      "cycle": 3,
+      "en": "Although the first chapter seemed confusing, the relationship between the characters soon became clear.",
+      "fr": "Même si le premier chapitre semblait déroutant, la relation entre les personnages est vite devenue claire.",
+      "target": "became",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0163-c3-2",
+      "unitId": "m0163",
+      "senseId": "m0163-main",
+      "cycle": 3,
+      "en": "What had begun as a brief exchange of messages became a friendship that lasted for years.",
+      "fr": "Ce qui avait commencé par un bref échange de messages est devenu une amitié qui a duré des années.",
+      "target": "became",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0164-c1-1",
+      "unitId": "m0164",
+      "senseId": "m0164-main",
+      "cycle": 1,
+      "en": "Please remain seated.",
+      "fr": "Veuillez rester assis.",
+      "target": "remain",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0164-c1-2",
+      "unitId": "m0164",
+      "senseId": "m0164-main",
+      "cycle": 1,
+      "en": "The reason remains unclear.",
+      "fr": "La raison reste obscure.",
+      "target": "remains",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0164-c2-1",
+      "unitId": "m0164",
+      "senseId": "m0164-main",
+      "cycle": 2,
+      "en": "Only three books remained on the shelf.",
+      "fr": "Il ne restait que trois livres sur l’étagère.",
+      "target": "remained",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0164-c2-2",
+      "unitId": "m0164",
+      "senseId": "m0164-main",
+      "cycle": 2,
+      "en": "She remained calm during the discussion.",
+      "fr": "Elle est restée calme pendant la discussion.",
+      "target": "remained",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0164-c3-1",
+      "unitId": "m0164",
+      "senseId": "m0164-main",
+      "cycle": 3,
+      "en": "Although most of the report had been corrected, one important question remained unanswered.",
+      "fr": "Même si l’essentiel du rapport avait été corrigé, une question importante restait sans réponse.",
+      "target": "remained",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0164-c3-2",
+      "unitId": "m0164",
+      "senseId": "m0164-main",
+      "cycle": 3,
+      "en": "He chose to remain in the village because the people there had become like a family to him.",
+      "fr": "Il a choisi de rester au village parce que les habitants étaient devenus comme une famille pour lui.",
+      "target": "remain",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0165-c1-1",
+      "unitId": "m0165",
+      "senseId": "m0165-appearance",
+      "cycle": 1,
+      "en": "A name appeared on the screen.",
+      "fr": "Un nom est apparu à l’écran.",
+      "target": "appeared",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0165-c1-2",
+      "unitId": "m0165",
+      "senseId": "m0165-seem",
+      "cycle": 1,
+      "en": "She appears tired.",
+      "fr": "Elle semble fatiguée.",
+      "target": "appears",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0165-c2-1",
+      "unitId": "m0165",
+      "senseId": "m0165-appearance",
+      "cycle": 2,
+      "en": "His first story appeared in a small magazine.",
+      "fr": "Sa première histoire a paru dans une petite revue.",
+      "target": "appeared",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0165-c2-2",
+      "unitId": "m0165",
+      "senseId": "m0165-seem",
+      "cycle": 2,
+      "en": "The information appears to be accurate.",
+      "fr": "Les informations semblent exactes.",
+      "target": "appears",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0165-c3-1",
+      "unitId": "m0165",
+      "senseId": "m0165-seem",
+      "cycle": 3,
+      "en": "Although the two letters appear similar, they were written for very different purposes.",
+      "fr": "Même si les deux lettres semblent similaires, elles ont été écrites dans des buts très différents.",
+      "target": "appear",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0165-c3-2",
+      "unitId": "m0165",
+      "senseId": "m0165-appearance",
+      "cycle": 3,
+      "en": "A photograph appeared in the drawer that neither of us remembered putting there.",
+      "fr": "Une photographie est apparue dans le tiroir, sans qu’aucun de nous se souvienne de l’y avoir mise.",
+      "target": "appeared",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0166-c1-1",
+      "unitId": "m0166",
+      "senseId": "m0166-main",
+      "cycle": 1,
+      "en": "Lunch at one? Sounds good.",
+      "fr": "Déjeuner à une heure ? Ça me va.",
+      "target": "Sounds good",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0166-c1-2",
+      "unitId": "m0166",
+      "senseId": "m0166-main",
+      "cycle": 1,
+      "en": "That plan sounds good to me.",
+      "fr": "Ce projet me semble bien.",
+      "target": "sounds good",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0166-c2-1",
+      "unitId": "m0166",
+      "senseId": "m0166-main",
+      "cycle": 2,
+      "en": "A quiet evening with a book sounds good.",
+      "fr": "Une soirée calme avec un livre, ça me dit bien.",
+      "target": "sounds good",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0166-c2-2",
+      "unitId": "m0166",
+      "senseId": "m0166-main",
+      "cycle": 2,
+      "en": "Your idea sounds good, but we need more time.",
+      "fr": "Ton idée semble bien, mais nous avons besoin de plus de temps.",
+      "target": "sounds good",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0166-c3-1",
+      "unitId": "m0166",
+      "senseId": "m0166-main",
+      "cycle": 3,
+      "en": "Saturday sounds good, although I will need to leave before six.",
+      "fr": "Samedi me convient, même si je devrai partir avant six heures.",
+      "target": "sounds good",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0166-c3-2",
+      "unitId": "m0166",
+      "senseId": "m0166-main",
+      "cycle": 3,
+      "en": "The arrangement sounds good to everyone who has read the details of the proposal.",
+      "fr": "L’organisation proposée convient à tous ceux qui ont lu les détails de la proposition.",
+      "target": "sounds good",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0167-c1-1",
+      "unitId": "m0167",
+      "senseId": "m0167-main",
+      "cycle": 1,
+      "en": "You need more time? Fair enough.",
+      "fr": "Tu as besoin de plus de temps ? D’accord.",
+      "target": "Fair enough",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0167-c1-2",
+      "unitId": "m0167",
+      "senseId": "m0167-main",
+      "cycle": 1,
+      "en": "Fair enough, we can wait.",
+      "fr": "D’accord, nous pouvons attendre.",
+      "target": "Fair enough",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0167-c2-1",
+      "unitId": "m0167",
+      "senseId": "m0167-main",
+      "cycle": 2,
+      "en": "Fair enough, I had not thought of that.",
+      "fr": "C’est compréhensible, je n’y avais pas pensé.",
+      "target": "Fair enough",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0167-c2-2",
+      "unitId": "m0167",
+      "senseId": "m0167-main",
+      "cycle": 2,
+      "en": "If you prefer to work alone, fair enough.",
+      "fr": "Si tu préfères travailler seul, d’accord.",
+      "target": "fair enough",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0167-c3-1",
+      "unitId": "m0167",
+      "senseId": "m0167-main",
+      "cycle": 3,
+      "en": "Fair enough, the room is too small for everyone, so let us find another place.",
+      "fr": "D’accord, la salle est trop petite pour tout le monde, alors cherchons un autre endroit.",
+      "target": "Fair enough",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0167-c3-2",
+      "unitId": "m0167",
+      "senseId": "m0167-main",
+      "cycle": 3,
+      "en": "When she explained why she could not come, he replied, ‘Fair enough; we can meet next week.’",
+      "fr": "Quand elle a expliqué pourquoi elle ne pouvait pas venir, il a répondu : « D’accord, nous pouvons nous voir la semaine prochaine. »",
+      "target": "Fair enough",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0168-c1-1",
+      "unitId": "m0168",
+      "senseId": "m0168-main",
+      "cycle": 1,
+      "en": "You are tired? That makes two of us.",
+      "fr": "Tu es fatigué ? Moi aussi.",
+      "target": "That makes two of us",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0168-c1-2",
+      "unitId": "m0168",
+      "senseId": "m0168-main",
+      "cycle": 1,
+      "en": "You love this book? That makes two of us.",
+      "fr": "Tu adores ce livre ? Moi aussi.",
+      "target": "That makes two of us",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0168-c2-1",
+      "unitId": "m0168",
+      "senseId": "m0168-main",
+      "cycle": 2,
+      "en": "‘I forgot my notebook.’ ‘That makes two of us.’",
+      "fr": "« J’ai oublié mon carnet. » « Moi aussi. »",
+      "target": "That makes two of us",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0168-c2-2",
+      "unitId": "m0168",
+      "senseId": "m0168-main",
+      "cycle": 2,
+      "en": "‘I do not understand the last line.’ ‘That makes two of us.’",
+      "fr": "« Je ne comprends pas la dernière ligne. » « Moi non plus. »",
+      "target": "That makes two of us",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0168-c3-1",
+      "unitId": "m0168",
+      "senseId": "m0168-main",
+      "cycle": 3,
+      "en": "When he admitted that he was nervous about the meeting, she smiled and said, ‘That makes two of us.’",
+      "fr": "Quand il a avoué qu’il était nerveux à l’idée de la réunion, elle a souri et a dit : « Moi aussi. »",
+      "target": "That makes two of us",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0168-c3-2",
+      "unitId": "m0168",
+      "senseId": "m0168-main",
+      "cycle": 3,
+      "en": "‘I had hoped the story would end differently.’ ‘That makes two of us, although I understand the writer’s choice.’",
+      "fr": "« J’espérais que l’histoire finirait autrement. » « Moi aussi, même si je comprends le choix de l’auteur. »",
+      "target": "That makes two of us",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0169-c1-1",
+      "unitId": "m0169",
+      "senseId": "m0169-main",
+      "cycle": 1,
+      "en": "Take your time. I can wait.",
+      "fr": "Prends ton temps. Je peux attendre.",
+      "target": "Take your time",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0169-c1-2",
+      "unitId": "m0169",
+      "senseId": "m0169-main",
+      "cycle": 1,
+      "en": "Take your time with this letter.",
+      "fr": "Prends ton temps pour cette lettre.",
+      "target": "Take your time",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0169-c2-1",
+      "unitId": "m0169",
+      "senseId": "m0169-main",
+      "cycle": 2,
+      "en": "You can take your time choosing a book.",
+      "fr": "Tu peux prendre ton temps pour choisir un livre.",
+      "target": "take your time",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0169-c2-2",
+      "unitId": "m0169",
+      "senseId": "m0169-main",
+      "cycle": 2,
+      "en": "Take your time and check each figure carefully.",
+      "fr": "Prends ton temps et vérifie chaque chiffre soigneusement.",
+      "target": "Take your time",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0169-c3-1",
+      "unitId": "m0169",
+      "senseId": "m0169-main",
+      "cycle": 3,
+      "en": "Although the exercise looks easy, take your time because several words have more than one meaning.",
+      "fr": "Même si l’exercice semble facile, prends ton temps car plusieurs mots ont plus d’un sens.",
+      "target": "take your time",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0169-c3-2",
+      "unitId": "m0169",
+      "senseId": "m0169-main",
+      "cycle": 3,
+      "en": "She told me to take my time, but I knew that she needed a reply before Friday.",
+      "fr": "Elle m’a dit de prendre mon temps, mais je savais qu’il lui fallait une réponse avant vendredi.",
+      "target": "take my time",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0170-c1-1",
+      "unitId": "m0170",
+      "senseId": "m0170-main",
+      "cycle": 1,
+      "en": "It’s up to you.",
+      "fr": "C’est à toi de décider.",
+      "target": "It’s up to you",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0170-c1-2",
+      "unitId": "m0170",
+      "senseId": "m0170-main",
+      "cycle": 1,
+      "en": "Tea or coffee? It is up to you.",
+      "fr": "Thé ou café ? À toi de choisir.",
+      "target": "It is up to you",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0170-c2-1",
+      "unitId": "m0170",
+      "senseId": "m0170-main",
+      "cycle": 2,
+      "en": "We can leave now or later; it’s up to you.",
+      "fr": "Nous pouvons partir maintenant ou plus tard ; c’est toi qui décides.",
+      "target": "it’s up to you",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0170-c2-2",
+      "unitId": "m0170",
+      "senseId": "m0170-main",
+      "cycle": 2,
+      "en": "It is up to you to choose the next book.",
+      "fr": "C’est à toi de choisir le prochain livre.",
+      "target": "It is up to you",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0170-c3-1",
+      "unitId": "m0170",
+      "senseId": "m0170-main",
+      "cycle": 3,
+      "en": "Although I would prefer Saturday, it’s up to you because you have the longer journey.",
+      "fr": "Même si je préférerais samedi, c’est à toi de décider puisque ton trajet est plus long.",
+      "target": "it’s up to you",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0170-c3-2",
+      "unitId": "m0170",
+      "senseId": "m0170-main",
+      "cycle": 3,
+      "en": "I have explained both options, but it is up to you to decide which one suits your situation.",
+      "fr": "J’ai expliqué les deux possibilités, mais c’est à toi de décider laquelle convient à ta situation.",
+      "target": "it is up to you",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0171-c1-1",
+      "unitId": "m0171",
+      "senseId": "m0171-main",
+      "cycle": 1,
+      "en": "Take a pen, just in case.",
+      "fr": "Prends un stylo, au cas où.",
+      "target": "just in case",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0171-c1-2",
+      "unitId": "m0171",
+      "senseId": "m0171-main",
+      "cycle": 1,
+      "en": "I kept a copy just in case.",
+      "fr": "J’ai gardé une copie par précaution.",
+      "target": "just in case",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0171-c2-1",
+      "unitId": "m0171",
+      "senseId": "m0171-main",
+      "cycle": 2,
+      "en": "Bring your coat just in case it gets cold.",
+      "fr": "Apporte ton manteau au cas où il ferait froid.",
+      "target": "just in case",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0171-c2-2",
+      "unitId": "m0171",
+      "senseId": "m0171-main",
+      "cycle": 2,
+      "en": "She wrote down the address just in case her phone stopped working.",
+      "fr": "Elle a noté l’adresse au cas où son téléphone cesserait de fonctionner.",
+      "target": "just in case",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0171-c3-1",
+      "unitId": "m0171",
+      "senseId": "m0171-main",
+      "cycle": 3,
+      "en": "Although the report was saved online, he printed a copy just in case the connection failed.",
+      "fr": "Même si le rapport était enregistré en ligne, il en a imprimé une copie au cas où la connexion tomberait en panne.",
+      "target": "just in case",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0171-c3-2",
+      "unitId": "m0171",
+      "senseId": "m0171-main",
+      "cycle": 3,
+      "en": "We left the message with her neighbour just in case she came home before we returned.",
+      "fr": "Nous avons laissé le message chez sa voisine au cas où elle rentrerait avant notre retour.",
+      "target": "just in case",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0172-c1-1",
+      "unitId": "m0172",
+      "senseId": "m0172-main",
+      "cycle": 1,
+      "en": "As you wish, we will stay.",
+      "fr": "Comme tu voudras, nous resterons.",
+      "target": "As you wish",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0172-c1-2",
+      "unitId": "m0172",
+      "senseId": "m0172-main",
+      "cycle": 1,
+      "en": "‘Leave it here.’ ‘As you wish.’",
+      "fr": "« Laissez-le ici. » « Comme vous voudrez. »",
+      "target": "As you wish",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0172-c2-1",
+      "unitId": "m0172",
+      "senseId": "m0172-main",
+      "cycle": 2,
+      "en": "As you wish, I will send the paper version.",
+      "fr": "Comme vous le souhaitez, j’enverrai la version papier.",
+      "target": "As you wish",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0172-c2-2",
+      "unitId": "m0172",
+      "senseId": "m0172-main",
+      "cycle": 2,
+      "en": "We can meet in the library, as you wish.",
+      "fr": "Nous pouvons nous retrouver à la bibliothèque, comme tu le souhaites.",
+      "target": "as you wish",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0172-c3-1",
+      "unitId": "m0172",
+      "senseId": "m0172-main",
+      "cycle": 3,
+      "en": "Although she preferred to discuss the matter now, she replied, ‘As you wish; we can wait until tomorrow.’",
+      "fr": "Même si elle préférait discuter de la question maintenant, elle a répondu : « Comme tu voudras, nous pouvons attendre demain. »",
+      "target": "As you wish",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0172-c3-2",
+      "unitId": "m0172",
+      "senseId": "m0172-main",
+      "cycle": 3,
+      "en": "As you wish, your name will not appear in the published version of the letter.",
+      "fr": "Comme vous le souhaitez, votre nom ne figurera pas dans la version publiée de la lettre.",
+      "target": "As you wish",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0173-c1-1",
+      "unitId": "m0173",
+      "senseId": "m0173-main",
+      "cycle": 1,
+      "en": "‘Can I sit here?’ ‘No problem.’",
+      "fr": "« Je peux m’asseoir ici ? » « Pas de problème. »",
+      "target": "No problem",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0173-c1-2",
+      "unitId": "m0173",
+      "senseId": "m0173-main",
+      "cycle": 1,
+      "en": "‘Thanks for waiting.’ ‘No problem.’",
+      "fr": "« Merci d’avoir attendu. » « Pas de problème. »",
+      "target": "No problem",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0173-c2-1",
+      "unitId": "m0173",
+      "senseId": "m0173-main",
+      "cycle": 2,
+      "en": "No problem, I can send it again.",
+      "fr": "Pas de problème, je peux le renvoyer.",
+      "target": "No problem",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0173-c2-2",
+      "unitId": "m0173",
+      "senseId": "m0173-main",
+      "cycle": 2,
+      "en": "If you need another copy, no problem.",
+      "fr": "Si tu as besoin d’une autre copie, pas de problème.",
+      "target": "no problem",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0173-c3-1",
+      "unitId": "m0173",
+      "senseId": "m0173-main",
+      "cycle": 3,
+      "en": "‘I am sorry, I will be ten minutes late.’ ‘No problem; I have a book with me.’",
+      "fr": "« Désolé, j’aurai dix minutes de retard. » « Pas de problème, j’ai un livre avec moi. »",
+      "target": "No problem",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0173-c3-2",
+      "unitId": "m0173",
+      "senseId": "m0173-main",
+      "cycle": 3,
+      "en": "No problem, we can change the appointment as long as you tell us before Thursday.",
+      "fr": "Pas de problème, nous pouvons déplacer le rendez-vous à condition que vous nous préveniez avant jeudi.",
+      "target": "No problem",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0174-c1-1",
+      "unitId": "m0174",
+      "senseId": "m0174-main",
+      "cycle": 1,
+      "en": "To be honest, I am tired.",
+      "fr": "À vrai dire, je suis fatigué.",
+      "target": "To be honest",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0174-c1-2",
+      "unitId": "m0174",
+      "senseId": "m0174-main",
+      "cycle": 1,
+      "en": "I forgot, to be honest.",
+      "fr": "Pour être honnête, j’ai oublié.",
+      "target": "to be honest",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0174-c2-1",
+      "unitId": "m0174",
+      "senseId": "m0174-main",
+      "cycle": 2,
+      "en": "To be honest, I did not understand the ending.",
+      "fr": "À vrai dire, je n’ai pas compris la fin.",
+      "target": "To be honest",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0174-c2-2",
+      "unitId": "m0174",
+      "senseId": "m0174-main",
+      "cycle": 2,
+      "en": "The room is rather small, to be honest.",
+      "fr": "La chambre est plutôt petite, à vrai dire.",
+      "target": "to be honest",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0174-c3-1",
+      "unitId": "m0174",
+      "senseId": "m0174-main",
+      "cycle": 3,
+      "en": "To be honest, I had expected a more detailed reply after waiting for so long.",
+      "fr": "Pour être honnête, je m’attendais à une réponse plus détaillée après une si longue attente.",
+      "target": "To be honest",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0174-c3-2",
+      "unitId": "m0174",
+      "senseId": "m0174-main",
+      "cycle": 3,
+      "en": "Although everyone praised the report, to be honest, I thought it left several important questions unanswered.",
+      "fr": "Même si tout le monde a fait l’éloge du rapport, à vrai dire, je trouvais qu’il laissait plusieurs questions importantes sans réponse.",
+      "target": "to be honest",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0175-c1-1",
+      "unitId": "m0175",
+      "senseId": "m0175-main",
+      "cycle": 1,
+      "en": "Stay here if you like.",
+      "fr": "Reste ici si tu veux.",
+      "target": "if you like",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0175-c1-2",
+      "unitId": "m0175",
+      "senseId": "m0175-main",
+      "cycle": 1,
+      "en": "I can help, if you like.",
+      "fr": "Je peux aider, si tu veux.",
+      "target": "if you like",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0175-c2-1",
+      "unitId": "m0175",
+      "senseId": "m0175-main",
+      "cycle": 2,
+      "en": "We can read the letter together if you like.",
+      "fr": "Nous pouvons lire la lettre ensemble si tu veux.",
+      "target": "if you like",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0175-c2-2",
+      "unitId": "m0175",
+      "senseId": "m0175-main",
+      "cycle": 2,
+      "en": "If you like, I will ask whether the room is available.",
+      "fr": "Si tu veux, je demanderai si la chambre est disponible.",
+      "target": "If you like",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0175-c3-1",
+      "unitId": "m0175",
+      "senseId": "m0175-main",
+      "cycle": 3,
+      "en": "You can borrow my notebook if you like, but please bring it back before the meeting.",
+      "fr": "Tu peux emprunter mon carnet si tu veux, mais rapporte-le avant la réunion, s’il te plaît.",
+      "target": "if you like",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0175-c3-2",
+      "unitId": "m0175",
+      "senseId": "m0175-main",
+      "cycle": 3,
+      "en": "If you like, we can compare our answers after you have finished reading the whole passage.",
+      "fr": "Si tu veux, nous pouvons comparer nos réponses quand tu auras fini de lire tout le passage.",
+      "target": "If you like",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0176-c1-1",
+      "unitId": "m0176",
+      "senseId": "m0176-main",
+      "cycle": 1,
+      "en": "It is free; in other words, you pay nothing.",
+      "fr": "C’est gratuit ; autrement dit, tu ne paies rien.",
+      "target": "in other words",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0176-c1-2",
+      "unitId": "m0176",
+      "senseId": "m0176-main",
+      "cycle": 1,
+      "en": "He declined; in other words, he said no.",
+      "fr": "Il a refusé ; autrement dit, il a dit non.",
+      "target": "in other words",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0176-c2-1",
+      "unitId": "m0176",
+      "senseId": "m0176-main",
+      "cycle": 2,
+      "en": "The room is unavailable; in other words, we need another place.",
+      "fr": "La salle est indisponible ; autrement dit, il nous faut un autre endroit.",
+      "target": "in other words",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0176-c2-2",
+      "unitId": "m0176",
+      "senseId": "m0176-main",
+      "cycle": 2,
+      "en": "She works remotely; in other words, she does not need to come to the office.",
+      "fr": "Elle travaille à distance ; autrement dit, elle n’a pas besoin de venir au bureau.",
+      "target": "in other words",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0176-c3-1",
+      "unitId": "m0176",
+      "senseId": "m0176-main",
+      "cycle": 3,
+      "en": "The evidence is incomplete; in other words, we cannot yet be certain that the explanation is correct.",
+      "fr": "Les éléments de preuve sont incomplets ; autrement dit, nous ne pouvons pas encore être certains que l’explication est juste.",
+      "target": "in other words",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0176-c3-2",
+      "unitId": "m0176",
+      "senseId": "m0176-main",
+      "cycle": 3,
+      "en": "The invitation is optional; in other words, you are welcome to come, but nobody expects you to change your plans.",
+      "fr": "L’invitation est facultative ; autrement dit, tu es le bienvenu, mais personne ne s’attend à ce que tu changes tes projets.",
+      "target": "in other words",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0177-c1-1",
+      "unitId": "m0177",
+      "senseId": "m0177-main",
+      "cycle": 1,
+      "en": "I live here.",
+      "fr": "J’habite ici.",
+      "target": "I",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0177-c1-2",
+      "unitId": "m0177",
+      "senseId": "m0177-main",
+      "cycle": 1,
+      "en": "I like this book.",
+      "fr": "J’aime ce livre.",
+      "target": "I",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0177-c2-1",
+      "unitId": "m0177",
+      "senseId": "m0177-main",
+      "cycle": 2,
+      "en": "I have already read your message.",
+      "fr": "J’ai déjà lu ton message.",
+      "target": "I",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0177-c2-2",
+      "unitId": "m0177",
+      "senseId": "m0177-main",
+      "cycle": 2,
+      "en": "I did not know that the library was closed.",
+      "fr": "Je ne savais pas que la bibliothèque était fermée.",
+      "target": "I",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0177-c3-1",
+      "unitId": "m0177",
+      "senseId": "m0177-main",
+      "cycle": 3,
+      "en": "Although I wanted to help, I could not find the information you needed.",
+      "fr": "Même si je voulais aider, je n’arrivais pas à trouver les informations dont tu avais besoin.",
+      "target": "I",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0177-c3-2",
+      "unitId": "m0177",
+      "senseId": "m0177-main",
+      "cycle": 3,
+      "en": "When I opened the drawer, I found the letter that you had written before leaving.",
+      "fr": "Quand j’ai ouvert le tiroir, j’ai trouvé la lettre que tu avais écrite avant de partir.",
+      "target": "I",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0178-c1-1",
+      "unitId": "m0178",
+      "senseId": "m0178-main",
+      "cycle": 1,
+      "en": "You are early.",
+      "fr": "Tu es en avance.",
+      "target": "You",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0178-c1-2",
+      "unitId": "m0178",
+      "senseId": "m0178-main",
+      "cycle": 1,
+      "en": "I can help you.",
+      "fr": "Je peux t’aider.",
+      "target": "you",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0178-c2-1",
+      "unitId": "m0178",
+      "senseId": "m0178-main",
+      "cycle": 2,
+      "en": "Have you both read the instructions?",
+      "fr": "Avez-vous tous les deux lu les instructions ?",
+      "target": "you",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0178-c2-2",
+      "unitId": "m0178",
+      "senseId": "m0178-main",
+      "cycle": 2,
+      "en": "This message is for you, not your brother.",
+      "fr": "Ce message est pour toi, pas pour ton frère.",
+      "target": "you",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0178-c3-1",
+      "unitId": "m0178",
+      "senseId": "m0178-main",
+      "cycle": 3,
+      "en": "If you need more time, you can send your reply before the end of the week.",
+      "fr": "Si vous avez besoin de plus de temps, vous pouvez envoyer votre réponse avant la fin de la semaine.",
+      "target": "you",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0178-c3-2",
+      "unitId": "m0178",
+      "senseId": "m0178-main",
+      "cycle": 3,
+      "en": "Although we have not met, I feel that I know you through the letters you sent.",
+      "fr": "Même si nous ne nous sommes pas rencontrés, j’ai l’impression de te connaître grâce aux lettres que tu as envoyées.",
+      "target": "you",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0179-c1-1",
+      "unitId": "m0179",
+      "senseId": "m0179-main",
+      "cycle": 1,
+      "en": "He is my uncle.",
+      "fr": "C’est mon oncle.",
+      "target": "He",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0179-c1-2",
+      "unitId": "m0179",
+      "senseId": "m0179-main",
+      "cycle": 1,
+      "en": "He works nearby.",
+      "fr": "Il travaille à proximité.",
+      "target": "He",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0179-c2-1",
+      "unitId": "m0179",
+      "senseId": "m0179-main",
+      "cycle": 2,
+      "en": "Paul said he would bring the books.",
+      "fr": "Paul a dit qu’il apporterait les livres.",
+      "target": "he",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0179-c2-2",
+      "unitId": "m0179",
+      "senseId": "m0179-main",
+      "cycle": 2,
+      "en": "He has not replied to my letter yet.",
+      "fr": "Il n’a pas encore répondu à ma lettre.",
+      "target": "He",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0179-c3-1",
+      "unitId": "m0179",
+      "senseId": "m0179-main",
+      "cycle": 3,
+      "en": "Although he knew the answer, he waited until the others had finished thinking.",
+      "fr": "Même s’il connaissait la réponse, il a attendu que les autres aient fini de réfléchir.",
+      "target": "he",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0179-c3-2",
+      "unitId": "m0179",
+      "senseId": "m0179-main",
+      "cycle": 3,
+      "en": "When Tom saw the empty shelf, he realized that someone had already taken the book.",
+      "fr": "Quand Tom a vu l’étagère vide, il a compris que quelqu’un avait déjà pris le livre.",
+      "target": "he",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0180-c1-1",
+      "unitId": "m0180",
+      "senseId": "m0180-main",
+      "cycle": 1,
+      "en": "She is our teacher.",
+      "fr": "C’est notre professeure.",
+      "target": "She",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0180-c1-2",
+      "unitId": "m0180",
+      "senseId": "m0180-main",
+      "cycle": 1,
+      "en": "She knows the way.",
+      "fr": "Elle connaît le chemin.",
+      "target": "She",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0180-c2-1",
+      "unitId": "m0180",
+      "senseId": "m0180-main",
+      "cycle": 2,
+      "en": "Mina said she had received the parcel.",
+      "fr": "Mina a dit qu’elle avait reçu le colis.",
+      "target": "she",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0180-c2-2",
+      "unitId": "m0180",
+      "senseId": "m0180-main",
+      "cycle": 2,
+      "en": "She is waiting for permission to leave.",
+      "fr": "Elle attend l’autorisation de partir.",
+      "target": "She",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0180-c3-1",
+      "unitId": "m0180",
+      "senseId": "m0180-main",
+      "cycle": 3,
+      "en": "Although she had never visited the town, she recognized its name from her aunt’s letters.",
+      "fr": "Même si elle n’avait jamais visité la ville, elle a reconnu son nom grâce aux lettres de sa tante.",
+      "target": "she",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0180-c3-2",
+      "unitId": "m0180",
+      "senseId": "m0180-main",
+      "cycle": 3,
+      "en": "When Eva found the receipt, she finally understood why the price had seemed wrong.",
+      "fr": "Quand Eva a retrouvé le reçu, elle a enfin compris pourquoi le prix lui avait semblé erroné.",
+      "target": "she",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0181-c1-1",
+      "unitId": "m0181",
+      "senseId": "m0181-main",
+      "cycle": 1,
+      "en": "The box is heavy. Leave it here.",
+      "fr": "La boîte est lourde. Laisse-la ici.",
+      "target": "it",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0181-c1-2",
+      "unitId": "m0181",
+      "senseId": "m0181-main",
+      "cycle": 1,
+      "en": "I found your pen. It was under the desk.",
+      "fr": "J’ai trouvé ton stylo. Il était sous le bureau.",
+      "target": "It",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0181-c2-1",
+      "unitId": "m0181",
+      "senseId": "m0181-main",
+      "cycle": 2,
+      "en": "She read the letter and put it in a drawer.",
+      "fr": "Elle a lu la lettre et l’a mise dans un tiroir.",
+      "target": "it",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0181-c2-2",
+      "unitId": "m0181",
+      "senseId": "m0181-main",
+      "cycle": 2,
+      "en": "The door was open, so he closed it.",
+      "fr": "La porte était ouverte, alors il l’a fermée.",
+      "target": "it",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0181-c3-1",
+      "unitId": "m0181",
+      "senseId": "m0181-main",
+      "cycle": 3,
+      "en": "Although the report was brief, it contained all the information we needed to make a decision.",
+      "fr": "Même si le rapport était bref, il contenait toutes les informations nécessaires pour prendre une décision.",
+      "target": "it",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0181-c3-2",
+      "unitId": "m0181",
+      "senseId": "m0181-main",
+      "cycle": 3,
+      "en": "I kept the photograph because it reminded me of the afternoon we spent together by the river.",
+      "fr": "J’ai gardé la photographie parce qu’elle me rappelait l’après-midi que nous avions passé ensemble au bord de la rivière.",
+      "target": "it",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0182-c1-1",
+      "unitId": "m0182",
+      "senseId": "m0182-main",
+      "cycle": 1,
+      "en": "We are ready.",
+      "fr": "Nous sommes prêts.",
+      "target": "We",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0182-c1-2",
+      "unitId": "m0182",
+      "senseId": "m0182-main",
+      "cycle": 1,
+      "en": "We live upstairs.",
+      "fr": "Nous habitons à l’étage.",
+      "target": "We",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0182-c2-1",
+      "unitId": "m0182",
+      "senseId": "m0182-main",
+      "cycle": 2,
+      "en": "We have chosen a date for the meeting.",
+      "fr": "Nous avons choisi une date pour la réunion.",
+      "target": "We",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0182-c2-2",
+      "unitId": "m0182",
+      "senseId": "m0182-main",
+      "cycle": 2,
+      "en": "Do you remember where we put the keys?",
+      "fr": "Te souviens-tu de l’endroit où nous avons mis les clés ?",
+      "target": "we",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0182-c3-1",
+      "unitId": "m0182",
+      "senseId": "m0182-main",
+      "cycle": 3,
+      "en": "Although we had different opinions, we agreed that the report needed more evidence.",
+      "fr": "Même si nous avions des opinions différentes, nous étions d’accord pour dire que le rapport nécessitait davantage de preuves.",
+      "target": "we",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0182-c3-2",
+      "unitId": "m0182",
+      "senseId": "m0182-main",
+      "cycle": 3,
+      "en": "Before we sent the invitation, we checked that everyone would be available on Sunday.",
+      "fr": "Avant d’envoyer l’invitation, nous avons vérifié que tout le monde serait disponible dimanche.",
+      "target": "we",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0183-c1-1",
+      "unitId": "m0183",
+      "senseId": "m0183-state",
+      "cycle": 1,
+      "en": "I’m ready now.",
+      "fr": "Je suis prêt maintenant.",
+      "target": "I’m",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0183-c1-2",
+      "unitId": "m0183",
+      "senseId": "m0183-progressive",
+      "cycle": 1,
+      "en": "I’m waiting outside.",
+      "fr": "J’attends dehors.",
+      "target": "I’m",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0183-c2-1",
+      "unitId": "m0183",
+      "senseId": "m0183-state",
+      "cycle": 2,
+      "en": "I’m the person who sent the letter.",
+      "fr": "Je suis la personne qui a envoyé la lettre.",
+      "target": "I’m",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0183-c2-2",
+      "unitId": "m0183",
+      "senseId": "m0183-progressive",
+      "cycle": 2,
+      "en": "I’m trying to find the missing page.",
+      "fr": "J’essaie de trouver la page manquante.",
+      "target": "I’m",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0183-c3-1",
+      "unitId": "m0183",
+      "senseId": "m0183-state",
+      "cycle": 3,
+      "en": "Although I’m tired, I would like to finish the chapter before going home.",
+      "fr": "Même si je suis fatigué, j’aimerais terminer le chapitre avant de rentrer.",
+      "target": "I’m",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0183-c3-2",
+      "unitId": "m0183",
+      "senseId": "m0183-progressive",
+      "cycle": 3,
+      "en": "I’m writing to ask whether the room is still available for the dates we discussed.",
+      "fr": "Je vous écris pour demander si la chambre est encore disponible aux dates dont nous avons parlé.",
+      "target": "I’m",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0184-c1-1",
+      "unitId": "m0184",
+      "senseId": "m0184-state",
+      "cycle": 1,
+      "en": "You’re right about that.",
+      "fr": "Tu as raison sur ce point.",
+      "target": "You’re",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0184-c1-2",
+      "unitId": "m0184",
+      "senseId": "m0184-progressive",
+      "cycle": 1,
+      "en": "You’re reading my notebook.",
+      "fr": "Tu lis mon carnet.",
+      "target": "You’re",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0184-c2-1",
+      "unitId": "m0184",
+      "senseId": "m0184-state",
+      "cycle": 2,
+      "en": "I think you’re the person I need to ask.",
+      "fr": "Je crois que vous êtes la personne à qui je dois m’adresser.",
+      "target": "you’re",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0184-c2-2",
+      "unitId": "m0184",
+      "senseId": "m0184-progressive",
+      "cycle": 2,
+      "en": "You’re making good progress with this text.",
+      "fr": "Tu progresses bien dans la lecture de ce texte.",
+      "target": "You’re",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0184-c3-1",
+      "unitId": "m0184",
+      "senseId": "m0184-state",
+      "cycle": 3,
+      "en": "Although you’re familiar with the story, the new ending may still surprise you.",
+      "fr": "Même si tu connais l’histoire, la nouvelle fin peut encore te surprendre.",
+      "target": "you’re",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0184-c3-2",
+      "unitId": "m0184",
+      "senseId": "m0184-progressive",
+      "cycle": 3,
+      "en": "If you’re looking for the original letter, it is in the drawer beside the window.",
+      "fr": "Si tu cherches la lettre originale, elle est dans le tiroir près de la fenêtre.",
+      "target": "you’re",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0185-c1-1",
+      "unitId": "m0185",
+      "senseId": "m0185-state",
+      "cycle": 1,
+      "en": "We’re nearly there.",
+      "fr": "Nous y sommes presque.",
+      "target": "We’re",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0185-c1-2",
+      "unitId": "m0185",
+      "senseId": "m0185-progressive",
+      "cycle": 1,
+      "en": "We’re waiting for a reply.",
+      "fr": "Nous attendons une réponse.",
+      "target": "We’re",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0185-c2-1",
+      "unitId": "m0185",
+      "senseId": "m0185-state",
+      "cycle": 2,
+      "en": "We’re pleased that you can join us.",
+      "fr": "Nous sommes heureux que tu puisses te joindre à nous.",
+      "target": "We’re",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0185-c2-2",
+      "unitId": "m0185",
+      "senseId": "m0185-progressive",
+      "cycle": 2,
+      "en": "We’re checking the figures before the meeting.",
+      "fr": "Nous vérifions les chiffres avant la réunion.",
+      "target": "We’re",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0185-c3-1",
+      "unitId": "m0185",
+      "senseId": "m0185-state",
+      "cycle": 3,
+      "en": "Although we’re not certain what happened, we know that the letter arrived too late.",
+      "fr": "Même si nous ne sommes pas certains de ce qui s’est passé, nous savons que la lettre est arrivée trop tard.",
+      "target": "we’re",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0185-c3-2",
+      "unitId": "m0185",
+      "senseId": "m0185-progressive",
+      "cycle": 3,
+      "en": "We’re writing to explain why the appointment has been moved to the following week.",
+      "fr": "Nous vous écrivons pour expliquer pourquoi le rendez-vous a été reporté à la semaine suivante.",
+      "target": "We’re",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0186-c1-1",
+      "unitId": "m0186",
+      "senseId": "m0186-negative",
+      "cycle": 1,
+      "en": "I don’t know her.",
+      "fr": "Je ne la connais pas.",
+      "target": "don’t",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0186-c1-2",
+      "unitId": "m0186",
+      "senseId": "m0186-imperative",
+      "cycle": 1,
+      "en": "Don’t open that drawer.",
+      "fr": "N’ouvre pas ce tiroir.",
+      "target": "Don’t",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0186-c2-1",
+      "unitId": "m0186",
+      "senseId": "m0186-negative",
+      "cycle": 2,
+      "en": "We don’t need to leave before lunch.",
+      "fr": "Nous n’avons pas besoin de partir avant le déjeuner.",
+      "target": "don’t",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0186-c2-2",
+      "unitId": "m0186",
+      "senseId": "m0186-negative",
+      "cycle": 2,
+      "en": "They don’t understand why the office is closed.",
+      "fr": "Ils ne comprennent pas pourquoi le bureau est fermé.",
+      "target": "don’t",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0186-c3-1",
+      "unitId": "m0186",
+      "senseId": "m0186-negative",
+      "cycle": 3,
+      "en": "Although I don’t agree with his decision, I can understand why he made it.",
+      "fr": "Même si je ne suis pas d’accord avec sa décision, je peux comprendre pourquoi il l’a prise.",
+      "target": "don’t",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0186-c3-2",
+      "unitId": "m0186",
+      "senseId": "m0186-imperative",
+      "cycle": 3,
+      "en": "Don’t send the report until you have checked that every page is in the right order.",
+      "fr": "N’envoie pas le rapport avant d’avoir vérifié que toutes les pages sont dans le bon ordre.",
+      "target": "Don’t",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0187-c1-1",
+      "unitId": "m0187",
+      "senseId": "m0187-ability",
+      "cycle": 1,
+      "en": "I can’t find my bag.",
+      "fr": "Je n’arrive pas à trouver mon sac.",
+      "target": "can’t",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0187-c1-2",
+      "unitId": "m0187",
+      "senseId": "m0187-inference",
+      "cycle": 1,
+      "en": "That can’t be true.",
+      "fr": "Ce n’est pas possible que ce soit vrai.",
+      "target": "can’t",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0187-c2-1",
+      "unitId": "m0187",
+      "senseId": "m0187-permission",
+      "cycle": 2,
+      "en": "You can’t enter without a ticket.",
+      "fr": "Vous ne pouvez pas entrer sans billet.",
+      "target": "can’t",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0187-c2-2",
+      "unitId": "m0187",
+      "senseId": "m0187-ability",
+      "cycle": 2,
+      "en": "She can’t come because she is working.",
+      "fr": "Elle ne peut pas venir parce qu’elle travaille.",
+      "target": "can’t",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0187-c3-1",
+      "unitId": "m0187",
+      "senseId": "m0187-inference",
+      "cycle": 3,
+      "en": "He can’t have written this letter yesterday; it was already in my drawer last week.",
+      "fr": "Il ne peut pas avoir écrit cette lettre hier : elle était déjà dans mon tiroir la semaine dernière.",
+      "target": "can’t",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0187-c3-2",
+      "unitId": "m0187",
+      "senseId": "m0187-permission",
+      "cycle": 3,
+      "en": "Although we have permission to read the documents, we can’t remove them from the library.",
+      "fr": "Même si nous avons l’autorisation de lire les documents, nous ne pouvons pas les sortir de la bibliothèque.",
+      "target": "can’t",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0188-c1-1",
+      "unitId": "m0188",
+      "senseId": "m0188-future",
+      "cycle": 1,
+      "en": "I won’t be late.",
+      "fr": "Je ne serai pas en retard.",
+      "target": "won’t",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0188-c1-2",
+      "unitId": "m0188",
+      "senseId": "m0188-refusal",
+      "cycle": 1,
+      "en": "He won’t answer my question.",
+      "fr": "Il refuse de répondre à ma question.",
+      "target": "won’t",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0188-c2-1",
+      "unitId": "m0188",
+      "senseId": "m0188-future",
+      "cycle": 2,
+      "en": "The library won’t open until Monday.",
+      "fr": "La bibliothèque n’ouvrira pas avant lundi.",
+      "target": "won’t",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0188-c2-2",
+      "unitId": "m0188",
+      "senseId": "m0188-refusal",
+      "cycle": 2,
+      "en": "She won’t change her mind about the trip.",
+      "fr": "Elle refuse de changer d’avis au sujet du voyage.",
+      "target": "won’t",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0188-c3-1",
+      "unitId": "m0188",
+      "senseId": "m0188-future",
+      "cycle": 3,
+      "en": "Although the report is nearly finished, it won’t be available before the meeting.",
+      "fr": "Même si le rapport est presque terminé, il ne sera pas disponible avant la réunion.",
+      "target": "won’t",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0188-c3-2",
+      "unitId": "m0188",
+      "senseId": "m0188-refusal",
+      "cycle": 3,
+      "en": "They won’t allow visitors to take photographs, even when no other readers are present.",
+      "fr": "Ils refusent d’autoriser les visiteurs à prendre des photographies, même quand aucun autre lecteur n’est présent.",
+      "target": "won’t",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0189-c1-1",
+      "unitId": "m0189",
+      "senseId": "m0189-main",
+      "cycle": 1,
+      "en": "She often walks home.",
+      "fr": "Elle rentre souvent à pied.",
+      "target": "often",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0189-c1-2",
+      "unitId": "m0189",
+      "senseId": "m0189-main",
+      "cycle": 1,
+      "en": "We are often late.",
+      "fr": "Nous sommes souvent en retard.",
+      "target": "often",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0189-c2-1",
+      "unitId": "m0189",
+      "senseId": "m0189-main",
+      "cycle": 2,
+      "en": "How often do you visit this library?",
+      "fr": "À quelle fréquence viens-tu dans cette bibliothèque ?",
+      "target": "often",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0189-c2-2",
+      "unitId": "m0189",
+      "senseId": "m0189-main",
+      "cycle": 2,
+      "en": "He often leaves his notebook on the kitchen table.",
+      "fr": "Il laisse souvent son carnet sur la table de la cuisine.",
+      "target": "often",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0189-c3-1",
+      "unitId": "m0189",
+      "senseId": "m0189-main",
+      "cycle": 3,
+      "en": "Although they lived far apart, they often wrote to each other about the books they were reading.",
+      "fr": "Même s’ils habitaient loin l’un de l’autre, ils s’écrivaient souvent au sujet des livres qu’ils lisaient.",
+      "target": "often",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0189-c3-2",
+      "unitId": "m0189",
+      "senseId": "m0189-main",
+      "cycle": 3,
+      "en": "A word that appears often in a story may have a different meaning each time, so check the context.",
+      "fr": "Un mot qui apparaît souvent dans une histoire peut avoir un sens différent à chaque occurrence ; vérifie donc le contexte.",
+      "target": "often",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0190-c1-1",
+      "unitId": "m0190",
+      "senseId": "m0190-main",
+      "cycle": 1,
+      "en": "I usually read at night.",
+      "fr": "Je lis habituellement le soir.",
+      "target": "usually",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0190-c1-2",
+      "unitId": "m0190",
+      "senseId": "m0190-main",
+      "cycle": 1,
+      "en": "The shop is usually quiet.",
+      "fr": "Le magasin est généralement calme.",
+      "target": "usually",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0190-c2-1",
+      "unitId": "m0190",
+      "senseId": "m0190-main",
+      "cycle": 2,
+      "en": "She usually replies within two days.",
+      "fr": "Elle répond habituellement dans les deux jours.",
+      "target": "usually",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0190-c2-2",
+      "unitId": "m0190",
+      "senseId": "m0190-main",
+      "cycle": 2,
+      "en": "We do not usually meet on Fridays.",
+      "fr": "Nous ne nous retrouvons pas habituellement le vendredi.",
+      "target": "usually",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0190-c3-1",
+      "unitId": "m0190",
+      "senseId": "m0190-main",
+      "cycle": 3,
+      "en": "Although he usually worked alone, he asked a colleague to check the figures this time.",
+      "fr": "Même s’il travaillait habituellement seul, il a demandé cette fois à un collègue de vérifier les chiffres.",
+      "target": "usually",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0190-c3-2",
+      "unitId": "m0190",
+      "senseId": "m0190-main",
+      "cycle": 3,
+      "en": "The letters usually arrived before lunch, which is why she was surprised to find one in the evening.",
+      "fr": "Les lettres arrivaient habituellement avant le déjeuner, c’est pourquoi elle a été surprise d’en trouver une le soir.",
+      "target": "usually",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0191-c1-1",
+      "unitId": "m0191",
+      "senseId": "m0191-main",
+      "cycle": 1,
+      "en": "She always brings a book.",
+      "fr": "Elle apporte toujours un livre.",
+      "target": "always",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0191-c1-2",
+      "unitId": "m0191",
+      "senseId": "m0191-main",
+      "cycle": 1,
+      "en": "You are always welcome.",
+      "fr": "Tu es toujours le bienvenu.",
+      "target": "always",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0191-c2-1",
+      "unitId": "m0191",
+      "senseId": "m0191-main",
+      "cycle": 2,
+      "en": "He does not always understand the joke.",
+      "fr": "Il ne comprend pas toujours la plaisanterie.",
+      "target": "always",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0191-c2-2",
+      "unitId": "m0191",
+      "senseId": "m0191-main",
+      "cycle": 2,
+      "en": "We always check the address before sending a parcel.",
+      "fr": "Nous vérifions toujours l’adresse avant d’envoyer un colis.",
+      "target": "always",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0191-c3-1",
+      "unitId": "m0191",
+      "senseId": "m0191-main",
+      "cycle": 3,
+      "en": "Although the two sisters often disagreed, they always helped each other when it mattered.",
+      "fr": "Même si les deux sœurs étaient souvent en désaccord, elles s’entraidaient toujours quand c’était important.",
+      "target": "always",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0191-c3-2",
+      "unitId": "m0191",
+      "senseId": "m0191-main",
+      "cycle": 3,
+      "en": "A longer answer is not always a better answer; sometimes a brief explanation is clearer.",
+      "fr": "Une réponse plus longue n’est pas toujours meilleure ; une brève explication est parfois plus claire.",
+      "target": "always",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0192-c1-1",
+      "unitId": "m0192",
+      "senseId": "m0192-main",
+      "cycle": 1,
+      "en": "I never drink coffee.",
+      "fr": "Je ne bois jamais de café.",
+      "target": "never",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0192-c1-2",
+      "unitId": "m0192",
+      "senseId": "m0192-main",
+      "cycle": 1,
+      "en": "She has never been here.",
+      "fr": "Elle n’est jamais venue ici.",
+      "target": "never",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0192-c2-1",
+      "unitId": "m0192",
+      "senseId": "m0192-main",
+      "cycle": 2,
+      "en": "He never leaves without checking the door.",
+      "fr": "Il ne part jamais sans vérifier la porte.",
+      "target": "never",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0192-c2-2",
+      "unitId": "m0192",
+      "senseId": "m0192-main",
+      "cycle": 2,
+      "en": "We had never seen the original photograph.",
+      "fr": "Nous n’avions jamais vu la photographie originale.",
+      "target": "never",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0192-c3-1",
+      "unitId": "m0192",
+      "senseId": "m0192-main",
+      "cycle": 3,
+      "en": "Although they exchanged letters for years, they never had an opportunity to meet in person.",
+      "fr": "Même s’ils ont échangé des lettres pendant des années, ils n’ont jamais eu l’occasion de se rencontrer en personne.",
+      "target": "never",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0192-c3-2",
+      "unitId": "m0192",
+      "senseId": "m0192-main",
+      "cycle": 3,
+      "en": "She promised that she would never forget the people who had helped her when she first arrived.",
+      "fr": "Elle a promis qu’elle n’oublierait jamais les personnes qui l’avaient aidée à son arrivée.",
+      "target": "never",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0193-c1-1",
+      "unitId": "m0193",
+      "senseId": "m0193-main",
+      "cycle": 1,
+      "en": "See you soon.",
+      "fr": "À bientôt.",
+      "target": "soon",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0193-c1-2",
+      "unitId": "m0193",
+      "senseId": "m0193-main",
+      "cycle": 1,
+      "en": "The bus will arrive soon.",
+      "fr": "Le bus arrivera bientôt.",
+      "target": "soon",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0193-c2-1",
+      "unitId": "m0193",
+      "senseId": "m0193-main",
+      "cycle": 2,
+      "en": "She left soon after the meeting ended.",
+      "fr": "Elle est partie peu après la fin de la réunion.",
+      "target": "soon",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0193-c2-2",
+      "unitId": "m0193",
+      "senseId": "m0193-main",
+      "cycle": 2,
+      "en": "I hope to receive your reply soon.",
+      "fr": "J’espère recevoir ta réponse bientôt.",
+      "target": "soon",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0193-c3-1",
+      "unitId": "m0193",
+      "senseId": "m0193-main",
+      "cycle": 3,
+      "en": "Although the first page was difficult, he soon realized that the rest of the story was easier.",
+      "fr": "Même si la première page était difficile, il a vite compris que le reste de l’histoire était plus facile.",
+      "target": "soon",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0193-c3-2",
+      "unitId": "m0193",
+      "senseId": "m0193-main",
+      "cycle": 3,
+      "en": "We should decide soon because the room may no longer be available by the end of the week.",
+      "fr": "Nous devrions décider bientôt car la chambre risque de ne plus être disponible à la fin de la semaine.",
+      "target": "soon",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0194-c1-1",
+      "unitId": "m0194",
+      "senseId": "m0194-main",
+      "cycle": 1,
+      "en": "This date is important.",
+      "fr": "Cette date est importante.",
+      "target": "important",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0194-c1-2",
+      "unitId": "m0194",
+      "senseId": "m0194-main",
+      "cycle": 1,
+      "en": "Your friendship is important to me.",
+      "fr": "Ton amitié compte beaucoup pour moi.",
+      "target": "important",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0194-c2-1",
+      "unitId": "m0194",
+      "senseId": "m0194-main",
+      "cycle": 2,
+      "en": "It is important to keep the receipt.",
+      "fr": "Il est important de garder le reçu.",
+      "target": "important",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0194-c2-2",
+      "unitId": "m0194",
+      "senseId": "m0194-main",
+      "cycle": 2,
+      "en": "Sleep is important for clear thinking.",
+      "fr": "Le sommeil est important pour penser clairement.",
+      "target": "important",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0194-c3-1",
+      "unitId": "m0194",
+      "senseId": "m0194-main",
+      "cycle": 3,
+      "en": "Although the letter was brief, it contained an important detail that changed our understanding of the story.",
+      "fr": "Même si la lettre était brève, elle contenait un détail important qui a changé notre compréhension de l’histoire.",
+      "target": "important",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0194-c3-2",
+      "unitId": "m0194",
+      "senseId": "m0194-main",
+      "cycle": 3,
+      "en": "Before making a decision, ask which information is most important for the choice you have to make.",
+      "fr": "Avant de prendre une décision, demande-toi quelles informations sont les plus importantes pour le choix à faire.",
+      "target": "important",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0195-c1-1",
+      "unitId": "m0195",
+      "senseId": "m0195-main",
+      "cycle": 1,
+      "en": "We chose different books.",
+      "fr": "Nous avons choisi des livres différents.",
+      "target": "different",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0195-c1-2",
+      "unitId": "m0195",
+      "senseId": "m0195-main",
+      "cycle": 1,
+      "en": "Try a different key.",
+      "fr": "Essaie une autre clé.",
+      "target": "different",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0195-c2-1",
+      "unitId": "m0195",
+      "senseId": "m0195-main",
+      "cycle": 2,
+      "en": "Her reply was different from what I expected.",
+      "fr": "Sa réponse était différente de ce que j’attendais.",
+      "target": "different",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0195-c2-2",
+      "unitId": "m0195",
+      "senseId": "m0195-main",
+      "cycle": 2,
+      "en": "The same word can have several different meanings.",
+      "fr": "Le même mot peut avoir plusieurs sens différents.",
+      "target": "different",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0195-c3-1",
+      "unitId": "m0195",
+      "senseId": "m0195-main",
+      "cycle": 3,
+      "en": "Although the two rooms cost the same, they were very different in size and comfort.",
+      "fr": "Même si les deux chambres coûtaient le même prix, elles différaient beaucoup par leur taille et leur confort.",
+      "target": "different",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0195-c3-2",
+      "unitId": "m0195",
+      "senseId": "m0195-main",
+      "cycle": 3,
+      "en": "Each reader had a different explanation for why the character chose to leave without saying goodbye.",
+      "fr": "Chaque lecteur avait une explication différente du départ du personnage sans dire au revoir.",
+      "target": "different",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0196-c1-1",
+      "unitId": "m0196",
+      "senseId": "m0196-main",
+      "cycle": 1,
+      "en": "We have the same name.",
+      "fr": "Nous avons le même nom.",
+      "target": "same",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0196-c1-2",
+      "unitId": "m0196",
+      "senseId": "m0196-main",
+      "cycle": 1,
+      "en": "The price is the same.",
+      "fr": "Le prix est le même.",
+      "target": "same",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0196-c2-1",
+      "unitId": "m0196",
+      "senseId": "m0196-main",
+      "cycle": 2,
+      "en": "She works in the same office as her brother.",
+      "fr": "Elle travaille dans le même bureau que son frère.",
+      "target": "same",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0196-c2-2",
+      "unitId": "m0196",
+      "senseId": "m0196-main",
+      "cycle": 2,
+      "en": "Did you make the same mistake again?",
+      "fr": "As-tu encore fait la même erreur ?",
+      "target": "same",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0196-c3-1",
+      "unitId": "m0196",
+      "senseId": "m0196-main",
+      "cycle": 3,
+      "en": "Although the letters described the same event, they gave very different impressions of what had happened.",
+      "fr": "Même si les lettres décrivaient le même événement, elles donnaient des impressions très différentes de ce qui s’était passé.",
+      "target": "same",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0196-c3-2",
+      "unitId": "m0196",
+      "senseId": "m0196-main",
+      "cycle": 3,
+      "en": "Understanding a familiar sentence is not the same as understanding a new sentence that uses the same words differently.",
+      "fr": "Comprendre une phrase familière n’est pas la même chose que comprendre une nouvelle phrase qui utilise les mêmes mots différemment.",
+      "target": "same",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0197-c1-1",
+      "unitId": "m0197",
+      "senseId": "m0197-main",
+      "cycle": 1,
+      "en": "This question is easy.",
+      "fr": "Cette question est facile.",
+      "target": "easy",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0197-c1-2",
+      "unitId": "m0197",
+      "senseId": "m0197-main",
+      "cycle": 1,
+      "en": "The door is easy to open.",
+      "fr": "La porte est facile à ouvrir.",
+      "target": "easy",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0197-c2-1",
+      "unitId": "m0197",
+      "senseId": "m0197-main",
+      "cycle": 2,
+      "en": "It was easy for her to find the address.",
+      "fr": "Il lui a été facile de trouver l’adresse.",
+      "target": "easy",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0197-c2-2",
+      "unitId": "m0197",
+      "senseId": "m0197-main",
+      "cycle": 2,
+      "en": "The second chapter is easier than the first.",
+      "fr": "Le deuxième chapitre est plus facile que le premier.",
+      "target": "easier",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0197-c3-1",
+      "unitId": "m0197",
+      "senseId": "m0197-main",
+      "cycle": 3,
+      "en": "Although the words looked easy, the sentence was difficult to understand without the previous paragraph.",
+      "fr": "Même si les mots semblaient faciles, la phrase était difficile à comprendre sans le paragraphe précédent.",
+      "target": "easy",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0197-c3-2",
+      "unitId": "m0197",
+      "senseId": "m0197-main",
+      "cycle": 3,
+      "en": "Keeping the letters in order made it easier to see how their relationship had changed over time.",
+      "fr": "Garder les lettres dans l’ordre a permis de voir plus facilement comment leur relation avait changé au fil du temps.",
+      "target": "easier",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0198-c1-1",
+      "unitId": "m0198",
+      "senseId": "m0198-main",
+      "cycle": 1,
+      "en": "That is a difficult question.",
+      "fr": "C’est une question difficile.",
+      "target": "difficult",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0198-c1-2",
+      "unitId": "m0198",
+      "senseId": "m0198-main",
+      "cycle": 1,
+      "en": "The handwriting is difficult to read.",
+      "fr": "L’écriture est difficile à lire.",
+      "target": "difficult",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0198-c2-1",
+      "unitId": "m0198",
+      "senseId": "m0198-main",
+      "cycle": 2,
+      "en": "It was difficult for him to explain his choice.",
+      "fr": "Il lui était difficile d’expliquer son choix.",
+      "target": "difficult",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0198-c2-2",
+      "unitId": "m0198",
+      "senseId": "m0198-main",
+      "cycle": 2,
+      "en": "The report became more difficult to follow near the end.",
+      "fr": "Le rapport est devenu plus difficile à suivre vers la fin.",
+      "target": "more difficult",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0198-c3-1",
+      "unitId": "m0198",
+      "senseId": "m0198-main",
+      "cycle": 3,
+      "en": "Although she knew most of the words, she found it difficult to understand why the writer was angry.",
+      "fr": "Même si elle connaissait la plupart des mots, elle avait du mal à comprendre pourquoi l’auteur était en colère.",
+      "target": "difficult",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0198-c3-2",
+      "unitId": "m0198",
+      "senseId": "m0198-main",
+      "cycle": 3,
+      "en": "The most difficult part was deciding which details mattered and which could be left out of the summary.",
+      "fr": "Le plus difficile était de décider quels détails comptaient et lesquels pouvaient être omis du résumé.",
+      "target": "most difficult",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0199-c1-1",
+      "unitId": "m0199",
+      "senseId": "m0199-main",
+      "cycle": 1,
+      "en": "Is that possible?",
+      "fr": "Est-ce possible ?",
+      "target": "possible",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0199-c1-2",
+      "unitId": "m0199",
+      "senseId": "m0199-main",
+      "cycle": 1,
+      "en": "We found a possible solution.",
+      "fr": "Nous avons trouvé une solution possible.",
+      "target": "possible",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0199-c2-1",
+      "unitId": "m0199",
+      "senseId": "m0199-main",
+      "cycle": 2,
+      "en": "Is it possible to change the appointment?",
+      "fr": "Est-il possible de déplacer le rendez-vous ?",
+      "target": "possible",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0199-c2-2",
+      "unitId": "m0199",
+      "senseId": "m0199-main",
+      "cycle": 2,
+      "en": "It is possible that she has already left.",
+      "fr": "Il est possible qu’elle soit déjà partie.",
+      "target": "possible",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0199-c3-1",
+      "unitId": "m0199",
+      "senseId": "m0199-main",
+      "cycle": 3,
+      "en": "Although the explanation is possible, we do not have enough evidence to say that it is correct.",
+      "fr": "Même si cette explication est possible, nous n’avons pas assez d’éléments pour dire qu’elle est juste.",
+      "target": "possible",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0199-c3-2",
+      "unitId": "m0199",
+      "senseId": "m0199-main",
+      "cycle": 3,
+      "en": "Please send your reply as soon as possible so that we can offer the remaining places to other readers.",
+      "fr": "Envoie ta réponse dès que possible pour que nous puissions proposer les places restantes à d’autres lecteurs.",
+      "target": "possible",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0200-c1-1",
+      "unitId": "m0200",
+      "senseId": "m0200-main",
+      "cycle": 1,
+      "en": "A ticket is necessary.",
+      "fr": "Un billet est nécessaire.",
+      "target": "necessary",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0200-c1-2",
+      "unitId": "m0200",
+      "senseId": "m0200-main",
+      "cycle": 1,
+      "en": "That is not necessary.",
+      "fr": "Ce n’est pas nécessaire.",
+      "target": "necessary",
+      "context": "Lecture guidée · cycle 1",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0200-c2-1",
+      "unitId": "m0200",
+      "senseId": "m0200-main",
+      "cycle": 2,
+      "en": "It is necessary to complete every section of the form.",
+      "fr": "Il est nécessaire de remplir toutes les parties du formulaire.",
+      "target": "necessary",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0200-c2-2",
+      "unitId": "m0200",
+      "senseId": "m0200-main",
+      "cycle": 2,
+      "en": "She brought the documents necessary for the meeting.",
+      "fr": "Elle a apporté les documents nécessaires à la réunion.",
+      "target": "necessary",
+      "context": "Lecture guidée · cycle 2",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0200-c3-1",
+      "unitId": "m0200",
+      "senseId": "m0200-main",
+      "cycle": 3,
+      "en": "Although the note was short, it contained all the information necessary to understand why he had left.",
+      "fr": "Même si le mot était court, il contenait toutes les informations nécessaires pour comprendre pourquoi il était parti.",
+      "target": "necessary",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0200-c3-2",
+      "unitId": "m0200",
+      "senseId": "m0200-main",
+      "cycle": 3,
+      "en": "It is not necessary to translate every word if you can already understand the meaning of the whole sentence.",
+      "fr": "Il n’est pas nécessaire de traduire chaque mot si tu comprends déjà le sens de toute la phrase.",
+      "target": "necessary",
+      "context": "Lecture guidée · cycle 3",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    }
+  ]
+}
