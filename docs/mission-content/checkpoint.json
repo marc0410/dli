@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "batches": [
+    {
+      "path": "docs/mission-content/batches/0001-0050.json",
+      "sha256": "1034c3b30b5d46160bdd9f03e8b6c2e416d30421904fc787383779d30d616720",
+      "units": 50
+    },
+    {
+      "path": "docs/mission-content/batches/0051-0100.json",
+      "sha256": "0791aecd13c092900e8ab9cce45b3a1a8a0972d0314d2c7601ec084cce28018d",
+      "units": 50
+    },
+    {
+      "path": "docs/mission-content/batches/0101-0126.json",
+      "sha256": "68c1008e90de811f59f5e98a915c3b30cf03fcb1d12be42502b0b56c8b35837a",
+      "units": 26
+    }
+  ]
+}

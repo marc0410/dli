@@ -1,0 +1,5493 @@
+{
+  "version": 1,
+  "units": [
+    {
+      "id": "m0051",
+      "rank": 51,
+      "senses": [
+        {
+          "id": "m0051-main",
+          "fr": "disponible",
+          "construction": "be available (for / to)",
+          "notes": "Disponible pour une personne, un service ou un objet ; ne signifie pas valable."
+        }
+      ],
+      "canonical": "available",
+      "category": "Adjectifs",
+      "fr": "disponible",
+      "construction": "be available (for / to)",
+      "notes": "Disponible pour une personne, un service ou un objet ; ne signifie pas valable.",
+      "variants": [
+        "available"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0052",
+      "rank": 52,
+      "senses": [
+        {
+          "id": "m0052-main",
+          "fr": "conscient ; au courant",
+          "construction": "be aware of + nom ; be aware that",
+          "notes": "On dit aware of, pas aware about dans ces constructions."
+        }
+      ],
+      "canonical": "aware",
+      "category": "Adjectifs",
+      "fr": "conscient ; au courant",
+      "construction": "be aware of + nom ; be aware that",
+      "notes": "On dit aware of, pas aware about dans ces constructions.",
+      "variants": [
+        "aware"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0053",
+      "rank": 53,
+      "senses": [
+        {
+          "id": "m0053-main",
+          "fr": "prudent ; attentif ; soigné",
+          "construction": "be careful with / about ; careful to + verbe",
+          "notes": "Décrit l’attention ou la prudence ; carefully est l’adverbe."
+        }
+      ],
+      "canonical": "careful",
+      "category": "Adjectifs",
+      "fr": "prudent ; attentif ; soigné",
+      "construction": "be careful with / about ; careful to + verbe",
+      "notes": "Décrit l’attention ou la prudence ; carefully est l’adverbe.",
+      "variants": [
+        "careful"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0054",
+      "rank": 54,
+      "senses": [
+        {
+          "id": "m0054-main",
+          "fr": "assez de ; suffisant",
+          "construction": "enough + nom ; adjectif + enough",
+          "notes": "Catégorie principale ici : déterminant de quantité regroupé avec adjectifs. Après un adjectif : warm enough."
+        }
+      ],
+      "canonical": "enough",
+      "category": "Adjectifs",
+      "fr": "assez de ; suffisant",
+      "construction": "enough + nom ; adjectif + enough",
+      "notes": "Catégorie principale ici : déterminant de quantité regroupé avec adjectifs. Après un adjectif : warm enough.",
+      "variants": [
+        "enough"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0055",
+      "rank": 55,
+      "senses": [
+        {
+          "id": "m0055-main",
+          "fr": "entier ; tout",
+          "construction": "the whole + nom singulier",
+          "notes": "The whole day = toute la journée ; all the days = tous les jours concernés."
+        }
+      ],
+      "canonical": "whole",
+      "category": "Adjectifs",
+      "fr": "entier ; tout",
+      "construction": "the whole + nom singulier",
+      "notes": "The whole day = toute la journée ; all the days = tous les jours concernés.",
+      "variants": [
+        "whole"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0056",
+      "rank": 56,
+      "senses": [
+        {
+          "id": "m0056-main",
+          "fr": "propre ; à soi",
+          "construction": "possessif + own + nom ; on one’s own",
+          "notes": "Renforce la possession. Ne pas confondre avec le verbe own (posséder)."
+        }
+      ],
+      "canonical": "own",
+      "category": "Adjectifs",
+      "fr": "propre ; à soi",
+      "construction": "possessif + own + nom ; on one’s own",
+      "notes": "Renforce la possession. Ne pas confondre avec le verbe own (posséder).",
+      "variants": [
+        "own"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0057",
+      "rank": 57,
+      "senses": [
+        {
+          "id": "m0057-main",
+          "fr": "capable ; en mesure de",
+          "construction": "be able to + base verbale",
+          "notes": "Souvent proche de can ; be able to permet notamment le futur ou le present perfect."
+        }
+      ],
+      "canonical": "able",
+      "category": "Adjectifs",
+      "fr": "capable ; en mesure de",
+      "construction": "be able to + base verbale",
+      "notes": "Souvent proche de can ; be able to permet notamment le futur ou le present perfect.",
+      "variants": [
+        "able"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0058",
+      "rank": 58,
+      "senses": [
+        {
+          "id": "m0058-main",
+          "fr": "calme ; silencieux",
+          "construction": "quiet + nom ; be quiet",
+          "notes": "Ne pas confondre quiet (calme) et quite (assez / tout à fait selon le contexte)."
+        }
+      ],
+      "canonical": "quiet",
+      "category": "Adjectifs",
+      "fr": "calme ; silencieux",
+      "construction": "quiet + nom ; be quiet",
+      "notes": "Ne pas confondre quiet (calme) et quite (assez / tout à fait selon le contexte).",
+      "variants": [
+        "quiet"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0059",
+      "rank": 59,
+      "senses": [
+        {
+          "id": "m0059-main",
+          "fr": "faux ; incorrect ; mauvais",
+          "construction": "be wrong ; the wrong + nom",
+          "notes": "Peut décrire une erreur factuelle, un mauvais choix ou une faute morale selon le contexte."
+        }
+      ],
+      "canonical": "wrong",
+      "category": "Adjectifs",
+      "fr": "faux ; incorrect ; mauvais",
+      "construction": "be wrong ; the wrong + nom",
+      "notes": "Peut décrire une erreur factuelle, un mauvais choix ou une faute morale selon le contexte.",
+      "variants": [
+        "wrong"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0060",
+      "rank": 60,
+      "senses": [
+        {
+          "id": "m0060-main",
+          "fr": "qui vaut ; qui mérite",
+          "construction": "be worth + nom / V-ing",
+          "notes": "Worth reading, pas worth to read. Valeur monétaire ou intérêt selon le complément."
+        }
+      ],
+      "canonical": "worth",
+      "category": "Adjectifs",
+      "fr": "qui vaut ; qui mérite",
+      "construction": "be worth + nom / V-ing",
+      "notes": "Worth reading, pas worth to read. Valeur monétaire ou intérêt selon le complément.",
+      "variants": [
+        "worth"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0061",
+      "rank": 61,
+      "senses": [
+        {
+          "id": "m0061-main",
+          "fr": "message",
+          "construction": "a message from / to ; leave a message",
+          "notes": "Nom dénombrable ; distinguer le message reçu de l’action de contacter."
+        }
+      ],
+      "canonical": "message",
+      "category": "Noms",
+      "fr": "message",
+      "construction": "a message from / to ; leave a message",
+      "notes": "Nom dénombrable ; distinguer le message reçu de l’action de contacter.",
+      "variants": [
+        "message",
+        "messages"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0062",
+      "rank": 62,
+      "senses": [
+        {
+          "id": "m0062-main",
+          "fr": "conseil ; conseils",
+          "construction": "some advice ; a piece of advice ; advice on",
+          "notes": "Indénombrable en anglais courant : pas an advice ni advices. Advise est le verbe."
+        }
+      ],
+      "canonical": "advice",
+      "category": "Noms",
+      "fr": "conseil ; conseils",
+      "construction": "some advice ; a piece of advice ; advice on",
+      "notes": "Indénombrable en anglais courant : pas an advice ni advices. Advise est le verbe.",
+      "variants": [
+        "advice"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0063",
+      "rank": 63,
+      "senses": [
+        {
+          "id": "m0063-main",
+          "fr": "information ; renseignements",
+          "construction": "some information ; information about / on",
+          "notes": "Indénombrable en anglais : pas informations au pluriel ni an information."
+        }
+      ],
+      "canonical": "information",
+      "category": "Noms",
+      "fr": "information ; renseignements",
+      "construction": "some information ; information about / on",
+      "notes": "Indénombrable en anglais : pas informations au pluriel ni an information.",
+      "variants": [
+        "information"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0064",
+      "rank": 64,
+      "senses": [
+        {
+          "id": "m0064-main",
+          "fr": "problème ; question à traiter",
+          "construction": "an issue with ; discuss an issue",
+          "notes": "Sens travaillé : problème ou sujet. Un numéro de magazine est un autre sens."
+        }
+      ],
+      "canonical": "issue",
+      "category": "Noms",
+      "fr": "problème ; question à traiter",
+      "construction": "an issue with ; discuss an issue",
+      "notes": "Sens travaillé : problème ou sujet. Un numéro de magazine est un autre sens.",
+      "variants": [
+        "issue",
+        "issues"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0065",
+      "rank": 65,
+      "senses": [
+        {
+          "id": "m0065-main",
+          "fr": "changement ; modification",
+          "construction": "a change in / to ; make a change",
+          "notes": "Sens travaillé : modification. La monnaie rendue est un autre sens."
+        }
+      ],
+      "canonical": "change",
+      "category": "Noms",
+      "fr": "changement ; modification",
+      "construction": "a change in / to ; make a change",
+      "notes": "Sens travaillé : modification. La monnaie rendue est un autre sens.",
+      "variants": [
+        "change",
+        "changes"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0066",
+      "rank": 66,
+      "senses": [
+        {
+          "id": "m0066-main",
+          "fr": "choix",
+          "construction": "make a choice ; choice between",
+          "notes": "Peut désigner la décision ou les options disponibles."
+        }
+      ],
+      "canonical": "choice",
+      "category": "Noms",
+      "fr": "choix",
+      "construction": "make a choice ; choice between",
+      "notes": "Peut désigner la décision ou les options disponibles.",
+      "variants": [
+        "choice",
+        "choices"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0067",
+      "rank": 67,
+      "senses": [
+        {
+          "id": "m0067-main",
+          "fr": "effort",
+          "construction": "make an effort ; effort to + verbe",
+          "notes": "Effort peut être dénombrable ou non selon qu’on désigne une tentative ou l’énergie investie."
+        }
+      ],
+      "canonical": "effort",
+      "category": "Noms",
+      "fr": "effort",
+      "construction": "make an effort ; effort to + verbe",
+      "notes": "Effort peut être dénombrable ou non selon qu’on désigne une tentative ou l’énergie investie.",
+      "variants": [
+        "effort",
+        "efforts"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0068",
+      "rank": 68,
+      "senses": [
+        {
+          "id": "m0068-main",
+          "fr": "preuves ; éléments probants",
+          "construction": "evidence of / that ; a piece of evidence",
+          "notes": "Indénombrable ; evidence ne signifie pas évidence au sens de caractère évident."
+        }
+      ],
+      "canonical": "evidence",
+      "category": "Noms",
+      "fr": "preuves ; éléments probants",
+      "construction": "evidence of / that ; a piece of evidence",
+      "notes": "Indénombrable ; evidence ne signifie pas évidence au sens de caractère évident.",
+      "variants": [
+        "evidence"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0069",
+      "rank": 69,
+      "senses": [
+        {
+          "id": "m0069-main",
+          "fr": "but ; objectif",
+          "construction": "the purpose of ; on purpose",
+          "notes": "Sens travaillé dans les exemples : objectif. On purpose = exprès, construction distincte."
+        }
+      ],
+      "canonical": "purpose",
+      "category": "Noms",
+      "fr": "but ; objectif",
+      "construction": "the purpose of ; on purpose",
+      "notes": "Sens travaillé dans les exemples : objectif. On purpose = exprès, construction distincte.",
+      "variants": [
+        "purpose",
+        "purposes"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0070",
+      "rank": 70,
+      "senses": [
+        {
+          "id": "m0070-main",
+          "fr": "relation ; lien",
+          "construction": "relationship with / between",
+          "notes": "Relation personnelle, professionnelle ou lien entre des choses selon le contexte."
+        }
+      ],
+      "canonical": "relationship",
+      "category": "Noms",
+      "fr": "relation ; lien",
+      "construction": "relationship with / between",
+      "notes": "Relation personnelle, professionnelle ou lien entre des choses selon le contexte.",
+      "variants": [
+        "relationship",
+        "relationships"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0071",
+      "rank": 71,
+      "senses": [
+        {
+          "id": "m0071-main",
+          "fr": "encore ; toujours",
+          "construction": "still avant le verbe lexical, après be",
+          "notes": "Sens travaillé : continuation. Still peut aussi introduire une concession dans d’autres emplois."
+        }
+      ],
+      "canonical": "still",
+      "category": "Adverbes",
+      "fr": "encore ; toujours",
+      "construction": "still avant le verbe lexical, après be",
+      "notes": "Sens travaillé : continuation. Still peut aussi introduire une concession dans d’autres emplois.",
+      "variants": [
+        "still"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0072",
+      "rank": 72,
+      "senses": [
+        {
+          "id": "m0072-main",
+          "fr": "encore ; déjà dans une question",
+          "construction": "not … yet ; question + yet",
+          "notes": "Dans ces exemples, situation attendue ; souvent en fin de phrase."
+        }
+      ],
+      "canonical": "yet",
+      "category": "Adverbes",
+      "fr": "encore ; déjà dans une question",
+      "construction": "not … yet ; question + yet",
+      "notes": "Dans ces exemples, situation attendue ; souvent en fin de phrase.",
+      "variants": [
+        "yet"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0073",
+      "rank": 73,
+      "senses": [
+        {
+          "id": "m0073-main",
+          "fr": "presque",
+          "construction": "almost + adjectif / verbe / quantité",
+          "notes": "Proche d’un état ou d’une quantité sans l’atteindre ; almost never = presque jamais."
+        }
+      ],
+      "canonical": "almost",
+      "category": "Adverbes",
+      "fr": "presque",
+      "construction": "almost + adjectif / verbe / quantité",
+      "notes": "Proche d’un état ou d’une quantité sans l’atteindre ; almost never = presque jamais.",
+      "variants": [
+        "almost"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0074",
+      "rank": 74,
+      "senses": [
+        {
+          "id": "m0074-main",
+          "fr": "en fait ; réellement",
+          "construction": "actually + proposition / au sein de la proposition",
+          "notes": "Faux ami : actually ne signifie généralement pas actuellement."
+        }
+      ],
+      "canonical": "actually",
+      "category": "Adverbes",
+      "fr": "en fait ; réellement",
+      "construction": "actually + proposition / au sein de la proposition",
+      "notes": "Faux ami : actually ne signifie généralement pas actuellement.",
+      "variants": [
+        "actually"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0075",
+      "rank": 75,
+      "senses": [
+        {
+          "id": "m0075-main",
+          "fr": "peut-être",
+          "construction": "perhaps + proposition",
+          "notes": "Exprime une possibilité, pas une certitude. Maybe est proche et souvent plus informel."
+        }
+      ],
+      "canonical": "perhaps",
+      "category": "Adverbes",
+      "fr": "peut-être",
+      "construction": "perhaps + proposition",
+      "notes": "Exprime une possibilité, pas une certitude. Maybe est proche et souvent plus informel.",
+      "variants": [
+        "perhaps"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0076",
+      "rank": 76,
+      "senses": [
+        {
+          "id": "m0076-main",
+          "fr": "presque ; près de",
+          "construction": "nearly + verbe / quantité / adjectif",
+          "notes": "Souvent proche de almost ; tous les emplois ne sont pas interchangeables (almost no, plutôt que nearly no)."
+        }
+      ],
+      "canonical": "nearly",
+      "category": "Adverbes",
+      "fr": "presque ; près de",
+      "construction": "nearly + verbe / quantité / adjectif",
+      "notes": "Souvent proche de almost ; tous les emplois ne sont pas interchangeables (almost no, plutôt que nearly no).",
+      "variants": [
+        "nearly"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0077",
+      "rank": 77,
+      "senses": [
+        {
+          "id": "m0077-main",
+          "fr": "plutôt ; assez",
+          "construction": "rather + adjectif / adverbe",
+          "notes": "Sens de degré, parfois plus marqué que prévu. Would rather exprime une préférence et constitue une autre construction."
+        }
+      ],
+      "canonical": "rather",
+      "category": "Adverbes",
+      "fr": "plutôt ; assez",
+      "construction": "rather + adjectif / adverbe",
+      "notes": "Sens de degré, parfois plus marqué que prévu. Would rather exprime une préférence et constitue une autre construction.",
+      "variants": [
+        "rather"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0078",
+      "rank": 78,
+      "senses": [
+        {
+          "id": "m0078-main",
+          "fr": "cependant ; toutefois",
+          "construction": "phrase ; however, proposition",
+          "notes": "Connecteur entre idées ; ne fonctionne pas exactement comme although introduisant une subordonnée."
+        }
+      ],
+      "canonical": "however",
+      "category": "Connecteurs",
+      "fr": "cependant ; toutefois",
+      "construction": "phrase ; however, proposition",
+      "notes": "Connecteur entre idées ; ne fonctionne pas exactement comme although introduisant une subordonnée.",
+      "variants": [
+        "however"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0079",
+      "rank": 79,
+      "senses": [
+        {
+          "id": "m0079-main",
+          "fr": "donc ; par conséquent",
+          "construction": "proposition ; therefore, conséquence",
+          "notes": "Signale une conclusion ou conséquence logique ; registre souvent écrit."
+        }
+      ],
+      "canonical": "therefore",
+      "category": "Connecteurs",
+      "fr": "donc ; par conséquent",
+      "construction": "proposition ; therefore, conséquence",
+      "notes": "Signale une conclusion ou conséquence logique ; registre souvent écrit.",
+      "variants": [
+        "therefore"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0080",
+      "rank": 80,
+      "senses": [
+        {
+          "id": "m0080-main",
+          "fr": "sinon ; autrement",
+          "construction": "instruction / condition, otherwise + conséquence",
+          "notes": "Présente ce qui arriverait dans l’autre cas."
+        }
+      ],
+      "canonical": "otherwise",
+      "category": "Connecteurs",
+      "fr": "sinon ; autrement",
+      "construction": "instruction / condition, otherwise + conséquence",
+      "notes": "Présente ce qui arriverait dans l’autre cas.",
+      "variants": [
+        "otherwise"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0081",
+      "rank": 81,
+      "senses": [
+        {
+          "id": "m0081-main",
+          "fr": "tandis que ; alors que (contraste)",
+          "construction": "proposition + whereas + proposition",
+          "notes": "Contraste entre deux faits ; pas simplement la simultanéité."
+        }
+      ],
+      "canonical": "whereas",
+      "category": "Connecteurs",
+      "fr": "tandis que ; alors que (contraste)",
+      "construction": "proposition + whereas + proposition",
+      "notes": "Contraste entre deux faits ; pas simplement la simultanéité.",
+      "variants": [
+        "whereas"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0082",
+      "rank": 82,
+      "senses": [
+        {
+          "id": "m0082-main",
+          "fr": "dès que",
+          "construction": "as soon as + proposition",
+          "notes": "Pour une référence future ordinaire, présent dans la subordonnée : as soon as I arrive."
+        }
+      ],
+      "canonical": "as soon as",
+      "category": "Connecteurs",
+      "fr": "dès que",
+      "construction": "as soon as + proposition",
+      "notes": "Pour une référence future ordinaire, présent dans la subordonnée : as soon as I arrive.",
+      "variants": [
+        "as soon as"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0083",
+      "rank": 83,
+      "senses": [
+        {
+          "id": "m0083-main",
+          "fr": "au fait ; à propos",
+          "construction": "by the way + nouvelle information",
+          "notes": "Introduit souvent un changement de sujet secondaire dans un échange."
+        }
+      ],
+      "canonical": "by the way",
+      "category": "Expressions quotidiennes",
+      "fr": "au fait ; à propos",
+      "construction": "by the way + nouvelle information",
+      "notes": "Introduit souvent un changement de sujet secondaire dans un échange.",
+      "variants": [
+        "by the way"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0084",
+      "rank": 84,
+      "senses": [
+        {
+          "id": "m0084-main",
+          "fr": "bien sûr ; naturellement",
+          "construction": "of course + proposition / réponse",
+          "notes": "Peut exprimer accord, permission ou caractère attendu ; le ton peut rendre la réponse brusque."
+        }
+      ],
+      "canonical": "of course",
+      "category": "Expressions quotidiennes",
+      "fr": "bien sûr ; naturellement",
+      "construction": "of course + proposition / réponse",
+      "notes": "Peut exprimer accord, permission ou caractère attendu ; le ton peut rendre la réponse brusque.",
+      "variants": [
+        "of course"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0085",
+      "rank": 85,
+      "senses": [
+        {
+          "id": "m0085-main",
+          "fr": "pas étonnant ; rien d’étonnant",
+          "construction": "no wonder + proposition",
+          "notes": "Introduit une conséquence devenue compréhensible à la lumière d’un fait."
+        }
+      ],
+      "canonical": "no wonder",
+      "category": "Expressions quotidiennes",
+      "fr": "pas étonnant ; rien d’étonnant",
+      "construction": "no wonder + proposition",
+      "notes": "Introduit une conséquence devenue compréhensible à la lumière d’un fait.",
+      "variants": [
+        "no wonder"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0086",
+      "rank": 86,
+      "senses": [
+        {
+          "id": "m0086-main",
+          "fr": "pas du tout ; de rien selon l’échange",
+          "construction": "not at all comme réponse ou renforcement de not",
+          "notes": "Le sens dépend de la question : remerciement, gêne ou degré."
+        }
+      ],
+      "canonical": "not at all",
+      "category": "Expressions quotidiennes",
+      "fr": "pas du tout ; de rien selon l’échange",
+      "construction": "not at all comme réponse ou renforcement de not",
+      "notes": "Le sens dépend de la question : remerciement, gêne ou degré.",
+      "variants": [
+        "not at all"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0087",
+      "rank": 87,
+      "senses": [
+        {
+          "id": "m0087-result",
+          "fr": "finalement : résultat contraire à l’attente",
+          "construction": "after all en début ou fin de proposition",
+          "notes": "Peut justifier un fait ou annoncer un résultat contraire à l’attente."
+        },
+        {
+          "id": "m0087-reason",
+          "fr": "après tout : justification",
+          "construction": "after all en début ou fin de proposition",
+          "notes": "Peut justifier un fait ou annoncer un résultat contraire à l’attente."
+        }
+      ],
+      "canonical": "after all",
+      "category": "Expressions quotidiennes",
+      "fr": "après tout ; finalement",
+      "construction": "after all en début ou fin de proposition",
+      "notes": "Peut justifier un fait ou annoncer un résultat contraire à l’attente.",
+      "variants": [
+        "after all"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0088",
+      "rank": 88,
+      "senses": [
+        {
+          "id": "m0088-main",
+          "fr": "jusqu’ici ; pour le moment",
+          "construction": "so far + bilan jusqu’au présent",
+          "notes": "Souvent avec le present perfect, mais aussi dans des réponses courtes."
+        }
+      ],
+      "canonical": "so far",
+      "category": "Expressions quotidiennes",
+      "fr": "jusqu’ici ; pour le moment",
+      "construction": "so far + bilan jusqu’au présent",
+      "notes": "Souvent avec le present perfect, mais aussi dans des réponses courtes.",
+      "variants": [
+        "so far"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0089",
+      "rank": 89,
+      "senses": [
+        {
+          "id": "m0089-main",
+          "fr": "d’une certaine façon",
+          "construction": "in a way + proposition",
+          "notes": "Nuance l’affirmation : elle est vraie sous un certain angle, pas nécessairement entièrement."
+        }
+      ],
+      "canonical": "in a way",
+      "category": "Expressions quotidiennes",
+      "fr": "d’une certaine façon",
+      "construction": "in a way + proposition",
+      "notes": "Nuance l’affirmation : elle est vraie sous un certain angle, pas nécessairement entièrement.",
+      "variants": [
+        "in a way"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0090",
+      "rank": 90,
+      "senses": [
+        {
+          "id": "m0090-main",
+          "fr": "en ce moment ; pour l’instant",
+          "construction": "at the moment + situation actuelle",
+          "notes": "Ne pas confondre avec at that moment, qui situe un instant dans un récit."
+        }
+      ],
+      "canonical": "at the moment",
+      "category": "Expressions quotidiennes",
+      "fr": "en ce moment ; pour l’instant",
+      "construction": "at the moment + situation actuelle",
+      "notes": "Ne pas confondre avec at that moment, qui situe un instant dans un récit.",
+      "variants": [
+        "at the moment"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0091",
+      "rank": 91,
+      "senses": [
+        {
+          "id": "m0091-main",
+          "fr": "comme d’habitude",
+          "construction": "as usual en début ou fin de proposition",
+          "notes": "Compare une situation à une habitude connue."
+        }
+      ],
+      "canonical": "as usual",
+      "category": "Expressions quotidiennes",
+      "fr": "comme d’habitude",
+      "construction": "as usual en début ou fin de proposition",
+      "notes": "Compare une situation à une habitude connue.",
+      "variants": [
+        "as usual"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0092",
+      "rank": 92,
+      "senses": [
+        {
+          "id": "m0092-main",
+          "fr": "en fait ; en réalité",
+          "construction": "in fact + précision ou correction",
+          "notes": "Peut renforcer ou corriger ce qui précède."
+        }
+      ],
+      "canonical": "in fact",
+      "category": "Expressions quotidiennes",
+      "fr": "en fait ; en réalité",
+      "construction": "in fact + précision ou correction",
+      "notes": "Peut renforcer ou corriger ce qui précède.",
+      "variants": [
+        "in fact"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0093",
+      "rank": 93,
+      "senses": [
+        {
+          "id": "m0093-main",
+          "fr": "faire attention ; être attentif",
+          "construction": "pay attention to + nom / V-ing",
+          "notes": "To est une préposition : pay attention to the wording. Pay–paid–paid."
+        }
+      ],
+      "canonical": "pay attention",
+      "category": "Collocations",
+      "fr": "faire attention ; être attentif",
+      "construction": "pay attention to + nom / V-ing",
+      "notes": "To est une préposition : pay attention to the wording. Pay–paid–paid.",
+      "variants": [
+        "pay attention",
+        "paid attention",
+        "paying attention"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0094",
+      "rank": 94,
+      "senses": [
+        {
+          "id": "m0094-main",
+          "fr": "faire une pause",
+          "construction": "take a break from + nom / V-ing",
+          "notes": "Take–took–taken. Pause temporaire, pas abandon de l’activité."
+        }
+      ],
+      "canonical": "take a break",
+      "category": "Collocations",
+      "fr": "faire une pause",
+      "construction": "take a break from + nom / V-ing",
+      "notes": "Take–took–taken. Pause temporaire, pas abandon de l’activité.",
+      "variants": [
+        "take a break",
+        "took a break",
+        "taken a break"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0095",
+      "rank": 95,
+      "senses": [
+        {
+          "id": "m0095-main",
+          "fr": "faire une erreur",
+          "construction": "make a mistake (in / about)",
+          "notes": "Make–made–made. Le nom mistake est dénombrable."
+        }
+      ],
+      "canonical": "make a mistake",
+      "category": "Collocations",
+      "fr": "faire une erreur",
+      "construction": "make a mistake (in / about)",
+      "notes": "Make–made–made. Le nom mistake est dénombrable.",
+      "variants": [
+        "make a mistake",
+        "made a mistake",
+        "make mistakes",
+        "making a mistake"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0096",
+      "rank": 96,
+      "senses": [
+        {
+          "id": "m0096-main",
+          "fr": "rester en contact",
+          "construction": "keep in touch with + personne",
+          "notes": "Keep–kept–kept. Le contact est entretenu, sans nécessairement être fréquent."
+        }
+      ],
+      "canonical": "keep in touch",
+      "category": "Collocations",
+      "fr": "rester en contact",
+      "construction": "keep in touch with + personne",
+      "notes": "Keep–kept–kept. Le contact est entretenu, sans nécessairement être fréquent.",
+      "variants": [
+        "keep in touch",
+        "kept in touch",
+        "keeping in touch"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0097",
+      "rank": 97,
+      "senses": [
+        {
+          "id": "m0097-main",
+          "fr": "attraper un rhume",
+          "construction": "catch a cold",
+          "notes": "Catch–caught–caught. Have a cold décrit l’état, catch a cold son apparition."
+        }
+      ],
+      "canonical": "catch a cold",
+      "category": "Collocations",
+      "fr": "attraper un rhume",
+      "construction": "catch a cold",
+      "notes": "Catch–caught–caught. Have a cold décrit l’état, catch a cold son apparition.",
+      "variants": [
+        "catch a cold",
+        "caught a cold"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0098",
+      "rank": 98,
+      "senses": [
+        {
+          "id": "m0098-is",
+          "fr": "it is : état ou identification",
+          "construction": "it's + adjectif / nom = it is ; it's + participe = it has selon le contexte",
+          "notes": "Its sans apostrophe est un possessif. It’s closed peut être it is closed ; le participe seul ne suffit pas toujours. Déterminer avec le contexte."
+        },
+        {
+          "id": "m0098-has",
+          "fr": "it has : auxiliaire du present perfect",
+          "construction": "it's + adjectif / nom = it is ; it's + participe = it has selon le contexte",
+          "notes": "Its sans apostrophe est un possessif. It’s closed peut être it is closed ; le participe seul ne suffit pas toujours. Déterminer avec le contexte."
+        }
+      ],
+      "canonical": "it's",
+      "category": "Pronoms, auxiliaires, contractions",
+      "fr": "it is ou it has selon la suite",
+      "construction": "it's + adjectif / nom = it is ; it's + participe = it has selon le contexte",
+      "notes": "Its sans apostrophe est un possessif. It’s closed peut être it is closed ; le participe seul ne suffit pas toujours. Déterminer avec le contexte.",
+      "variants": [
+        "it's",
+        "It’s"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0099",
+      "rank": 99,
+      "senses": [
+        {
+          "id": "m0099-plural",
+          "fr": "ils / elles : plusieurs référents",
+          "construction": "they + verbe au pluriel, même pour le singulier inclusif",
+          "notes": "They peut reprendre un groupe ou une personne dont le genre n’est pas connu ou qui utilise ce pronom. Examiner l’antécédent."
+        },
+        {
+          "id": "m0099-singular",
+          "fr": "une personne au genre non précisé",
+          "construction": "they + verbe au pluriel, même pour le singulier inclusif",
+          "notes": "They peut reprendre un groupe ou une personne dont le genre n’est pas connu ou qui utilise ce pronom. Examiner l’antécédent."
+        }
+      ],
+      "canonical": "they",
+      "category": "Pronoms, auxiliaires, contractions",
+      "fr": "ils ; elles ; personne au genre non précisé",
+      "construction": "they + verbe au pluriel, même pour le singulier inclusif",
+      "notes": "They peut reprendre un groupe ou une personne dont le genre n’est pas connu ou qui utilise ce pronom. Examiner l’antécédent.",
+      "variants": [
+        "they"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    },
+    {
+      "id": "m0100",
+      "rank": 100,
+      "senses": [
+        {
+          "id": "m0100-main",
+          "fr": "soudain ; tout à coup",
+          "construction": "suddenly + action ou changement",
+          "notes": "Événement brusque ou inattendu ; ne signifie pas simplement rapidement."
+        }
+      ],
+      "canonical": "suddenly",
+      "category": "Adverbes",
+      "fr": "soudain ; tout à coup",
+      "construction": "suddenly + action ou changement",
+      "notes": "Événement brusque ou inattendu ; ne signifie pas simplement rapidement.",
+      "variants": [
+        "suddenly"
+      ],
+      "tags": [
+        "lecture",
+        "quotidien"
+      ],
+      "prerequisites": [],
+      "related": [],
+      "level": "A2",
+      "register": "courant",
+      "version": 1,
+      "provenance": "dli-original-2026-12",
+      "reviewed": false
+    }
+  ],
+  "examples": [
+    {
+      "id": "m0051-c1-1",
+      "unitId": "m0051",
+      "senseId": "m0051-main",
+      "cycle": 1,
+      "en": "Is this seat available?",
+      "fr": "Cette place est-elle libre ?",
+      "target": "available",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0051-c1-2",
+      "unitId": "m0051",
+      "senseId": "m0051-main",
+      "cycle": 1,
+      "en": "I am available tomorrow morning.",
+      "fr": "Je suis disponible demain matin.",
+      "target": "available",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0051-c2-1",
+      "unitId": "m0051",
+      "senseId": "m0051-main",
+      "cycle": 2,
+      "en": "The report is available on our website.",
+      "fr": "Le rapport est disponible sur notre site.",
+      "target": "available",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0051-c2-2",
+      "unitId": "m0051",
+      "senseId": "m0051-main",
+      "cycle": 2,
+      "en": "There are no rooms available tonight.",
+      "fr": "Il n’y a aucune chambre disponible ce soir.",
+      "target": "available",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0051-c3-1",
+      "unitId": "m0051",
+      "senseId": "m0051-main",
+      "cycle": 3,
+      "en": "She used the information available at the time.",
+      "fr": "Elle a utilisé les informations disponibles à ce moment-là.",
+      "target": "available",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0051-c3-2",
+      "unitId": "m0051",
+      "senseId": "m0051-main",
+      "cycle": 3,
+      "en": "We can meet on Thursday if you are available.",
+      "fr": "Nous pouvons nous voir jeudi si tu es disponible.",
+      "target": "available",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0052-c1-1",
+      "unitId": "m0052",
+      "senseId": "m0052-main",
+      "cycle": 1,
+      "en": "I was not aware of the problem.",
+      "fr": "Je n’étais pas au courant du problème.",
+      "target": "aware",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0052-c1-2",
+      "unitId": "m0052",
+      "senseId": "m0052-main",
+      "cycle": 1,
+      "en": "Are you aware that the shop is closed?",
+      "fr": "Sais-tu que le magasin est fermé ?",
+      "target": "aware",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0052-c2-1",
+      "unitId": "m0052",
+      "senseId": "m0052-main",
+      "cycle": 2,
+      "en": "She is aware of the risks.",
+      "fr": "Elle est consciente des risques.",
+      "target": "aware",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0052-c2-2",
+      "unitId": "m0052",
+      "senseId": "m0052-main",
+      "cycle": 2,
+      "en": "We became aware of a strange noise.",
+      "fr": "Nous avons pris conscience d’un bruit étrange.",
+      "target": "aware",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0052-c3-1",
+      "unitId": "m0052",
+      "senseId": "m0052-main",
+      "cycle": 3,
+      "en": "He was aware that his words could hurt her.",
+      "fr": "Il savait que ses paroles pouvaient la blesser.",
+      "target": "aware",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0052-c3-2",
+      "unitId": "m0052",
+      "senseId": "m0052-main",
+      "cycle": 3,
+      "en": "Make sure everyone is aware of the new date.",
+      "fr": "Assure-toi que tout le monde connaît la nouvelle date.",
+      "target": "aware",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0053-c1-1",
+      "unitId": "m0053",
+      "senseId": "m0053-main",
+      "cycle": 1,
+      "en": "Be careful with that glass.",
+      "fr": "Fais attention à ce verre.",
+      "target": "careful",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0053-c1-2",
+      "unitId": "m0053",
+      "senseId": "m0053-main",
+      "cycle": 1,
+      "en": "She is a careful driver.",
+      "fr": "Elle conduit prudemment.",
+      "target": "careful",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0053-c2-1",
+      "unitId": "m0053",
+      "senseId": "m0053-main",
+      "cycle": 2,
+      "en": "A careful reader will notice the difference.",
+      "fr": "Un lecteur attentif remarquera la différence.",
+      "target": "careful",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0053-c2-2",
+      "unitId": "m0053",
+      "senseId": "m0053-main",
+      "cycle": 2,
+      "en": "He was careful to lock the door.",
+      "fr": "Il a pris soin de fermer la porte à clé.",
+      "target": "careful",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0053-c3-1",
+      "unitId": "m0053",
+      "senseId": "m0053-main",
+      "cycle": 3,
+      "en": "We need to be careful about what we promise.",
+      "fr": "Nous devons faire attention à ce que nous promettons.",
+      "target": "careful",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0053-c3-2",
+      "unitId": "m0053",
+      "senseId": "m0053-main",
+      "cycle": 3,
+      "en": "After a careful search, they found the missing page.",
+      "fr": "Après une recherche minutieuse, ils ont trouvé la page manquante.",
+      "target": "careful",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0054-c1-1",
+      "unitId": "m0054",
+      "senseId": "m0054-main",
+      "cycle": 1,
+      "en": "We have enough bread for everyone.",
+      "fr": "Nous avons assez de pain pour tout le monde.",
+      "target": "enough",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0054-c1-2",
+      "unitId": "m0054",
+      "senseId": "m0054-main",
+      "cycle": 1,
+      "en": "Is there enough water in the bottle?",
+      "fr": "Y a-t-il assez d’eau dans la bouteille ?",
+      "target": "enough",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0054-c2-1",
+      "unitId": "m0054",
+      "senseId": "m0054-main",
+      "cycle": 2,
+      "en": "She did not have enough time to finish.",
+      "fr": "Elle n’a pas eu assez de temps pour terminer.",
+      "target": "enough",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0054-c2-2",
+      "unitId": "m0054",
+      "senseId": "m0054-main",
+      "cycle": 2,
+      "en": "There are enough chairs in the other room.",
+      "fr": "Il y a assez de chaises dans l’autre pièce.",
+      "target": "enough",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0054-c3-1",
+      "unitId": "m0054",
+      "senseId": "m0054-main",
+      "cycle": 3,
+      "en": "I saved enough money to pay for the course.",
+      "fr": "J’ai économisé assez d’argent pour payer la formation.",
+      "target": "enough",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0054-c3-2",
+      "unitId": "m0054",
+      "senseId": "m0054-main",
+      "cycle": 3,
+      "en": "We cannot decide without enough information.",
+      "fr": "Nous ne pouvons pas décider sans assez d’informations.",
+      "target": "enough",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0055-c1-1",
+      "unitId": "m0055",
+      "senseId": "m0055-main",
+      "cycle": 1,
+      "en": "I read the whole letter.",
+      "fr": "J’ai lu toute la lettre.",
+      "target": "whole",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0055-c1-2",
+      "unitId": "m0055",
+      "senseId": "m0055-main",
+      "cycle": 1,
+      "en": "The whole family came to dinner.",
+      "fr": "Toute la famille est venue dîner.",
+      "target": "whole",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0055-c2-1",
+      "unitId": "m0055",
+      "senseId": "m0055-main",
+      "cycle": 2,
+      "en": "We spent the whole morning in the garden.",
+      "fr": "Nous avons passé toute la matinée dans le jardin.",
+      "target": "whole",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0055-c2-2",
+      "unitId": "m0055",
+      "senseId": "m0055-main",
+      "cycle": 2,
+      "en": "She wanted to hear the whole story.",
+      "fr": "Elle voulait entendre toute l’histoire.",
+      "target": "whole",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0055-c3-1",
+      "unitId": "m0055",
+      "senseId": "m0055-main",
+      "cycle": 3,
+      "en": "A single mistake changed the whole plan.",
+      "fr": "Une seule erreur a changé tout le projet.",
+      "target": "whole",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0055-c3-2",
+      "unitId": "m0055",
+      "senseId": "m0055-main",
+      "cycle": 3,
+      "en": "He stayed awake for the whole journey.",
+      "fr": "Il est resté éveillé pendant tout le trajet.",
+      "target": "whole",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0056-c1-1",
+      "unitId": "m0056",
+      "senseId": "m0056-main",
+      "cycle": 1,
+      "en": "I have my own room.",
+      "fr": "J’ai ma propre chambre.",
+      "target": "own",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0056-c1-2",
+      "unitId": "m0056",
+      "senseId": "m0056-main",
+      "cycle": 1,
+      "en": "Bring your own cup.",
+      "fr": "Apporte ta propre tasse.",
+      "target": "own",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0056-c2-1",
+      "unitId": "m0056",
+      "senseId": "m0056-main",
+      "cycle": 2,
+      "en": "She wants to start her own business.",
+      "fr": "Elle veut créer sa propre entreprise.",
+      "target": "own",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0056-c2-2",
+      "unitId": "m0056",
+      "senseId": "m0056-main",
+      "cycle": 2,
+      "en": "We each wrote our own version of the story.",
+      "fr": "Nous avons chacun écrit notre propre version de l’histoire.",
+      "target": "own",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0056-c3-1",
+      "unitId": "m0056",
+      "senseId": "m0056-main",
+      "cycle": 3,
+      "en": "He made the decision for his own reasons.",
+      "fr": "Il a pris cette décision pour des raisons qui lui sont propres.",
+      "target": "own",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0056-c3-2",
+      "unitId": "m0056",
+      "senseId": "m0056-main",
+      "cycle": 3,
+      "en": "They grow their own vegetables behind the house.",
+      "fr": "Ils cultivent leurs propres légumes derrière la maison.",
+      "target": "own",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0057-c1-1",
+      "unitId": "m0057",
+      "senseId": "m0057-main",
+      "cycle": 1,
+      "en": "I am able to read this without help.",
+      "fr": "Je suis capable de lire ceci sans aide.",
+      "target": "able",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0057-c1-2",
+      "unitId": "m0057",
+      "senseId": "m0057-main",
+      "cycle": 1,
+      "en": "Will you be able to come?",
+      "fr": "Pourras-tu venir ?",
+      "target": "able",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0057-c2-1",
+      "unitId": "m0057",
+      "senseId": "m0057-main",
+      "cycle": 2,
+      "en": "She was able to open the window.",
+      "fr": "Elle a réussi à ouvrir la fenêtre.",
+      "target": "able",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0057-c2-2",
+      "unitId": "m0057",
+      "senseId": "m0057-main",
+      "cycle": 2,
+      "en": "We have not been able to contact him.",
+      "fr": "Nous n’avons pas pu le joindre.",
+      "target": "able",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0057-c3-1",
+      "unitId": "m0057",
+      "senseId": "m0057-main",
+      "cycle": 3,
+      "en": "With more time, they would be able to finish.",
+      "fr": "Avec plus de temps, ils pourraient terminer.",
+      "target": "able",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0057-c3-2",
+      "unitId": "m0057",
+      "senseId": "m0057-main",
+      "cycle": 3,
+      "en": "He hopes to be able to work from home next year.",
+      "fr": "Il espère pouvoir travailler de chez lui l’année prochaine.",
+      "target": "able",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0058-c1-1",
+      "unitId": "m0058",
+      "senseId": "m0058-main",
+      "cycle": 1,
+      "en": "This is a quiet street.",
+      "fr": "C’est une rue calme.",
+      "target": "quiet",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0058-c1-2",
+      "unitId": "m0058",
+      "senseId": "m0058-main",
+      "cycle": 1,
+      "en": "Please be quiet while she reads.",
+      "fr": "Fais silence pendant qu’elle lit, s’il te plaît.",
+      "target": "quiet",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0058-c2-1",
+      "unitId": "m0058",
+      "senseId": "m0058-main",
+      "cycle": 2,
+      "en": "We found a quiet corner in the café.",
+      "fr": "Nous avons trouvé un coin tranquille dans le café.",
+      "target": "quiet",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0058-c2-2",
+      "unitId": "m0058",
+      "senseId": "m0058-main",
+      "cycle": 2,
+      "en": "He was unusually quiet during dinner.",
+      "fr": "Il était inhabituellement silencieux pendant le dîner.",
+      "target": "quiet",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0058-c3-1",
+      "unitId": "m0058",
+      "senseId": "m0058-main",
+      "cycle": 3,
+      "en": "After a busy week, she wanted a quiet evening.",
+      "fr": "Après une semaine chargée, elle voulait une soirée tranquille.",
+      "target": "quiet",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0058-c3-2",
+      "unitId": "m0058",
+      "senseId": "m0058-main",
+      "cycle": 3,
+      "en": "The house became quiet once the visitors had left.",
+      "fr": "La maison est devenue silencieuse une fois les visiteurs partis.",
+      "target": "quiet",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0059-c1-1",
+      "unitId": "m0059",
+      "senseId": "m0059-main",
+      "cycle": 1,
+      "en": "This is the wrong address.",
+      "fr": "Ce n’est pas la bonne adresse.",
+      "target": "wrong",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0059-c1-2",
+      "unitId": "m0059",
+      "senseId": "m0059-main",
+      "cycle": 1,
+      "en": "Your answer is wrong.",
+      "fr": "Ta réponse est fausse.",
+      "target": "wrong",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0059-c2-1",
+      "unitId": "m0059",
+      "senseId": "m0059-main",
+      "cycle": 2,
+      "en": "I took the wrong turn at the bridge.",
+      "fr": "J’ai pris la mauvaise direction au pont.",
+      "target": "wrong",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0059-c2-2",
+      "unitId": "m0059",
+      "senseId": "m0059-main",
+      "cycle": 2,
+      "en": "She realised that the date was wrong.",
+      "fr": "Elle s’est rendu compte que la date était incorrecte.",
+      "target": "wrong",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0059-c3-1",
+      "unitId": "m0059",
+      "senseId": "m0059-main",
+      "cycle": 3,
+      "en": "We were wrong to assume that everyone agreed.",
+      "fr": "Nous avons eu tort de supposer que tout le monde était d’accord.",
+      "target": "wrong",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0059-c3-2",
+      "unitId": "m0059",
+      "senseId": "m0059-main",
+      "cycle": 3,
+      "en": "If something is wrong, please tell me.",
+      "fr": "Si quelque chose ne va pas, dis-le-moi, s’il te plaît.",
+      "target": "wrong",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0060-c1-1",
+      "unitId": "m0060",
+      "senseId": "m0060-main",
+      "cycle": 1,
+      "en": "This book is worth reading.",
+      "fr": "Ce livre mérite d’être lu.",
+      "target": "worth",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0060-c1-2",
+      "unitId": "m0060",
+      "senseId": "m0060-main",
+      "cycle": 1,
+      "en": "The old table is worth fifty pounds.",
+      "fr": "La vieille table vaut cinquante livres sterling.",
+      "target": "worth",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0060-c2-1",
+      "unitId": "m0060",
+      "senseId": "m0060-main",
+      "cycle": 2,
+      "en": "Is the exhibition worth a visit?",
+      "fr": "L’exposition mérite-t-elle une visite ?",
+      "target": "worth",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0060-c2-2",
+      "unitId": "m0060",
+      "senseId": "m0060-main",
+      "cycle": 2,
+      "en": "Her advice was worth more than she realised.",
+      "fr": "Ses conseils valaient plus qu’elle ne le pensait.",
+      "target": "worth",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0060-c3-1",
+      "unitId": "m0060",
+      "senseId": "m0060-main",
+      "cycle": 3,
+      "en": "It is worth checking the address before leaving.",
+      "fr": "Cela vaut la peine de vérifier l’adresse avant de partir.",
+      "target": "worth",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0060-c3-2",
+      "unitId": "m0060",
+      "senseId": "m0060-main",
+      "cycle": 3,
+      "en": "Although the journey was long, it was worth the effort.",
+      "fr": "Même si le trajet était long, cela valait l’effort.",
+      "target": "worth",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0061-c1-1",
+      "unitId": "m0061",
+      "senseId": "m0061-main",
+      "cycle": 1,
+      "en": "I left a message on your desk.",
+      "fr": "J’ai laissé un message sur ton bureau.",
+      "target": "message",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0061-c1-2",
+      "unitId": "m0061",
+      "senseId": "m0061-main",
+      "cycle": 1,
+      "en": "Did you read my message?",
+      "fr": "As-tu lu mon message ?",
+      "target": "message",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0061-c2-1",
+      "unitId": "m0061",
+      "senseId": "m0061-main",
+      "cycle": 2,
+      "en": "There were three messages on her phone.",
+      "fr": "Il y avait trois messages sur son téléphone.",
+      "target": "messages",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0061-c2-2",
+      "unitId": "m0061",
+      "senseId": "m0061-main",
+      "cycle": 2,
+      "en": "His message arrived after I had left.",
+      "fr": "Son message est arrivé après mon départ.",
+      "target": "message",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0061-c3-1",
+      "unitId": "m0061",
+      "senseId": "m0061-main",
+      "cycle": 3,
+      "en": "The message was short, but its meaning was clear.",
+      "fr": "Le message était court, mais son sens était clair.",
+      "target": "message",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0061-c3-2",
+      "unitId": "m0061",
+      "senseId": "m0061-main",
+      "cycle": 3,
+      "en": "She kept the messages because they reminded her of him.",
+      "fr": "Elle a gardé les messages parce qu’ils lui rappelaient cet homme.",
+      "target": "messages",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0062-c1-1",
+      "unitId": "m0062",
+      "senseId": "m0062-main",
+      "cycle": 1,
+      "en": "I need some advice.",
+      "fr": "J’ai besoin de conseils.",
+      "target": "advice",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0062-c1-2",
+      "unitId": "m0062",
+      "senseId": "m0062-main",
+      "cycle": 1,
+      "en": "Thank you for your advice.",
+      "fr": "Merci pour tes conseils.",
+      "target": "advice",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0062-c2-1",
+      "unitId": "m0062",
+      "senseId": "m0062-main",
+      "cycle": 2,
+      "en": "She gave me a useful piece of advice.",
+      "fr": "Elle m’a donné un conseil utile.",
+      "target": "advice",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0062-c2-2",
+      "unitId": "m0062",
+      "senseId": "m0062-main",
+      "cycle": 2,
+      "en": "We asked for advice on choosing a course.",
+      "fr": "Nous avons demandé des conseils pour choisir une formation.",
+      "target": "advice",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0062-c3-1",
+      "unitId": "m0062",
+      "senseId": "m0062-main",
+      "cycle": 3,
+      "en": "His advice helped me make a difficult decision.",
+      "fr": "Ses conseils m’ont aidé à prendre une décision difficile.",
+      "target": "advice",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0062-c3-2",
+      "unitId": "m0062",
+      "senseId": "m0062-main",
+      "cycle": 3,
+      "en": "Although I understood her advice, I chose another path.",
+      "fr": "Même si je comprenais ses conseils, j’ai choisi une autre voie.",
+      "target": "advice",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0063-c1-1",
+      "unitId": "m0063",
+      "senseId": "m0063-main",
+      "cycle": 1,
+      "en": "I need more information.",
+      "fr": "J’ai besoin de plus d’informations.",
+      "target": "information",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0063-c1-2",
+      "unitId": "m0063",
+      "senseId": "m0063-main",
+      "cycle": 1,
+      "en": "The information is on the first page.",
+      "fr": "Les informations se trouvent sur la première page.",
+      "target": "information",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0063-c2-1",
+      "unitId": "m0063",
+      "senseId": "m0063-main",
+      "cycle": 2,
+      "en": "Can you send me some information about the course?",
+      "fr": "Peux-tu m’envoyer des renseignements sur la formation ?",
+      "target": "information",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0063-c2-2",
+      "unitId": "m0063",
+      "senseId": "m0063-main",
+      "cycle": 2,
+      "en": "We checked the information before sharing it.",
+      "fr": "Nous avons vérifié les informations avant de les partager.",
+      "target": "information",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0063-c3-1",
+      "unitId": "m0063",
+      "senseId": "m0063-main",
+      "cycle": 3,
+      "en": "The letter contained information she had never seen before.",
+      "fr": "La lettre contenait des informations qu’elle n’avait jamais vues.",
+      "target": "information",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0063-c3-2",
+      "unitId": "m0063",
+      "senseId": "m0063-main",
+      "cycle": 3,
+      "en": "Without reliable information, it is hard to choose.",
+      "fr": "Sans informations fiables, il est difficile de choisir.",
+      "target": "information",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0064-c1-1",
+      "unitId": "m0064",
+      "senseId": "m0064-main",
+      "cycle": 1,
+      "en": "There is an issue with the payment.",
+      "fr": "Il y a un problème avec le paiement.",
+      "target": "issue",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0064-c1-2",
+      "unitId": "m0064",
+      "senseId": "m0064-main",
+      "cycle": 1,
+      "en": "We need to discuss this issue.",
+      "fr": "Nous devons discuter de cette question.",
+      "target": "issue",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0064-c2-1",
+      "unitId": "m0064",
+      "senseId": "m0064-main",
+      "cycle": 2,
+      "en": "The main issue is lack of time.",
+      "fr": "Le principal problème est le manque de temps.",
+      "target": "issue",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0064-c2-2",
+      "unitId": "m0064",
+      "senseId": "m0064-main",
+      "cycle": 2,
+      "en": "She raised several issues during the meeting.",
+      "fr": "Elle a soulevé plusieurs questions pendant la réunion.",
+      "target": "issues",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0064-c3-1",
+      "unitId": "m0064",
+      "senseId": "m0064-main",
+      "cycle": 3,
+      "en": "Before we start, we should deal with the safety issue.",
+      "fr": "Avant de commencer, nous devrions régler le problème de sécurité.",
+      "target": "issue",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0064-c3-2",
+      "unitId": "m0064",
+      "senseId": "m0064-main",
+      "cycle": 3,
+      "en": "The report explains why the issue matters to local families.",
+      "fr": "Le rapport explique pourquoi cette question compte pour les familles du quartier.",
+      "target": "issue",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0065-c1-1",
+      "unitId": "m0065",
+      "senseId": "m0065-main",
+      "cycle": 1,
+      "en": "I noticed a change in her voice.",
+      "fr": "J’ai remarqué un changement dans sa voix.",
+      "target": "change",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0065-c1-2",
+      "unitId": "m0065",
+      "senseId": "m0065-main",
+      "cycle": 1,
+      "en": "We need a change of plan.",
+      "fr": "Nous devons changer de plan.",
+      "target": "change",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0065-c2-1",
+      "unitId": "m0065",
+      "senseId": "m0065-main",
+      "cycle": 2,
+      "en": "The changes will begin next month.",
+      "fr": "Les changements commenceront le mois prochain.",
+      "target": "changes",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0065-c2-2",
+      "unitId": "m0065",
+      "senseId": "m0065-main",
+      "cycle": 2,
+      "en": "She made one small change to the letter.",
+      "fr": "Elle a apporté une petite modification à la lettre.",
+      "target": "change",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0065-c3-1",
+      "unitId": "m0065",
+      "senseId": "m0065-main",
+      "cycle": 3,
+      "en": "A change in the weather forced us to return.",
+      "fr": "Un changement de temps nous a forcés à rentrer.",
+      "target": "change",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0065-c3-2",
+      "unitId": "m0065",
+      "senseId": "m0065-main",
+      "cycle": 3,
+      "en": "Even a small change can make the instructions clearer.",
+      "fr": "Même une petite modification peut rendre les consignes plus claires.",
+      "target": "change",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0066-c1-1",
+      "unitId": "m0066",
+      "senseId": "m0066-main",
+      "cycle": 1,
+      "en": "You have a choice.",
+      "fr": "Tu as le choix.",
+      "target": "choice",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0066-c1-2",
+      "unitId": "m0066",
+      "senseId": "m0066-main",
+      "cycle": 1,
+      "en": "That was a good choice.",
+      "fr": "C’était un bon choix.",
+      "target": "choice",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0066-c2-1",
+      "unitId": "m0066",
+      "senseId": "m0066-main",
+      "cycle": 2,
+      "en": "We had to make a choice between two schools.",
+      "fr": "Nous avons dû choisir entre deux écoles.",
+      "target": "choice",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0066-c2-2",
+      "unitId": "m0066",
+      "senseId": "m0066-main",
+      "cycle": 2,
+      "en": "The menu offers several choices for lunch.",
+      "fr": "Le menu propose plusieurs choix pour le déjeuner.",
+      "target": "choices",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0066-c3-1",
+      "unitId": "m0066",
+      "senseId": "m0066-main",
+      "cycle": 3,
+      "en": "She had no choice but to wait for the next train.",
+      "fr": "Elle n’avait pas d’autre choix que d’attendre le train suivant.",
+      "target": "choice",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0066-c3-2",
+      "unitId": "m0066",
+      "senseId": "m0066-main",
+      "cycle": 3,
+      "en": "He explained his choice in a short letter.",
+      "fr": "Il a expliqué son choix dans une courte lettre.",
+      "target": "choice",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0067-c1-1",
+      "unitId": "m0067",
+      "senseId": "m0067-main",
+      "cycle": 1,
+      "en": "It takes effort to learn something new.",
+      "fr": "Apprendre quelque chose de nouveau demande des efforts.",
+      "target": "effort",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0067-c1-2",
+      "unitId": "m0067",
+      "senseId": "m0067-main",
+      "cycle": 1,
+      "en": "Thank you for your efforts.",
+      "fr": "Merci pour tes efforts.",
+      "target": "efforts",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0067-c2-1",
+      "unitId": "m0067",
+      "senseId": "m0067-main",
+      "cycle": 2,
+      "en": "She made an effort to remember every name.",
+      "fr": "Elle a fait un effort pour retenir chaque nom.",
+      "target": "effort",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0067-c2-2",
+      "unitId": "m0067",
+      "senseId": "m0067-main",
+      "cycle": 2,
+      "en": "The result was worth the effort.",
+      "fr": "Le résultat valait les efforts fournis.",
+      "target": "effort",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0067-c3-1",
+      "unitId": "m0067",
+      "senseId": "m0067-main",
+      "cycle": 3,
+      "en": "Despite their efforts, they could not find the owner.",
+      "fr": "Malgré leurs efforts, ils n’ont pas trouvé le propriétaire.",
+      "target": "efforts",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0067-c3-2",
+      "unitId": "m0067",
+      "senseId": "m0067-main",
+      "cycle": 3,
+      "en": "A little effort each day can help you build a habit.",
+      "fr": "Un petit effort quotidien peut aider à créer une habitude.",
+      "target": "effort",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0068-c1-1",
+      "unitId": "m0068",
+      "senseId": "m0068-main",
+      "cycle": 1,
+      "en": "We need evidence before we decide.",
+      "fr": "Nous avons besoin de preuves avant de décider.",
+      "target": "evidence",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0068-c1-2",
+      "unitId": "m0068",
+      "senseId": "m0068-main",
+      "cycle": 1,
+      "en": "There is no evidence of damage.",
+      "fr": "Il n’y a aucun signe de dégâts.",
+      "target": "evidence",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0068-c2-1",
+      "unitId": "m0068",
+      "senseId": "m0068-main",
+      "cycle": 2,
+      "en": "The photograph provided useful evidence.",
+      "fr": "La photographie a fourni des éléments utiles.",
+      "target": "evidence",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0068-c2-2",
+      "unitId": "m0068",
+      "senseId": "m0068-main",
+      "cycle": 2,
+      "en": "She found evidence that the dates were wrong.",
+      "fr": "Elle a trouvé des preuves que les dates étaient fausses.",
+      "target": "evidence",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0068-c3-1",
+      "unitId": "m0068",
+      "senseId": "m0068-main",
+      "cycle": 3,
+      "en": "They examined every piece of evidence carefully.",
+      "fr": "Ils ont examiné attentivement chaque élément de preuve.",
+      "target": "evidence",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0068-c3-2",
+      "unitId": "m0068",
+      "senseId": "m0068-main",
+      "cycle": 3,
+      "en": "The report separates the evidence from the writer’s opinion.",
+      "fr": "Le rapport distingue les preuves de l’opinion de l’auteur.",
+      "target": "evidence",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0069-c1-1",
+      "unitId": "m0069",
+      "senseId": "m0069-main",
+      "cycle": 1,
+      "en": "What is the purpose of this meeting?",
+      "fr": "Quel est le but de cette réunion ?",
+      "target": "purpose",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0069-c1-2",
+      "unitId": "m0069",
+      "senseId": "m0069-main",
+      "cycle": 1,
+      "en": "The room has two purposes.",
+      "fr": "La pièce remplit deux fonctions.",
+      "target": "purposes",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0069-c2-1",
+      "unitId": "m0069",
+      "senseId": "m0069-main",
+      "cycle": 2,
+      "en": "She explained the purpose of her visit.",
+      "fr": "Elle a expliqué le but de sa visite.",
+      "target": "purpose",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0069-c2-2",
+      "unitId": "m0069",
+      "senseId": "m0069-main",
+      "cycle": 2,
+      "en": "The purpose of the exercise is to understand the message.",
+      "fr": "Le but de l’exercice est de comprendre le message.",
+      "target": "purpose",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0069-c3-1",
+      "unitId": "m0069",
+      "senseId": "m0069-main",
+      "cycle": 3,
+      "en": "We kept the old boxes for another purpose.",
+      "fr": "Nous avons gardé les vieilles boîtes pour un autre usage.",
+      "target": "purpose",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0069-c3-2",
+      "unitId": "m0069",
+      "senseId": "m0069-main",
+      "cycle": 3,
+      "en": "Once I understood its purpose, the rule made sense.",
+      "fr": "Une fois son but compris, la règle m’a paru logique.",
+      "target": "purpose",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0070-c1-1",
+      "unitId": "m0070",
+      "senseId": "m0070-main",
+      "cycle": 1,
+      "en": "They have a close relationship.",
+      "fr": "Ils ont une relation proche.",
+      "target": "relationship",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0070-c1-2",
+      "unitId": "m0070",
+      "senseId": "m0070-main",
+      "cycle": 1,
+      "en": "Her relationship with her brother is important to her.",
+      "fr": "Sa relation avec son frère compte pour elle.",
+      "target": "relationship",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0070-c2-1",
+      "unitId": "m0070",
+      "senseId": "m0070-main",
+      "cycle": 2,
+      "en": "We discussed the relationship between sleep and memory.",
+      "fr": "Nous avons discuté du lien entre le sommeil et la mémoire.",
+      "target": "relationship",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0070-c2-2",
+      "unitId": "m0070",
+      "senseId": "m0070-main",
+      "cycle": 2,
+      "en": "The company wants to build better relationships with customers.",
+      "fr": "L’entreprise veut améliorer ses relations avec ses clients.",
+      "target": "relationships",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0070-c3-1",
+      "unitId": "m0070",
+      "senseId": "m0070-main",
+      "cycle": 3,
+      "en": "Their relationship changed after they started working together.",
+      "fr": "Leur relation a changé après qu’ils ont commencé à travailler ensemble.",
+      "target": "relationship",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0070-c3-2",
+      "unitId": "m0070",
+      "senseId": "m0070-main",
+      "cycle": 3,
+      "en": "The letters show how the relationship developed over time.",
+      "fr": "Les lettres montrent comment la relation a évolué avec le temps.",
+      "target": "relationship",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0071-c1-1",
+      "unitId": "m0071",
+      "senseId": "m0071-main",
+      "cycle": 1,
+      "en": "I still live here.",
+      "fr": "J’habite toujours ici.",
+      "target": "still",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0071-c1-2",
+      "unitId": "m0071",
+      "senseId": "m0071-main",
+      "cycle": 1,
+      "en": "She is still asleep.",
+      "fr": "Elle dort encore.",
+      "target": "still",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0071-c2-1",
+      "unitId": "m0071",
+      "senseId": "m0071-main",
+      "cycle": 2,
+      "en": "Do you still have my book?",
+      "fr": "As-tu toujours mon livre ?",
+      "target": "still",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0071-c2-2",
+      "unitId": "m0071",
+      "senseId": "m0071-main",
+      "cycle": 2,
+      "en": "We still need to check the last page.",
+      "fr": "Nous devons encore vérifier la dernière page.",
+      "target": "still",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0071-c3-1",
+      "unitId": "m0071",
+      "senseId": "m0071-main",
+      "cycle": 3,
+      "en": "Although he had apologised, she was still upset.",
+      "fr": "Même s’il s’était excusé, elle était encore contrariée.",
+      "target": "still",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0071-c3-2",
+      "unitId": "m0071",
+      "senseId": "m0071-main",
+      "cycle": 3,
+      "en": "After twenty years, they still write to each other.",
+      "fr": "Après vingt ans, ils s’écrivent toujours.",
+      "target": "still",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0072-c1-1",
+      "unitId": "m0072",
+      "senseId": "m0072-main",
+      "cycle": 1,
+      "en": "I have not finished yet.",
+      "fr": "Je n’ai pas encore terminé.",
+      "target": "yet",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0072-c1-2",
+      "unitId": "m0072",
+      "senseId": "m0072-main",
+      "cycle": 1,
+      "en": "Is dinner ready yet?",
+      "fr": "Le dîner est-il déjà prêt ?",
+      "target": "yet",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0072-c2-1",
+      "unitId": "m0072",
+      "senseId": "m0072-main",
+      "cycle": 2,
+      "en": "She has not replied to my letter yet.",
+      "fr": "Elle n’a pas encore répondu à ma lettre.",
+      "target": "yet",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0072-c2-2",
+      "unitId": "m0072",
+      "senseId": "m0072-main",
+      "cycle": 2,
+      "en": "Have you chosen a date yet?",
+      "fr": "As-tu déjà choisi une date ?",
+      "target": "yet",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0072-c3-1",
+      "unitId": "m0072",
+      "senseId": "m0072-main",
+      "cycle": 3,
+      "en": "We do not know yet whether the shop will reopen.",
+      "fr": "Nous ne savons pas encore si le magasin rouvrira.",
+      "target": "yet",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0072-c3-2",
+      "unitId": "m0072",
+      "senseId": "m0072-main",
+      "cycle": 3,
+      "en": "The report is almost complete, but it has not been checked yet.",
+      "fr": "Le rapport est presque terminé, mais il n’a pas encore été vérifié.",
+      "target": "yet",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0073-c1-1",
+      "unitId": "m0073",
+      "senseId": "m0073-main",
+      "cycle": 1,
+      "en": "I almost missed the bus.",
+      "fr": "J’ai failli rater le bus.",
+      "target": "almost",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0073-c1-2",
+      "unitId": "m0073",
+      "senseId": "m0073-main",
+      "cycle": 1,
+      "en": "The room is almost empty.",
+      "fr": "La pièce est presque vide.",
+      "target": "almost",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0073-c2-1",
+      "unitId": "m0073",
+      "senseId": "m0073-main",
+      "cycle": 2,
+      "en": "We have almost finished the work.",
+      "fr": "Nous avons presque terminé le travail.",
+      "target": "almost",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0073-c2-2",
+      "unitId": "m0073",
+      "senseId": "m0073-main",
+      "cycle": 2,
+      "en": "She waited for almost an hour.",
+      "fr": "Elle a attendu près d’une heure.",
+      "target": "almost",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0073-c3-1",
+      "unitId": "m0073",
+      "senseId": "m0073-main",
+      "cycle": 3,
+      "en": "He almost gave up before finding the solution.",
+      "fr": "Il a failli abandonner avant de trouver la solution.",
+      "target": "almost",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0073-c3-2",
+      "unitId": "m0073",
+      "senseId": "m0073-main",
+      "cycle": 3,
+      "en": "Almost everyone understood the instructions on the first reading.",
+      "fr": "Presque tout le monde a compris les consignes à la première lecture.",
+      "target": "Almost",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0074-c1-1",
+      "unitId": "m0074",
+      "senseId": "m0074-main",
+      "cycle": 1,
+      "en": "Actually, I live next door.",
+      "fr": "En fait, j’habite à côté.",
+      "target": "Actually",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0074-c1-2",
+      "unitId": "m0074",
+      "senseId": "m0074-main",
+      "cycle": 1,
+      "en": "Did you actually read the letter?",
+      "fr": "As-tu vraiment lu la lettre ?",
+      "target": "actually",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0074-c2-1",
+      "unitId": "m0074",
+      "senseId": "m0074-main",
+      "cycle": 2,
+      "en": "The room looks small, but it is actually quite large.",
+      "fr": "La pièce paraît petite, mais elle est en fait assez grande.",
+      "target": "actually",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0074-c2-2",
+      "unitId": "m0074",
+      "senseId": "m0074-main",
+      "cycle": 2,
+      "en": "I thought she was angry; actually, she was worried.",
+      "fr": "Je pensais qu’elle était en colère ; en fait, elle était inquiète.",
+      "target": "actually",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0074-c3-1",
+      "unitId": "m0074",
+      "senseId": "m0074-main",
+      "cycle": 3,
+      "en": "We need to check what the report actually says.",
+      "fr": "Nous devons vérifier ce que dit réellement le rapport.",
+      "target": "actually",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0074-c3-2",
+      "unitId": "m0074",
+      "senseId": "m0074-main",
+      "cycle": 3,
+      "en": "Although the plan sounds simple, it is actually difficult to follow.",
+      "fr": "Même si le projet paraît simple, il est en réalité difficile à suivre.",
+      "target": "actually",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0075-c1-1",
+      "unitId": "m0075",
+      "senseId": "m0075-main",
+      "cycle": 1,
+      "en": "Perhaps she is at the library.",
+      "fr": "Elle est peut-être à la bibliothèque.",
+      "target": "Perhaps",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0075-c1-2",
+      "unitId": "m0075",
+      "senseId": "m0075-main",
+      "cycle": 1,
+      "en": "We could perhaps leave earlier.",
+      "fr": "Nous pourrions peut-être partir plus tôt.",
+      "target": "perhaps",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0075-c2-1",
+      "unitId": "m0075",
+      "senseId": "m0075-main",
+      "cycle": 2,
+      "en": "Perhaps you left your keys in the kitchen.",
+      "fr": "Tu as peut-être laissé tes clés dans la cuisine.",
+      "target": "Perhaps",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0075-c2-2",
+      "unitId": "m0075",
+      "senseId": "m0075-main",
+      "cycle": 2,
+      "en": "The message is perhaps less clear than we thought.",
+      "fr": "Le message est peut-être moins clair que nous le pensions.",
+      "target": "perhaps",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0075-c3-1",
+      "unitId": "m0075",
+      "senseId": "m0075-main",
+      "cycle": 3,
+      "en": "Perhaps he did not reply because he never received the letter.",
+      "fr": "Il n’a peut-être pas répondu parce qu’il n’a jamais reçu la lettre.",
+      "target": "Perhaps",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0075-c3-2",
+      "unitId": "m0075",
+      "senseId": "m0075-main",
+      "cycle": 3,
+      "en": "If we ask again, perhaps they will explain the change.",
+      "fr": "Si nous redemandons, peut-être expliqueront-ils le changement.",
+      "target": "perhaps",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0076-c1-1",
+      "unitId": "m0076",
+      "senseId": "m0076-main",
+      "cycle": 1,
+      "en": "It is nearly six o’clock.",
+      "fr": "Il est presque six heures.",
+      "target": "nearly",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0076-c1-2",
+      "unitId": "m0076",
+      "senseId": "m0076-main",
+      "cycle": 1,
+      "en": "I nearly forgot your birthday.",
+      "fr": "J’ai failli oublier ton anniversaire.",
+      "target": "nearly",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0076-c2-1",
+      "unitId": "m0076",
+      "senseId": "m0076-main",
+      "cycle": 2,
+      "en": "We have lived here for nearly ten years.",
+      "fr": "Nous habitons ici depuis près de dix ans.",
+      "target": "nearly",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0076-c2-2",
+      "unitId": "m0076",
+      "senseId": "m0076-main",
+      "cycle": 2,
+      "en": "The book is nearly twice as long as the first one.",
+      "fr": "Le livre est presque deux fois plus long que le premier.",
+      "target": "nearly",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0076-c3-1",
+      "unitId": "m0076",
+      "senseId": "m0076-main",
+      "cycle": 3,
+      "en": "She nearly missed the detail that changed the whole story.",
+      "fr": "Elle a failli manquer le détail qui changeait toute l’histoire.",
+      "target": "nearly",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0076-c3-2",
+      "unitId": "m0076",
+      "senseId": "m0076-main",
+      "cycle": 3,
+      "en": "By the time we arrived, the meeting was nearly over.",
+      "fr": "Quand nous sommes arrivés, la réunion était presque terminée.",
+      "target": "nearly",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0077-c1-1",
+      "unitId": "m0077",
+      "senseId": "m0077-main",
+      "cycle": 1,
+      "en": "The room is rather cold.",
+      "fr": "La pièce est plutôt froide.",
+      "target": "rather",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0077-c1-2",
+      "unitId": "m0077",
+      "senseId": "m0077-main",
+      "cycle": 1,
+      "en": "That seems rather expensive.",
+      "fr": "Cela paraît assez cher.",
+      "target": "rather",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0077-c2-1",
+      "unitId": "m0077",
+      "senseId": "m0077-main",
+      "cycle": 2,
+      "en": "She answered rather quickly.",
+      "fr": "Elle a répondu assez vite.",
+      "target": "rather",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0077-c2-2",
+      "unitId": "m0077",
+      "senseId": "m0077-main",
+      "cycle": 2,
+      "en": "I found the ending rather sad.",
+      "fr": "J’ai trouvé la fin plutôt triste.",
+      "target": "rather",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0077-c3-1",
+      "unitId": "m0077",
+      "senseId": "m0077-main",
+      "cycle": 3,
+      "en": "The instructions were rather difficult for a beginner.",
+      "fr": "Les consignes étaient assez difficiles pour un débutant.",
+      "target": "rather",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0077-c3-2",
+      "unitId": "m0077",
+      "senseId": "m0077-main",
+      "cycle": 3,
+      "en": "He looked rather surprised when he saw the letter.",
+      "fr": "Il a paru plutôt surpris en voyant la lettre.",
+      "target": "rather",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0078-c1-1",
+      "unitId": "m0078",
+      "senseId": "m0078-main",
+      "cycle": 1,
+      "en": "The room is small. However, it is comfortable.",
+      "fr": "La pièce est petite. Elle est toutefois confortable.",
+      "target": "However",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0078-c1-2",
+      "unitId": "m0078",
+      "senseId": "m0078-main",
+      "cycle": 1,
+      "en": "I agree with the idea. However, the timing is wrong.",
+      "fr": "Je suis d’accord avec l’idée. Le moment est cependant mal choisi.",
+      "target": "However",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0078-c2-1",
+      "unitId": "m0078",
+      "senseId": "m0078-main",
+      "cycle": 2,
+      "en": "The train was late. We arrived on time, however.",
+      "fr": "Le train était en retard. Nous sommes pourtant arrivés à l’heure.",
+      "target": "however",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0078-c2-2",
+      "unitId": "m0078",
+      "senseId": "m0078-main",
+      "cycle": 2,
+      "en": "She wanted to help. However, she did not know how.",
+      "fr": "Elle voulait aider. Elle ne savait toutefois pas comment.",
+      "target": "However",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0078-c3-1",
+      "unitId": "m0078",
+      "senseId": "m0078-main",
+      "cycle": 3,
+      "en": "The first report was clear; the second, however, raised new questions.",
+      "fr": "Le premier rapport était clair ; le second a toutefois soulevé de nouvelles questions.",
+      "target": "however",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0078-c3-2",
+      "unitId": "m0078",
+      "senseId": "m0078-main",
+      "cycle": 3,
+      "en": "The plan may work. However, we need more evidence before deciding.",
+      "fr": "Le projet peut fonctionner. Il nous faut toutefois plus de preuves avant de décider.",
+      "target": "However",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0079-c1-1",
+      "unitId": "m0079",
+      "senseId": "m0079-main",
+      "cycle": 1,
+      "en": "The shop is closed. Therefore, we must return tomorrow.",
+      "fr": "Le magasin est fermé. Nous devons donc revenir demain.",
+      "target": "Therefore",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0079-c1-2",
+      "unitId": "m0079",
+      "senseId": "m0079-main",
+      "cycle": 1,
+      "en": "It was raining; therefore, we stayed inside.",
+      "fr": "Il pleuvait ; nous sommes donc restés à l’intérieur.",
+      "target": "therefore",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0079-c2-1",
+      "unitId": "m0079",
+      "senseId": "m0079-main",
+      "cycle": 2,
+      "en": "She had no key and therefore could not enter.",
+      "fr": "Elle n’avait pas de clé et ne pouvait donc pas entrer.",
+      "target": "therefore",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0079-c2-2",
+      "unitId": "m0079",
+      "senseId": "m0079-main",
+      "cycle": 2,
+      "en": "The figures are incomplete. Therefore, the result may change.",
+      "fr": "Les chiffres sont incomplets. Le résultat peut donc changer.",
+      "target": "Therefore",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0079-c3-1",
+      "unitId": "m0079",
+      "senseId": "m0079-main",
+      "cycle": 3,
+      "en": "He had already paid and therefore kept the receipt.",
+      "fr": "Il avait déjà payé et avait donc gardé le reçu.",
+      "target": "therefore",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0079-c3-2",
+      "unitId": "m0079",
+      "senseId": "m0079-main",
+      "cycle": 3,
+      "en": "The two words have different meanings; they are therefore not always interchangeable.",
+      "fr": "Les deux mots ont des sens différents ; ils ne sont donc pas toujours interchangeables.",
+      "target": "therefore",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0080-c1-1",
+      "unitId": "m0080",
+      "senseId": "m0080-main",
+      "cycle": 1,
+      "en": "Leave now; otherwise, you will miss the bus.",
+      "fr": "Pars maintenant ; sinon, tu rateras le bus.",
+      "target": "otherwise",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0080-c1-2",
+      "unitId": "m0080",
+      "senseId": "m0080-main",
+      "cycle": 1,
+      "en": "Write it down. Otherwise, you may forget.",
+      "fr": "Note-le. Sinon, tu risques d’oublier.",
+      "target": "Otherwise",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0080-c2-1",
+      "unitId": "m0080",
+      "senseId": "m0080-main",
+      "cycle": 2,
+      "en": "We need another chair; otherwise, someone will have to stand.",
+      "fr": "Il nous faut une autre chaise ; sinon, quelqu’un devra rester debout.",
+      "target": "otherwise",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0080-c2-2",
+      "unitId": "m0080",
+      "senseId": "m0080-main",
+      "cycle": 2,
+      "en": "Check the address; otherwise, the letter may go to the wrong house.",
+      "fr": "Vérifie l’adresse ; sinon, la lettre risque d’arriver à la mauvaise maison.",
+      "target": "otherwise",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0080-c3-1",
+      "unitId": "m0080",
+      "senseId": "m0080-main",
+      "cycle": 3,
+      "en": "Please reply by Friday. Otherwise, we will offer the place to someone else.",
+      "fr": "Réponds avant vendredi, s’il te plaît. Sinon, nous proposerons la place à quelqu’un d’autre.",
+      "target": "Otherwise",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0080-c3-2",
+      "unitId": "m0080",
+      "senseId": "m0080-main",
+      "cycle": 3,
+      "en": "She explained the joke; otherwise, I would not have understood it.",
+      "fr": "Elle a expliqué la plaisanterie ; sinon, je ne l’aurais pas comprise.",
+      "target": "otherwise",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0081-c1-1",
+      "unitId": "m0081",
+      "senseId": "m0081-main",
+      "cycle": 1,
+      "en": "I like tea, whereas she prefers coffee.",
+      "fr": "J’aime le thé, tandis qu’elle préfère le café.",
+      "target": "whereas",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0081-c1-2",
+      "unitId": "m0081",
+      "senseId": "m0081-main",
+      "cycle": 1,
+      "en": "This room faces north, whereas that one faces south.",
+      "fr": "Cette pièce donne au nord, alors que l’autre donne au sud.",
+      "target": "whereas",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0081-c2-1",
+      "unitId": "m0081",
+      "senseId": "m0081-main",
+      "cycle": 2,
+      "en": "He reads quickly, whereas I need more time.",
+      "fr": "Il lit vite, tandis que j’ai besoin de plus de temps.",
+      "target": "whereas",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0081-c2-2",
+      "unitId": "m0081",
+      "senseId": "m0081-main",
+      "cycle": 2,
+      "en": "The first letter was formal, whereas the second was friendly.",
+      "fr": "La première lettre était formelle, tandis que la seconde était amicale.",
+      "target": "whereas",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0081-c3-1",
+      "unitId": "m0081",
+      "senseId": "m0081-main",
+      "cycle": 3,
+      "en": "The old system stored files locally, whereas the new one uses a shared server.",
+      "fr": "L’ancien système stockait les fichiers localement, alors que le nouveau utilise un serveur partagé.",
+      "target": "whereas",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0081-c3-2",
+      "unitId": "m0081",
+      "senseId": "m0081-main",
+      "cycle": 3,
+      "en": "Some people understood the rule at once, whereas others needed examples.",
+      "fr": "Certaines personnes ont compris la règle immédiatement, tandis que d’autres avaient besoin d’exemples.",
+      "target": "whereas",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0082-c1-1",
+      "unitId": "m0082",
+      "senseId": "m0082-main",
+      "cycle": 1,
+      "en": "Call me as soon as you arrive.",
+      "fr": "Appelle-moi dès que tu arrives.",
+      "target": "as soon as",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0082-c1-2",
+      "unitId": "m0082",
+      "senseId": "m0082-main",
+      "cycle": 1,
+      "en": "She smiled as soon as she saw him.",
+      "fr": "Elle a souri dès qu’elle l’a vu.",
+      "target": "as soon as",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0082-c2-1",
+      "unitId": "m0082",
+      "senseId": "m0082-main",
+      "cycle": 2,
+      "en": "We will leave as soon as the rain stops.",
+      "fr": "Nous partirons dès que la pluie s’arrêtera.",
+      "target": "as soon as",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0082-c2-2",
+      "unitId": "m0082",
+      "senseId": "m0082-main",
+      "cycle": 2,
+      "en": "I understood the problem as soon as I read the message.",
+      "fr": "J’ai compris le problème dès que j’ai lu le message.",
+      "target": "as soon as",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0082-c3-1",
+      "unitId": "m0082",
+      "senseId": "m0082-main",
+      "cycle": 3,
+      "en": "As soon as the report is ready, I will send you a copy.",
+      "fr": "Dès que le rapport sera prêt, je t’en enverrai une copie.",
+      "target": "As soon as",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0082-c3-2",
+      "unitId": "m0082",
+      "senseId": "m0082-main",
+      "cycle": 3,
+      "en": "He began looking for another job as soon as he heard the news.",
+      "fr": "Il a commencé à chercher un autre emploi dès qu’il a appris la nouvelle.",
+      "target": "as soon as",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0083-c1-1",
+      "unitId": "m0083",
+      "senseId": "m0083-main",
+      "cycle": 1,
+      "en": "By the way, I found your scarf.",
+      "fr": "Au fait, j’ai retrouvé ton écharpe.",
+      "target": "By the way",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0083-c1-2",
+      "unitId": "m0083",
+      "senseId": "m0083-main",
+      "cycle": 1,
+      "en": "The café is closed today, by the way.",
+      "fr": "Au fait, le café est fermé aujourd’hui.",
+      "target": "by the way",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0083-c2-1",
+      "unitId": "m0083",
+      "senseId": "m0083-main",
+      "cycle": 2,
+      "en": "By the way, did you finish the book?",
+      "fr": "Au fait, as-tu terminé le livre ?",
+      "target": "By the way",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0083-c2-2",
+      "unitId": "m0083",
+      "senseId": "m0083-main",
+      "cycle": 2,
+      "en": "I enjoyed your letter. By the way, your handwriting is easy to read.",
+      "fr": "J’ai aimé ta lettre. Au fait, ton écriture est facile à lire.",
+      "target": "By the way",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0083-c3-1",
+      "unitId": "m0083",
+      "senseId": "m0083-main",
+      "cycle": 3,
+      "en": "By the way, we have changed the meeting to Thursday.",
+      "fr": "Au fait, nous avons déplacé la réunion à jeudi.",
+      "target": "By the way",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0083-c3-2",
+      "unitId": "m0083",
+      "senseId": "m0083-main",
+      "cycle": 3,
+      "en": "She is moving next month, by the way, so use her new address.",
+      "fr": "Au fait, elle déménage le mois prochain ; utilise donc sa nouvelle adresse.",
+      "target": "by the way",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0084-c1-1",
+      "unitId": "m0084",
+      "senseId": "m0084-main",
+      "cycle": 1,
+      "en": "Of course you can borrow my pen.",
+      "fr": "Bien sûr, tu peux emprunter mon stylo.",
+      "target": "Of course",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0084-c1-2",
+      "unitId": "m0084",
+      "senseId": "m0084-main",
+      "cycle": 1,
+      "en": "I remember you, of course.",
+      "fr": "Bien sûr que je me souviens de toi.",
+      "target": "of course",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0084-c2-1",
+      "unitId": "m0084",
+      "senseId": "m0084-main",
+      "cycle": 2,
+      "en": "Of course, we will help if we can.",
+      "fr": "Bien sûr, nous aiderons si nous le pouvons.",
+      "target": "Of course",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0084-c2-2",
+      "unitId": "m0084",
+      "senseId": "m0084-main",
+      "cycle": 2,
+      "en": "The answer was on the next page, of course.",
+      "fr": "La réponse se trouvait sur la page suivante, évidemment.",
+      "target": "of course",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0084-c3-1",
+      "unitId": "m0084",
+      "senseId": "m0084-main",
+      "cycle": 3,
+      "en": "Of course I was worried; she had not called for days.",
+      "fr": "Bien sûr que j’étais inquiet ; elle n’avait pas appelé depuis des jours.",
+      "target": "Of course",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0084-c3-2",
+      "unitId": "m0084",
+      "senseId": "m0084-main",
+      "cycle": 3,
+      "en": "You can change your mind, of course, but please tell us soon.",
+      "fr": "Tu peux bien sûr changer d’avis, mais préviens-nous rapidement.",
+      "target": "of course",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0085-c1-1",
+      "unitId": "m0085",
+      "senseId": "m0085-main",
+      "cycle": 1,
+      "en": "No wonder you are tired; you worked all night.",
+      "fr": "Pas étonnant que tu sois fatigué ; tu as travaillé toute la nuit.",
+      "target": "No wonder",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0085-c1-2",
+      "unitId": "m0085",
+      "senseId": "m0085-main",
+      "cycle": 1,
+      "en": "The door was locked. No wonder we could not open it.",
+      "fr": "La porte était fermée à clé. Pas étonnant que nous ne puissions pas l’ouvrir.",
+      "target": "No wonder",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0085-c2-1",
+      "unitId": "m0085",
+      "senseId": "m0085-main",
+      "cycle": 2,
+      "en": "No wonder she knows the city; she grew up here.",
+      "fr": "Pas étonnant qu’elle connaisse la ville ; elle a grandi ici.",
+      "target": "No wonder",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0085-c2-2",
+      "unitId": "m0085",
+      "senseId": "m0085-main",
+      "cycle": 2,
+      "en": "He had the wrong address. No wonder the letter came back.",
+      "fr": "Il avait la mauvaise adresse. Pas étonnant que la lettre soit revenue.",
+      "target": "No wonder",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0085-c3-1",
+      "unitId": "m0085",
+      "senseId": "m0085-main",
+      "cycle": 3,
+      "en": "No wonder the report made no sense; a page was missing.",
+      "fr": "Pas étonnant que le rapport soit incompréhensible ; il manquait une page.",
+      "target": "No wonder",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0085-c3-2",
+      "unitId": "m0085",
+      "senseId": "m0085-main",
+      "cycle": 3,
+      "en": "They had practised for months, so it was no wonder they felt confident.",
+      "fr": "Ils s’étaient entraînés pendant des mois ; il n’était donc pas étonnant qu’ils soient confiants.",
+      "target": "no wonder",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0086-c1-1",
+      "unitId": "m0086",
+      "senseId": "m0086-main",
+      "cycle": 1,
+      "en": "Are you tired? Not at all.",
+      "fr": "Tu es fatigué ? Pas du tout.",
+      "target": "Not at all",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0086-c1-2",
+      "unitId": "m0086",
+      "senseId": "m0086-main",
+      "cycle": 1,
+      "en": "The room was not at all cold.",
+      "fr": "La pièce n’était pas du tout froide.",
+      "target": "not at all",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0086-c2-1",
+      "unitId": "m0086",
+      "senseId": "m0086-main",
+      "cycle": 2,
+      "en": "Do you mind if I sit here? Not at all.",
+      "fr": "Cela te dérange si je m’assieds ici ? Pas du tout.",
+      "target": "Not at all",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0086-c2-2",
+      "unitId": "m0086",
+      "senseId": "m0086-main",
+      "cycle": 2,
+      "en": "She was not at all surprised by the news.",
+      "fr": "La nouvelle ne l’a pas du tout surprise.",
+      "target": "not at all",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0086-c3-1",
+      "unitId": "m0086",
+      "senseId": "m0086-main",
+      "cycle": 3,
+      "en": "The second letter was not at all like the first.",
+      "fr": "La seconde lettre ne ressemblait pas du tout à la première.",
+      "target": "not at all",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0086-c3-2",
+      "unitId": "m0086",
+      "senseId": "m0086-main",
+      "cycle": 3,
+      "en": "I was not at all sure that I had understood the question.",
+      "fr": "Je n’étais pas du tout certain d’avoir compris la question.",
+      "target": "not at all",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0087-c1-1",
+      "unitId": "m0087",
+      "senseId": "m0087-result",
+      "cycle": 1,
+      "en": "I decided to go after all.",
+      "fr": "Finalement, j’ai décidé d’y aller.",
+      "target": "after all",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0087-c1-2",
+      "unitId": "m0087",
+      "senseId": "m0087-reason",
+      "cycle": 1,
+      "en": "After all, we have plenty of time.",
+      "fr": "Après tout, nous avons largement le temps.",
+      "target": "After all",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0087-c2-1",
+      "unitId": "m0087",
+      "senseId": "m0087-result",
+      "cycle": 2,
+      "en": "The shop was open after all.",
+      "fr": "Le magasin était ouvert, finalement.",
+      "target": "after all",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0087-c2-2",
+      "unitId": "m0087",
+      "senseId": "m0087-reason",
+      "cycle": 2,
+      "en": "We should ask her; after all, she wrote the report.",
+      "fr": "Nous devrions lui demander ; après tout, c’est elle qui a écrit le rapport.",
+      "target": "after all",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0087-c3-1",
+      "unitId": "m0087",
+      "senseId": "m0087-result",
+      "cycle": 3,
+      "en": "He found the book at home, so he did not need to buy another copy after all.",
+      "fr": "Il a retrouvé le livre chez lui ; il n’a donc finalement pas eu besoin d’en acheter un autre.",
+      "target": "after all",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0087-c3-2",
+      "unitId": "m0087",
+      "senseId": "m0087-reason",
+      "cycle": 3,
+      "en": "After all, we had agreed to give the idea a chance.",
+      "fr": "Après tout, nous avions accepté de donner sa chance à cette idée.",
+      "target": "After all",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0088-c1-1",
+      "unitId": "m0088",
+      "senseId": "m0088-main",
+      "cycle": 1,
+      "en": "So far, everything is fine.",
+      "fr": "Jusqu’ici, tout va bien.",
+      "target": "So far",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0088-c1-2",
+      "unitId": "m0088",
+      "senseId": "m0088-main",
+      "cycle": 1,
+      "en": "I have read three chapters so far.",
+      "fr": "J’ai lu trois chapitres pour le moment.",
+      "target": "so far",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0088-c2-1",
+      "unitId": "m0088",
+      "senseId": "m0088-main",
+      "cycle": 2,
+      "en": "How is the course? Good so far.",
+      "fr": "Comment se passe la formation ? Bien pour l’instant.",
+      "target": "so far",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0088-c2-2",
+      "unitId": "m0088",
+      "senseId": "m0088-main",
+      "cycle": 2,
+      "en": "We have received only two replies so far.",
+      "fr": "Nous n’avons reçu que deux réponses jusqu’ici.",
+      "target": "so far",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0088-c3-1",
+      "unitId": "m0088",
+      "senseId": "m0088-main",
+      "cycle": 3,
+      "en": "So far, none of the changes has caused a problem.",
+      "fr": "Jusqu’ici, aucun des changements n’a posé de problème.",
+      "target": "So far",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0088-c3-2",
+      "unitId": "m0088",
+      "senseId": "m0088-main",
+      "cycle": 3,
+      "en": "The story has raised several questions so far, but it has answered very few.",
+      "fr": "Jusqu’ici, l’histoire a soulevé plusieurs questions, mais elle en a résolu très peu.",
+      "target": "so far",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0089-c1-1",
+      "unitId": "m0089",
+      "senseId": "m0089-main",
+      "cycle": 1,
+      "en": "In a way, you are right.",
+      "fr": "D’une certaine façon, tu as raison.",
+      "target": "In a way",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0089-c1-2",
+      "unitId": "m0089",
+      "senseId": "m0089-main",
+      "cycle": 1,
+      "en": "The delay helped us, in a way.",
+      "fr": "Le retard nous a aidés, d’une certaine façon.",
+      "target": "in a way",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0089-c2-1",
+      "unitId": "m0089",
+      "senseId": "m0089-main",
+      "cycle": 2,
+      "en": "In a way, the letter was an apology.",
+      "fr": "D’une certaine manière, la lettre était une excuse.",
+      "target": "In a way",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0089-c2-2",
+      "unitId": "m0089",
+      "senseId": "m0089-main",
+      "cycle": 2,
+      "en": "She felt relieved, in a way, when the meeting was cancelled.",
+      "fr": "D’une certaine façon, elle s’est sentie soulagée quand la réunion a été annulée.",
+      "target": "in a way",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0089-c3-1",
+      "unitId": "m0089",
+      "senseId": "m0089-main",
+      "cycle": 3,
+      "en": "In a way, making the mistake helped him understand the rule.",
+      "fr": "D’une certaine façon, cette erreur l’a aidé à comprendre la règle.",
+      "target": "In a way",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0089-c3-2",
+      "unitId": "m0089",
+      "senseId": "m0089-main",
+      "cycle": 3,
+      "en": "The two stories are similar in a way, although their endings differ.",
+      "fr": "Les deux histoires se ressemblent d’une certaine manière, même si leurs fins diffèrent.",
+      "target": "in a way",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0090-c1-1",
+      "unitId": "m0090",
+      "senseId": "m0090-main",
+      "cycle": 1,
+      "en": "I am busy at the moment.",
+      "fr": "Je suis occupé en ce moment.",
+      "target": "at the moment",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0090-c1-2",
+      "unitId": "m0090",
+      "senseId": "m0090-main",
+      "cycle": 1,
+      "en": "She is staying with friends at the moment.",
+      "fr": "Elle habite chez des amis pour l’instant.",
+      "target": "at the moment",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0090-c2-1",
+      "unitId": "m0090",
+      "senseId": "m0090-main",
+      "cycle": 2,
+      "en": "At the moment, we have no more information.",
+      "fr": "Pour le moment, nous n’avons pas plus d’informations.",
+      "target": "At the moment",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0090-c2-2",
+      "unitId": "m0090",
+      "senseId": "m0090-main",
+      "cycle": 2,
+      "en": "The library is closed at the moment because of repairs.",
+      "fr": "La bibliothèque est fermée en ce moment à cause de travaux.",
+      "target": "at the moment",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0090-c3-1",
+      "unitId": "m0090",
+      "senseId": "m0090-main",
+      "cycle": 3,
+      "en": "He is looking for a job at the moment.",
+      "fr": "Il cherche du travail en ce moment.",
+      "target": "at the moment",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0090-c3-2",
+      "unitId": "m0090",
+      "senseId": "m0090-main",
+      "cycle": 3,
+      "en": "At the moment, our main concern is finding a place to meet.",
+      "fr": "Pour l’instant, notre principale préoccupation est de trouver un lieu de rencontre.",
+      "target": "At the moment",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0091-c1-1",
+      "unitId": "m0091",
+      "senseId": "m0091-main",
+      "cycle": 1,
+      "en": "As usual, she arrived early.",
+      "fr": "Comme d’habitude, elle est arrivée tôt.",
+      "target": "As usual",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0091-c1-2",
+      "unitId": "m0091",
+      "senseId": "m0091-main",
+      "cycle": 1,
+      "en": "The bus was late, as usual.",
+      "fr": "Le bus était en retard, comme d’habitude.",
+      "target": "as usual",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0091-c2-1",
+      "unitId": "m0091",
+      "senseId": "m0091-main",
+      "cycle": 2,
+      "en": "We met at the café as usual.",
+      "fr": "Nous nous sommes retrouvés au café comme d’habitude.",
+      "target": "as usual",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0091-c2-2",
+      "unitId": "m0091",
+      "senseId": "m0091-main",
+      "cycle": 2,
+      "en": "As usual, he read the last page first.",
+      "fr": "Comme d’habitude, il a lu la dernière page en premier.",
+      "target": "As usual",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0091-c3-1",
+      "unitId": "m0091",
+      "senseId": "m0091-main",
+      "cycle": 3,
+      "en": "The office opened at nine as usual, despite the snow.",
+      "fr": "Le bureau a ouvert à neuf heures comme d’habitude, malgré la neige.",
+      "target": "as usual",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0091-c3-2",
+      "unitId": "m0091",
+      "senseId": "m0091-main",
+      "cycle": 3,
+      "en": "She wrote a short note, as usual, but this time the message was different.",
+      "fr": "Elle a écrit un petit mot, comme d’habitude, mais cette fois le message était différent.",
+      "target": "as usual",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0092-c1-1",
+      "unitId": "m0092",
+      "senseId": "m0092-main",
+      "cycle": 1,
+      "en": "I thought it was old. In fact, it is new.",
+      "fr": "Je pensais que c’était vieux. En fait, c’est neuf.",
+      "target": "In fact",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0092-c1-2",
+      "unitId": "m0092",
+      "senseId": "m0092-main",
+      "cycle": 1,
+      "en": "She is not angry; in fact, she is pleased.",
+      "fr": "Elle n’est pas en colère ; en réalité, elle est contente.",
+      "target": "in fact",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0092-c2-1",
+      "unitId": "m0092",
+      "senseId": "m0092-main",
+      "cycle": 2,
+      "en": "In fact, we have met before.",
+      "fr": "En fait, nous nous sommes déjà rencontrés.",
+      "target": "In fact",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0092-c2-2",
+      "unitId": "m0092",
+      "senseId": "m0092-main",
+      "cycle": 2,
+      "en": "The journey was shorter than expected. In fact, it took only an hour.",
+      "fr": "Le trajet était plus court que prévu. En fait, il n’a duré qu’une heure.",
+      "target": "In fact",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0092-c3-1",
+      "unitId": "m0092",
+      "senseId": "m0092-main",
+      "cycle": 3,
+      "en": "He seemed to ignore the letter, but in fact he had already replied.",
+      "fr": "Il semblait ignorer la lettre, mais en réalité il avait déjà répondu.",
+      "target": "in fact",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0092-c3-2",
+      "unitId": "m0092",
+      "senseId": "m0092-main",
+      "cycle": 3,
+      "en": "In fact, the evidence suggests the opposite of what we first believed.",
+      "fr": "En réalité, les preuves suggèrent le contraire de ce que nous pensions au départ.",
+      "target": "In fact",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0093-c1-1",
+      "unitId": "m0093",
+      "senseId": "m0093-main",
+      "cycle": 1,
+      "en": "Please pay attention to the question.",
+      "fr": "Fais attention à la question, s’il te plaît.",
+      "target": "pay attention",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0093-c1-2",
+      "unitId": "m0093",
+      "senseId": "m0093-main",
+      "cycle": 1,
+      "en": "She paid attention to every word.",
+      "fr": "Elle a prêté attention à chaque mot.",
+      "target": "paid attention",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0093-c2-1",
+      "unitId": "m0093",
+      "senseId": "m0093-main",
+      "cycle": 2,
+      "en": "I was not paying attention when he spoke.",
+      "fr": "Je n’étais pas attentif quand il a parlé.",
+      "target": "paying attention",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0093-c2-2",
+      "unitId": "m0093",
+      "senseId": "m0093-main",
+      "cycle": 2,
+      "en": "Pay attention to the date at the top of the letter.",
+      "fr": "Fais attention à la date en haut de la lettre.",
+      "target": "Pay attention",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0093-c3-1",
+      "unitId": "m0093",
+      "senseId": "m0093-main",
+      "cycle": 3,
+      "en": "We need to pay attention to how these words are used.",
+      "fr": "Nous devons faire attention à la manière dont ces mots sont employés.",
+      "target": "pay attention",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0093-c3-2",
+      "unitId": "m0093",
+      "senseId": "m0093-main",
+      "cycle": 3,
+      "en": "If he had paid attention to the warning, he might have avoided the mistake.",
+      "fr": "S’il avait prêté attention à l’avertissement, il aurait peut-être évité l’erreur.",
+      "target": "paid attention",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0094-c1-1",
+      "unitId": "m0094",
+      "senseId": "m0094-main",
+      "cycle": 1,
+      "en": "Let us take a break.",
+      "fr": "Faisons une pause.",
+      "target": "take a break",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0094-c1-2",
+      "unitId": "m0094",
+      "senseId": "m0094-main",
+      "cycle": 1,
+      "en": "She took a break after the meeting.",
+      "fr": "Elle a fait une pause après la réunion.",
+      "target": "took a break",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0094-c2-1",
+      "unitId": "m0094",
+      "senseId": "m0094-main",
+      "cycle": 2,
+      "en": "You should take a break from the screen.",
+      "fr": "Tu devrais faire une pause loin de l’écran.",
+      "target": "take a break",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0094-c2-2",
+      "unitId": "m0094",
+      "senseId": "m0094-main",
+      "cycle": 2,
+      "en": "We had not taken a break all morning.",
+      "fr": "Nous n’avions pas fait de pause de toute la matinée.",
+      "target": "taken a break",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0094-c3-1",
+      "unitId": "m0094",
+      "senseId": "m0094-main",
+      "cycle": 3,
+      "en": "When the text becomes tiring, take a break and return later.",
+      "fr": "Quand le texte devient fatigant, fais une pause et reviens plus tard.",
+      "target": "take a break",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0094-c3-2",
+      "unitId": "m0094",
+      "senseId": "m0094-main",
+      "cycle": 3,
+      "en": "He took a break from writing to read the letter again.",
+      "fr": "Il a interrompu un moment son écriture pour relire la lettre.",
+      "target": "took a break",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0095-c1-1",
+      "unitId": "m0095",
+      "senseId": "m0095-main",
+      "cycle": 1,
+      "en": "Everyone can make a mistake.",
+      "fr": "Tout le monde peut faire une erreur.",
+      "target": "make a mistake",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0095-c1-2",
+      "unitId": "m0095",
+      "senseId": "m0095-main",
+      "cycle": 1,
+      "en": "I made a mistake in the address.",
+      "fr": "J’ai fait une erreur dans l’adresse.",
+      "target": "made a mistake",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0095-c2-1",
+      "unitId": "m0095",
+      "senseId": "m0095-main",
+      "cycle": 2,
+      "en": "She was afraid of making a mistake.",
+      "fr": "Elle avait peur de faire une erreur.",
+      "target": "making a mistake",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0095-c2-2",
+      "unitId": "m0095",
+      "senseId": "m0095-main",
+      "cycle": 2,
+      "en": "We make mistakes when we rush.",
+      "fr": "Nous faisons des erreurs quand nous nous précipitons.",
+      "target": "make mistakes",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0095-c3-1",
+      "unitId": "m0095",
+      "senseId": "m0095-main",
+      "cycle": 3,
+      "en": "He realised that he had made a mistake by leaving early.",
+      "fr": "Il a compris qu’il avait fait une erreur en partant tôt.",
+      "target": "made a mistake",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0095-c3-2",
+      "unitId": "m0095",
+      "senseId": "m0095-main",
+      "cycle": 3,
+      "en": "If you make a mistake, try to explain what led you to that answer.",
+      "fr": "Si tu fais une erreur, essaie d’expliquer ce qui t’a conduit à cette réponse.",
+      "target": "make a mistake",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0096-c1-1",
+      "unitId": "m0096",
+      "senseId": "m0096-main",
+      "cycle": 1,
+      "en": "Let us keep in touch.",
+      "fr": "Restons en contact.",
+      "target": "keep in touch",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0096-c1-2",
+      "unitId": "m0096",
+      "senseId": "m0096-main",
+      "cycle": 1,
+      "en": "Do you keep in touch with your classmates?",
+      "fr": "Restes-tu en contact avec tes camarades de classe ?",
+      "target": "keep in touch",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0096-c2-1",
+      "unitId": "m0096",
+      "senseId": "m0096-main",
+      "cycle": 2,
+      "en": "We kept in touch after she moved.",
+      "fr": "Nous sommes restés en contact après son déménagement.",
+      "target": "kept in touch",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0096-c2-2",
+      "unitId": "m0096",
+      "senseId": "m0096-main",
+      "cycle": 2,
+      "en": "Keeping in touch is easier when you write regularly.",
+      "fr": "Il est plus facile de rester en contact quand on écrit régulièrement.",
+      "target": "Keeping in touch",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0096-c3-1",
+      "unitId": "m0096",
+      "senseId": "m0096-main",
+      "cycle": 3,
+      "en": "They had kept in touch for years without meeting again.",
+      "fr": "Ils étaient restés en contact pendant des années sans se revoir.",
+      "target": "kept in touch",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0096-c3-2",
+      "unitId": "m0096",
+      "senseId": "m0096-main",
+      "cycle": 3,
+      "en": "Although their lives changed, they found a way to keep in touch.",
+      "fr": "Même si leurs vies ont changé, ils ont trouvé un moyen de rester en contact.",
+      "target": "keep in touch",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0097-c1-1",
+      "unitId": "m0097",
+      "senseId": "m0097-main",
+      "cycle": 1,
+      "en": "I think I have caught a cold.",
+      "fr": "Je crois que j’ai attrapé un rhume.",
+      "target": "caught a cold",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0097-c1-2",
+      "unitId": "m0097",
+      "senseId": "m0097-main",
+      "cycle": 1,
+      "en": "She caught a cold last week.",
+      "fr": "Elle a attrapé un rhume la semaine dernière.",
+      "target": "caught a cold",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0097-c2-1",
+      "unitId": "m0097",
+      "senseId": "m0097-main",
+      "cycle": 2,
+      "en": "You can catch a cold at any time of year.",
+      "fr": "On peut attraper un rhume à n’importe quelle période de l’année.",
+      "target": "catch a cold",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0097-c2-2",
+      "unitId": "m0097",
+      "senseId": "m0097-main",
+      "cycle": 2,
+      "en": "He stayed at home because he had caught a cold.",
+      "fr": "Il est resté chez lui parce qu’il avait attrapé un rhume.",
+      "target": "caught a cold",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0097-c3-1",
+      "unitId": "m0097",
+      "senseId": "m0097-main",
+      "cycle": 3,
+      "en": "We postponed the visit after our friend caught a cold.",
+      "fr": "Nous avons reporté la visite après que notre ami a attrapé un rhume.",
+      "target": "caught a cold",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0097-c3-2",
+      "unitId": "m0097",
+      "senseId": "m0097-main",
+      "cycle": 3,
+      "en": "If you catch a cold before the trip, we can change the date.",
+      "fr": "Si tu attrapes un rhume avant le voyage, nous pouvons changer la date.",
+      "target": "catch a cold",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0098-c1-1",
+      "unitId": "m0098",
+      "senseId": "m0098-is",
+      "cycle": 1,
+      "en": "It's cold in here.",
+      "fr": "Il fait froid ici.",
+      "target": "It's",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0098-c1-2",
+      "unitId": "m0098",
+      "senseId": "m0098-has",
+      "cycle": 1,
+      "en": "It's been a long day.",
+      "fr": "La journée a été longue.",
+      "target": "It's",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0098-c2-1",
+      "unitId": "m0098",
+      "senseId": "m0098-is",
+      "cycle": 2,
+      "en": "It's a letter from my sister.",
+      "fr": "C’est une lettre de ma sœur.",
+      "target": "It's",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0098-c2-2",
+      "unitId": "m0098",
+      "senseId": "m0098-has",
+      "cycle": 2,
+      "en": "It's taken us an hour to find the house.",
+      "fr": "Il nous a fallu une heure pour trouver la maison.",
+      "target": "It's",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0098-c3-1",
+      "unitId": "m0098",
+      "senseId": "m0098-is",
+      "cycle": 3,
+      "en": "It's important to read the whole sentence.",
+      "fr": "Il est important de lire la phrase entière.",
+      "target": "It's",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0098-c3-2",
+      "unitId": "m0098",
+      "senseId": "m0098-has",
+      "cycle": 3,
+      "en": "It's become harder to find a quiet place.",
+      "fr": "Il est devenu plus difficile de trouver un endroit calme.",
+      "target": "It's",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0099-c1-1",
+      "unitId": "m0099",
+      "senseId": "m0099-plural",
+      "cycle": 1,
+      "en": "The children are here. They are in the garden.",
+      "fr": "Les enfants sont là. Ils sont dans le jardin.",
+      "target": "They",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0099-c1-2",
+      "unitId": "m0099",
+      "senseId": "m0099-plural",
+      "cycle": 1,
+      "en": "I met my neighbours. They were friendly.",
+      "fr": "J’ai rencontré mes voisins. Ils étaient sympathiques.",
+      "target": "They",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0099-c2-1",
+      "unitId": "m0099",
+      "senseId": "m0099-singular",
+      "cycle": 2,
+      "en": "Someone left their bag. They may come back for it.",
+      "fr": "Quelqu’un a laissé son sac. Cette personne reviendra peut-être le chercher.",
+      "target": "They",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0099-c2-2",
+      "unitId": "m0099",
+      "senseId": "m0099-plural",
+      "cycle": 2,
+      "en": "The letters were old, but they were easy to read.",
+      "fr": "Les lettres étaient anciennes, mais elles étaient faciles à lire.",
+      "target": "they",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0099-c3-1",
+      "unitId": "m0099",
+      "senseId": "m0099-singular",
+      "cycle": 3,
+      "en": "If a reader needs help, they can open the glossary.",
+      "fr": "Si une personne a besoin d’aide pour lire, elle peut ouvrir le glossaire.",
+      "target": "they",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0099-c3-2",
+      "unitId": "m0099",
+      "senseId": "m0099-plural",
+      "cycle": 3,
+      "en": "My colleagues disagreed at first, but they eventually found a solution.",
+      "fr": "Mes collègues n’étaient pas d’accord au début, mais ils ont fini par trouver une solution.",
+      "target": "they",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0100-c1-1",
+      "unitId": "m0100",
+      "senseId": "m0100-main",
+      "cycle": 1,
+      "en": "The door suddenly opened.",
+      "fr": "La porte s’est ouverte soudainement.",
+      "target": "suddenly",
+      "context": "quotidien",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0100-c1-2",
+      "unitId": "m0100",
+      "senseId": "m0100-main",
+      "cycle": 1,
+      "en": "Suddenly, the lights went out.",
+      "fr": "Tout à coup, les lumières se sont éteintes.",
+      "target": "Suddenly",
+      "context": "relations",
+      "recycledUnitIds": [],
+      "difficulty": 1,
+      "version": 1
+    },
+    {
+      "id": "m0100-c2-1",
+      "unitId": "m0100",
+      "senseId": "m0100-main",
+      "cycle": 2,
+      "en": "She suddenly remembered where she had left the book.",
+      "fr": "Elle s’est soudain rappelé où elle avait laissé le livre.",
+      "target": "suddenly",
+      "context": "travail",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0100-c2-2",
+      "unitId": "m0100",
+      "senseId": "m0100-main",
+      "cycle": 2,
+      "en": "The room suddenly became quiet.",
+      "fr": "La pièce est devenue soudain silencieuse.",
+      "target": "suddenly",
+      "context": "récit",
+      "recycledUnitIds": [],
+      "difficulty": 2,
+      "version": 1
+    },
+    {
+      "id": "m0100-c3-1",
+      "unitId": "m0100",
+      "senseId": "m0100-main",
+      "cycle": 3,
+      "en": "While reading the letter, he suddenly understood why she had left.",
+      "fr": "En lisant la lettre, il a soudain compris pourquoi elle était partie.",
+      "target": "suddenly",
+      "context": "études",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    },
+    {
+      "id": "m0100-c3-2",
+      "unitId": "m0100",
+      "senseId": "m0100-main",
+      "cycle": 3,
+      "en": "The conversation suddenly changed when someone mentioned the missing report.",
+      "fr": "La conversation a brusquement changé quand quelqu’un a évoqué le rapport manquant.",
+      "target": "suddenly",
+      "context": "émotions",
+      "recycledUnitIds": [],
+      "difficulty": 3,
+      "version": 1
+    }
+  ]
+}

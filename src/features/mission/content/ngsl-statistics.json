@@ -1,0 +1,371 @@
+{
+  "source": "ngsl-1.2",
+  "sha256": "2098bab8955a120a9766c6282a51d7d578c6cb0a7d946600d2ffb73ba25a0b44",
+  "lemmas": {
+    "able": {
+      "sfiRank": 271,
+      "sfi": 65.57,
+      "perMillion": 361.0
+    },
+    "accurate": {
+      "sfiRank": 2283,
+      "sfi": 54.7,
+      "perMillion": 30.0
+    },
+    "actually": {
+      "sfiRank": 291,
+      "sfi": 65.28,
+      "perMillion": 337.0
+    },
+    "advice": {
+      "sfiRank": 1040,
+      "sfi": 59.4,
+      "perMillion": 87.0
+    },
+    "almost": {
+      "sfiRank": 307,
+      "sfi": 64.98,
+      "perMillion": 315.0
+    },
+    "already": {
+      "sfiRank": 302,
+      "sfi": 65.02,
+      "perMillion": 318.0
+    },
+    "although": {
+      "sfiRank": 278,
+      "sfi": 65.46,
+      "perMillion": 351.0
+    },
+    "appointment": {
+      "sfiRank": 1839,
+      "sfi": 56.04,
+      "perMillion": 40.0
+    },
+    "available": {
+      "sfiRank": 459,
+      "sfi": 63.42,
+      "perMillion": 220.0
+    },
+    "aware": {
+      "sfiRank": 1039,
+      "sfi": 59.4,
+      "perMillion": 87.0
+    },
+    "background": {
+      "sfiRank": 1223,
+      "sfi": 58.54,
+      "perMillion": 71.0
+    },
+    "brief": {
+      "sfiRank": 1270,
+      "sfi": 58.34,
+      "perMillion": 68.0
+    },
+    "careful": {
+      "sfiRank": 1637,
+      "sfi": 56.84,
+      "perMillion": 48.0
+    },
+    "change": {
+      "sfiRank": 113,
+      "sfi": 69.02,
+      "perMillion": 799.0
+    },
+    "choice": {
+      "sfiRank": 565,
+      "sfi": 62.33,
+      "perMillion": 171.0
+    },
+    "currently": {
+      "sfiRank": 1293,
+      "sfi": 58.27,
+      "perMillion": 67.0
+    },
+    "despite": {
+      "sfiRank": 771,
+      "sfi": 60.94,
+      "perMillion": 124.0
+    },
+    "do": {
+      "sfiRank": 21,
+      "sfi": 78.33,
+      "perMillion": 6802.0
+    },
+    "effort": {
+      "sfiRank": 577,
+      "sfi": 62.22,
+      "perMillion": 167.0
+    },
+    "enough": {
+      "sfiRank": 267,
+      "sfi": 65.6,
+      "perMillion": 363.0
+    },
+    "entire": {
+      "sfiRank": 1185,
+      "sfi": 58.69,
+      "perMillion": 74.0
+    },
+    "eventually": {
+      "sfiRank": 1140,
+      "sfi": 58.93,
+      "perMillion": 78.0
+    },
+    "evidence": {
+      "sfiRank": 592,
+      "sfi": 62.13,
+      "perMillion": 163.0
+    },
+    "feature": {
+      "sfiRank": 635,
+      "sfi": 61.77,
+      "perMillion": 150.0
+    },
+    "for": {
+      "sfiRank": 12,
+      "sfi": 80.01,
+      "perMillion": 10025.0
+    },
+    "former": {
+      "sfiRank": 599,
+      "sfi": 62.1,
+      "perMillion": 162.0
+    },
+    "get": {
+      "sfiRank": 43,
+      "sfi": 74.1,
+      "perMillion": 2573.0
+    },
+    "go": {
+      "sfiRank": 31,
+      "sfi": 75.13,
+      "perMillion": 3260.0
+    },
+    "hardly": {
+      "sfiRank": 1340,
+      "sfi": 58.06,
+      "perMillion": 64.0
+    },
+    "have": {
+      "sfiRank": 8,
+      "sfi": 81.53,
+      "perMillion": 14210.0
+    },
+    "however": {
+      "sfiRank": 203,
+      "sfi": 66.8,
+      "perMillion": 479.0
+    },
+    "information": {
+      "sfiRank": 213,
+      "sfi": 66.62,
+      "perMillion": 459.0
+    },
+    "issue": {
+      "sfiRank": 218,
+      "sfi": 66.56,
+      "perMillion": 453.0
+    },
+    "keep": {
+      "sfiRank": 177,
+      "sfi": 67.41,
+      "perMillion": 551.0
+    },
+    "knowledge": {
+      "sfiRank": 619,
+      "sfi": 61.91,
+      "perMillion": 155.0
+    },
+    "latter": {
+      "sfiRank": 1704,
+      "sfi": 56.56,
+      "perMillion": 45.0
+    },
+    "let": {
+      "sfiRank": 174,
+      "sfi": 67.44,
+      "perMillion": 555.0
+    },
+    "likely": {
+      "sfiRank": 535,
+      "sfi": 62.62,
+      "perMillion": 183.0
+    },
+    "make": {
+      "sfiRank": 48,
+      "sfi": 73.73,
+      "perMillion": 2359.0
+    },
+    "mean": {
+      "sfiRank": 95,
+      "sfi": 70.09,
+      "perMillion": 1021.0
+    },
+    "message": {
+      "sfiRank": 863,
+      "sfi": 60.39,
+      "perMillion": 109.0
+    },
+    "nearly": {
+      "sfiRank": 768,
+      "sfi": 60.96,
+      "perMillion": 125.0
+    },
+    "opportunity": {
+      "sfiRank": 520,
+      "sfi": 62.76,
+      "perMillion": 189.0
+    },
+    "otherwise": {
+      "sfiRank": 1056,
+      "sfi": 59.33,
+      "perMillion": 86.0
+    },
+    "own": {
+      "sfiRank": 129,
+      "sfi": 68.4,
+      "perMillion": 693.0
+    },
+    "perhaps": {
+      "sfiRank": 413,
+      "sfi": 63.91,
+      "perMillion": 246.0
+    },
+    "permission": {
+      "sfiRank": 2414,
+      "sfi": 54.24,
+      "perMillion": 27.0
+    },
+    "previously": {
+      "sfiRank": 1562,
+      "sfi": 57.14,
+      "perMillion": 52.0
+    },
+    "progress": {
+      "sfiRank": 1101,
+      "sfi": 59.12,
+      "perMillion": 82.0
+    },
+    "purpose": {
+      "sfiRank": 735,
+      "sfi": 61.09,
+      "perMillion": 128.0
+    },
+    "quiet": {
+      "sfiRank": 1313,
+      "sfi": 58.21,
+      "perMillion": 66.0
+    },
+    "rather": {
+      "sfiRank": 292,
+      "sfi": 65.27,
+      "perMillion": 336.0
+    },
+    "realize": {
+      "sfiRank": 554,
+      "sfi": 62.46,
+      "perMillion": 176.0
+    },
+    "reason": {
+      "sfiRank": 256,
+      "sfi": 65.83,
+      "perMillion": 383.0
+    },
+    "relationship": {
+      "sfiRank": 502,
+      "sfi": 62.93,
+      "perMillion": 196.0
+    },
+    "reliable": {
+      "sfiRank": 2512,
+      "sfi": 53.91,
+      "perMillion": 25.0
+    },
+    "reply": {
+      "sfiRank": 1108,
+      "sfi": 59.08,
+      "perMillion": 81.0
+    },
+    "request": {
+      "sfiRank": 1011,
+      "sfi": 59.56,
+      "perMillion": 90.0
+    },
+    "roughly": {
+      "sfiRank": 2450,
+      "sfi": 54.12,
+      "perMillion": 26.0
+    },
+    "seem": {
+      "sfiRank": 173,
+      "sfi": 67.5,
+      "perMillion": 562.0
+    },
+    "shelf": {
+      "sfiRank": 2538,
+      "sfi": 53.84,
+      "perMillion": 24.0
+    },
+    "since": {
+      "sfiRank": 191,
+      "sfi": 67.12,
+      "perMillion": 515.0
+    },
+    "still": {
+      "sfiRank": 119,
+      "sfi": 68.76,
+      "perMillion": 752.0
+    },
+    "suddenly": {
+      "sfiRank": 997,
+      "sfi": 59.63,
+      "perMillion": 92.0
+    },
+    "take": {
+      "sfiRank": 59,
+      "sfi": 72.73,
+      "perMillion": 1873.0
+    },
+    "therefore": {
+      "sfiRank": 525,
+      "sfi": 62.72,
+      "perMillion": 187.0
+    },
+    "they": {
+      "sfiRank": 13,
+      "sfi": 79.9,
+      "perMillion": 9764.0
+    },
+    "unless": {
+      "sfiRank": 1005,
+      "sfi": 59.6,
+      "perMillion": 91.0
+    },
+    "whereas": {
+      "sfiRank": 1372,
+      "sfi": 57.96,
+      "perMillion": 62.0
+    },
+    "whole": {
+      "sfiRank": 310,
+      "sfi": 64.95,
+      "perMillion": 313.0
+    },
+    "worth": {
+      "sfiRank": 816,
+      "sfi": 60.64,
+      "perMillion": 116.0
+    },
+    "wrong": {
+      "sfiRank": 575,
+      "sfi": 62.23,
+      "perMillion": 167.0
+    },
+    "yet": {
+      "sfiRank": 311,
+      "sfi": 64.95,
+      "perMillion": 313.0
+    }
+  }
+}
