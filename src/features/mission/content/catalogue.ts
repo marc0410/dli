@@ -1,3 +1,6 @@
+import { batch0251 } from "./batch-0251";
+import { batch0301 } from "./batch-0301";
+import { batch0351 } from "./batch-0351";
 import { senseRules } from "./polysemy";
 import { batch0201 } from "./batch-0201";
 import { batch0177 } from "./batch-0177";
@@ -300,6 +303,9 @@ rows.push(
   ...(batch0127 as Row[]),
   ...(batch0177 as Row[]),
   ...(batch0201 as Row[]),
+  ...(batch0251 as Row[]),
+  ...(batch0301 as Row[]),
+  ...(batch0351 as Row[]),
 );
 
 export const units: Unit[] = rows.map((r, i) => ({
@@ -342,6 +348,10 @@ export const units: Unit[] = rows.map((r, i) => ({
           "go away",
           "get up",
           "break down",
+          "check in",
+          "check out",
+          "grow up",
+          "show up",
         ].includes(r[0])
           ? ("intransitive" as const)
           : [
@@ -349,6 +359,14 @@ export const units: Unit[] = rows.map((r, i) => ({
                 "run out of",
                 "look for",
                 "look after",
+                "get on",
+                "get off",
+                "get into",
+                "get out of",
+                "come across",
+                "go through",
+                "deal with",
+                "get over",
               ].includes(r[0])
             ? ("inseparable" as const)
             : ("separable" as const),
@@ -409,12 +427,56 @@ for (const group of [
   ["m0241", "m0242", "m0243"],
   ["m0244", "m0245"],
   ["m0248", "m0249"],
+  ["m0251", "m0320"],
+  ["m0252", "m0253", "m0254"],
+  ["m0255", "m0256"],
+  ["m0257", "m0258"],
+  ["m0259", "m0260"],
+  ["m0264", "m0265"],
+  ["m0273", "m0382"],
+  ["m0278", "m0280"],
+  ["m0296", "m0393"],
+  ["m0297", "m0298"],
+  ["m0300", "m0394"],
+  ["m0301", "m0302"],
+  ["m0304", "m0305"],
+  ["m0306", "m0307"],
+  ["m0308", "m0309", "m0310"],
+  ["m0311", "m0312", "m0313"],
+  ["m0314", "m0315", "m0316"],
+  ["m0317", "m0318", "m0319"],
+  ["m0321", "m0322", "m0323"],
+  ["m0325", "m0326", "m0327"],
+  ["m0331", "m0332", "m0333", "m0334"],
+  ["m0336", "m0337"],
+  ["m0341", "m0342"],
+  ["m0345", "m0346"],
+  ["m0347", "m0348"],
+  ["m0349", "m0350"],
+  ["m0351", "m0352", "m0353", "m0354"],
+  ["m0362", "m0363", "m0364"],
+  ["m0372", "m0373"],
+  ["m0048", "m0375"],
+  ["m0396", "m0397"],
 ])
   for (const id of group) {
     const u = units.find((u) => u.id === id);
     if (u) u.related = group.filter((x) => x !== id);
   }
 const recycled: Record<string, string[]> = {
+  "m0290-c3-2": ["m0037"],
+  "m0317-c3-2": ["m0232"],
+  "m0389-c3-2": ["m0049"],
+  "m0251-c3-1": ["m0007"],
+  "m0253-c3-1": ["m0007"],
+  "m0258-c3-2": ["m0252"],
+  "m0274-c3-2": ["m0256"],
+  "m0286-c3-1": ["m0007"],
+  "m0306-c3-2": ["m0299"],
+  "m0356-c3-2": ["m0010"],
+  "m0364-c3-2": ["m0007"],
+  "m0370-c3-1": ["m0007"],
+
   "m0201-c3-1": ["m0007"],
   "m0202-c3-2": ["m0082"],
   "m0211-c3-1": ["m0171"],
@@ -428,6 +490,34 @@ const recycled: Record<string, string[]> = {
 for (const e of examples) e.recycledUnitIds = recycled[e.id] ?? [];
 
 for (const [id, prerequisites] of Object.entries({
+  m0253: ["m0252"],
+  m0254: ["m0253"],
+  m0260: ["m0259"],
+  m0302: ["m0301"],
+  m0305: ["m0304"],
+  m0309: ["m0308"],
+  m0310: ["m0309"],
+  m0312: ["m0311"],
+  m0313: ["m0311"],
+  m0314: ["m0310"],
+  m0315: ["m0314"],
+  m0316: ["m0314"],
+  m0318: ["m0317"],
+  m0319: ["m0317"],
+  m0321: ["m0320"],
+  m0325: ["m0324"],
+  m0326: ["m0325"],
+  m0327: ["m0326"],
+  m0332: ["m0331"],
+  m0337: ["m0336"],
+  m0342: ["m0013"],
+  m0343: ["m0139"],
+  m0344: ["m0140"],
+  m0352: ["m0351"],
+  m0354: ["m0353"],
+  m0375: ["m0048"],
+  m0382: ["m0273"],
+  m0397: ["m0396"],
   m0034: ["m0023"],
   m0035: ["m0025"],
   m0036: ["m0023"],

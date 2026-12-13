@@ -62,7 +62,12 @@ test("new quota totals and cumulative content contracts", () => {
       t,
     );
   assert.deepEqual(validateContent(units, examples).errors, []);
-  assert.ok(validateContent(units, examples, 400).errors.length);
+  assert.deepEqual(validateContent(units, examples, 400).errors, []);
+  const incomplete = units.filter((unit) => unit.rank < 400);
+  const incompleteExamples = examples.filter((example) =>
+    incomplete.some((unit) => unit.id === example.unitId),
+  );
+  assert.ok(validateContent(incomplete, incompleteExamples, 400).errors.length);
 });
 test("exposure is not recognition, repeats/hints/skips/uncertain never promote", () => {
   assert.equal(project([], true, settings).stage, "exposed");
@@ -224,6 +229,21 @@ test("literary matching respects word boundaries, pronouns and used-to ambiguity
   const candidates = findCandidates("I am used to working here.", units);
   assert.ok(candidates.some((m) => m.unit.id === "m0041"));
   assert.ok(!candidates.some((m) => m.unit.id === "m0004"));
+  const genericWords = findCandidates(
+    "I have a map and I want it. What is it for?",
+    units,
+  );
+  assert.ok(
+    !genericWords.some((m) =>
+      ["m0322", "m0324", "m0333", "m0340"].includes(m.unit.id),
+    ),
+  );
+  const conditional = findCandidates(
+    "If it rains, we will stay inside.",
+    units,
+  );
+  assert.ok(conditional.some((m) => m.unit.id === "m0308"));
+  assert.ok(!conditional.some((m) => ["m0309", "m0310"].includes(m.unit.id)));
 });
 
 test("recurrent errors return within the next four units while respecting the block limit", () => {

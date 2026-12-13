@@ -46,7 +46,7 @@ Les lots exportés contiennent un checksum et un checkpoint. Ils peuvent être r
 
 ## Travail restant pour satisfaire intégralement les prompts
 
-Le corpus est encore très inférieur à 2 000 unités et 12 000 exemples. Les quotas des paliers 400, 1000 et 2000 ne sont pas remplis. La couverture fréquentielle de toutes les expressions n’est pas établie. La polysémie n’est pas annotée exhaustivement ; les prérequis, formes irrégulières et liens de recyclage restent partiels.
+Le corpus est encore très inférieur à 2 000 unités et 12 000 exemples. Les quotas du palier Core 400 sont remplis (400 unités et 2 400 exemples) ; les paliers 1000 et 2000 restent incomplets. La couverture fréquentielle de toutes les expressions n’est pas établie. La polysémie n’est pas annotée exhaustivement ; les prérequis, formes irrégulières et liens de recyclage restent partiels.
 
 Les lectures aux paliers 200, 400, 1000 et 2000 et les mini-romans restent à rédiger. Il n’existe pas encore de générateur de lectures contrôlé par le vocabulaire réellement acquis. Les tests indépendants ne couvrent que douze premières unités par forme, sans étalonnage psychométrique ni banque de textes aveugles dédiée. Les mesures de couverture sont lexicales sur des échantillons littéraires ; elles ne prouvent pas un pourcentage de compréhension ni la maîtrise des sens.
 

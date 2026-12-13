@@ -3,7 +3,7 @@
   "batches": [
     {
       "path": "docs/mission-content/batches/0001-0050.json",
-      "sha256": "6bfae4d1c853397a84238b6cfdf6fe54668fa8567f53a079c23e6eec0decd7ff",
+      "sha256": "3bb10bbcc442ae20df3eaac7bdd76723f22a9701d8ee36d653b9ad1339527aaf",
       "units": 50
     },
     {
@@ -24,6 +24,21 @@
     {
       "path": "docs/mission-content/batches/0201-0250.json",
       "sha256": "d6c433a4c213c2cf6e9c5d2a5e8c374eaa1326822a00d238968d77cc728f50ee",
+      "units": 50
+    },
+    {
+      "path": "docs/mission-content/batches/0251-0300.json",
+      "sha256": "2fb83a3052a87a7d8603304f1ab8250fa6e016257c9868394e88733376eb61e4",
+      "units": 50
+    },
+    {
+      "path": "docs/mission-content/batches/0301-0350.json",
+      "sha256": "a9319b3cbf21eb2f4820252b27076c22f5a46c57281a57120582b1e6a504a992",
+      "units": 50
+    },
+    {
+      "path": "docs/mission-content/batches/0351-0400.json",
+      "sha256": "4ff556d0bff8e1f316c486ae30c608b8943b9cdaa5ced8b6ab50e314063f2b89",
       "units": 50
     }
   ]

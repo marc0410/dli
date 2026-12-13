@@ -32,6 +32,11 @@
       "sfi": 70.83,
       "perMillion": 1210.0
     },
+    "against": {
+      "sfiRank": 224,
+      "sfi": 66.39,
+      "perMillion": 436.0
+    },
     "allow": {
       "sfiRank": 324,
       "sfi": 64.84,
@@ -127,6 +132,11 @@
       "sfi": 68.94,
       "perMillion": 784.0
     },
+    "beyond": {
+      "sfiRank": 826,
+      "sfi": 60.62,
+      "perMillion": 115.0
+    },
     "brief": {
       "sfiRank": 1270,
       "sfi": 58.34,
@@ -136,6 +146,11 @@
       "sfiRank": 196,
       "sfi": 67.0,
       "perMillion": 502.0
+    },
+    "by": {
+      "sfiRank": 27,
+      "sfi": 76.36,
+      "perMillion": 4323.0
     },
     "call": {
       "sfiRank": 105,
@@ -167,6 +182,11 @@
       "sfi": 72.29,
       "perMillion": 1694.0
     },
+    "consequently": {
+      "sfiRank": 2549,
+      "sfi": 53.8,
+      "perMillion": 24.0
+    },
     "currently": {
       "sfiRank": 1293,
       "sfi": 58.27,
@@ -196,6 +216,11 @@
       "sfiRank": 21,
       "sfi": 78.33,
       "perMillion": 6802.0
+    },
+    "during": {
+      "sfiRank": 182,
+      "sfi": 67.32,
+      "perMillion": 540.0
     },
     "easy": {
       "sfiRank": 408,
@@ -267,6 +292,11 @@
       "sfi": 76.63,
       "perMillion": 4598.0
     },
+    "furthermore": {
+      "sfiRank": 1754,
+      "sfi": 56.36,
+      "perMillion": 43.0
+    },
     "get": {
       "sfiRank": 43,
       "sfi": 74.1,
@@ -326,6 +356,11 @@
       "sfiRank": 213,
       "sfi": 66.62,
       "perMillion": 459.0
+    },
+    "instead": {
+      "sfiRank": 553,
+      "sfi": 62.46,
+      "perMillion": 176.0
     },
     "issue": {
       "sfiRank": 218,
@@ -387,6 +422,11 @@
       "sfi": 60.39,
       "perMillion": 109.0
     },
+    "moreover": {
+      "sfiRank": 1403,
+      "sfi": 57.84,
+      "perMillion": 61.0
+    },
     "nearly": {
       "sfiRank": 768,
       "sfi": 60.96,
@@ -406,6 +446,11 @@
       "sfiRank": 162,
       "sfi": 67.63,
       "perMillion": 580.0
+    },
+    "nevertheless": {
+      "sfiRank": 1560,
+      "sfi": 57.16,
+      "perMillion": 52.0
     },
     "offer": {
       "sfiRank": 237,
@@ -701,6 +746,11 @@
       "sfiRank": 18,
       "sfi": 78.68,
       "perMillion": 7381.0
+    },
+    "within": {
+      "sfiRank": 285,
+      "sfi": 65.4,
+      "perMillion": 347.0
     },
     "without": {
       "sfiRank": 212,
