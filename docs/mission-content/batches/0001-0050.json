@@ -1677,7 +1677,9 @@
         "quotidien"
       ],
       "prerequisites": [],
-      "related": [],
+      "related": [
+        "m0375"
+      ],
       "level": "A2",
       "register": "courant",
       "version": 1,

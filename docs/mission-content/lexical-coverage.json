@@ -11,7 +11,7 @@
       "book": "wuthering-heights",
       "sampleCharacters": 50000,
       "tokens": 8854,
-      "matchedSurfaceTokens": 2220,
+      "matchedSurfaceTokens": 2269,
       "multiwordCandidates": [
         {
           "unitId": "m0004",
@@ -76,6 +76,78 @@
         {
           "unitId": "m0239",
           "matched": "as long as"
+        },
+        {
+          "unitId": "m0255",
+          "matched": "'d better"
+        },
+        {
+          "unitId": "m0256",
+          "matched": "would rather"
+        },
+        {
+          "unitId": "m0262",
+          "matched": "excuse me"
+        },
+        {
+          "unitId": "m0263",
+          "matched": "I'm afraid"
+        },
+        {
+          "unitId": "m0301",
+          "matched": "there were"
+        },
+        {
+          "unitId": "m0305",
+          "matched": "kind of"
+        },
+        {
+          "unitId": "m0306",
+          "matched": "are going to"
+        },
+        {
+          "unitId": "m0314",
+          "matched": "would have"
+        },
+        {
+          "unitId": "m0315",
+          "matched": "should not have"
+        },
+        {
+          "unitId": "m0316",
+          "matched": "could have"
+        },
+        {
+          "unitId": "m0317",
+          "matched": "must have"
+        },
+        {
+          "unitId": "m0318",
+          "matched": "might have"
+        },
+        {
+          "unitId": "m0329",
+          "matched": "as if"
+        },
+        {
+          "unitId": "m0353",
+          "matched": "get into"
+        },
+        {
+          "unitId": "m0359",
+          "matched": "grows\nup"
+        },
+        {
+          "unitId": "m0361",
+          "matched": "I see"
+        },
+        {
+          "unitId": "m0371",
+          "matched": "in advance"
+        },
+        {
+          "unitId": "m0400",
+          "matched": "according to"
         }
       ],
       "grammarComprehension": null
@@ -84,7 +156,7 @@
       "book": "persuasion",
       "sampleCharacters": 50000,
       "tokens": 8777,
-      "matchedSurfaceTokens": 2361,
+      "matchedSurfaceTokens": 2420,
       "multiwordCandidates": [
         {
           "unitId": "m0004",
@@ -141,6 +213,70 @@
         {
           "unitId": "m0215",
           "matched": "gone on"
+        },
+        {
+          "unitId": "m0251",
+          "matched": "be able\nto"
+        },
+        {
+          "unitId": "m0252",
+          "matched": "have to"
+        },
+        {
+          "unitId": "m0256",
+          "matched": "would rather"
+        },
+        {
+          "unitId": "m0264",
+          "matched": "It is a\npity"
+        },
+        {
+          "unitId": "m0301",
+          "matched": "there has been"
+        },
+        {
+          "unitId": "m0306",
+          "matched": "was going to"
+        },
+        {
+          "unitId": "m0314",
+          "matched": "would have"
+        },
+        {
+          "unitId": "m0315",
+          "matched": "should not have"
+        },
+        {
+          "unitId": "m0316",
+          "matched": "could have"
+        },
+        {
+          "unitId": "m0317",
+          "matched": "must have"
+        },
+        {
+          "unitId": "m0318",
+          "matched": "might have"
+        },
+        {
+          "unitId": "m0329",
+          "matched": "as if"
+        },
+        {
+          "unitId": "m0330",
+          "matched": "not only"
+        },
+        {
+          "unitId": "m0353",
+          "matched": "get into"
+        },
+        {
+          "unitId": "m0357",
+          "matched": "deal with"
+        },
+        {
+          "unitId": "m0358",
+          "matched": "got over"
         }
       ],
       "grammarComprehension": null
@@ -149,7 +285,7 @@
       "book": "jane-eyre",
       "sampleCharacters": 50000,
       "tokens": 9041,
-      "matchedSurfaceTokens": 2419,
+      "matchedSurfaceTokens": 2474,
       "multiwordCandidates": [
         {
           "unitId": "m0014",
@@ -210,6 +346,70 @@
         {
           "unitId": "m0238",
           "matched": "even if"
+        },
+        {
+          "unitId": "m0252",
+          "matched": "have to"
+        },
+        {
+          "unitId": "m0256",
+          "matched": "would rather"
+        },
+        {
+          "unitId": "m0301",
+          "matched": "there were"
+        },
+        {
+          "unitId": "m0314",
+          "matched": "would have"
+        },
+        {
+          "unitId": "m0315",
+          "matched": "should have"
+        },
+        {
+          "unitId": "m0317",
+          "matched": "must have"
+        },
+        {
+          "unitId": "m0318",
+          "matched": "might\nhave"
+        },
+        {
+          "unitId": "m0320",
+          "matched": "be allowed to"
+        },
+        {
+          "unitId": "m0321",
+          "matched": "was made to"
+        },
+        {
+          "unitId": "m0329",
+          "matched": "as if"
+        },
+        {
+          "unitId": "m0335",
+          "matched": "the more"
+        },
+        {
+          "unitId": "m0343",
+          "matched": "putting away"
+        },
+        {
+          "unitId": "m0359",
+          "matched": "grow up"
+        },
+        {
+          "unitId": "m0361",
+          "matched": "I see"
+        },
+        {
+          "unitId": "m0367",
+          "matched": "for instance"
+        },
+        {
+          "unitId": "m0372",
+          "matched": "on purpose"
         }
       ],
       "grammarComprehension": null
@@ -218,7 +418,7 @@
       "book": "the-age-of-innocence",
       "sampleCharacters": 50000,
       "tokens": 8732,
-      "matchedSurfaceTokens": 2073,
+      "matchedSurfaceTokens": 2127,
       "multiwordCandidates": [
         {
           "unitId": "m0004",
@@ -287,6 +487,78 @@
         {
           "unitId": "m0240",
           "matched": "In addition"
+        },
+        {
+          "unitId": "m0252",
+          "matched": "have to"
+        },
+        {
+          "unitId": "m0301",
+          "matched": "there were"
+        },
+        {
+          "unitId": "m0305",
+          "matched": "careless\nof"
+        },
+        {
+          "unitId": "m0306",
+          "matched": "were going to"
+        },
+        {
+          "unitId": "m0313",
+          "matched": "if only"
+        },
+        {
+          "unitId": "m0314",
+          "matched": "would have"
+        },
+        {
+          "unitId": "m0315",
+          "matched": "should not have"
+        },
+        {
+          "unitId": "m0316",
+          "matched": "could have"
+        },
+        {
+          "unitId": "m0318",
+          "matched": "might have"
+        },
+        {
+          "unitId": "m0329",
+          "matched": "as if"
+        },
+        {
+          "unitId": "m0330",
+          "matched": "not\nonly"
+        },
+        {
+          "unitId": "m0335",
+          "matched": "the earlier"
+        },
+        {
+          "unitId": "m0345",
+          "matched": "tried\nit on"
+        },
+        {
+          "unitId": "m0351",
+          "matched": "got on"
+        },
+        {
+          "unitId": "m0361",
+          "matched": "I see"
+        },
+        {
+          "unitId": "m0367",
+          "matched": "for instance"
+        },
+        {
+          "unitId": "m0368",
+          "matched": "on the whole"
+        },
+        {
+          "unitId": "m0380",
+          "matched": "no hurry"
         }
       ],
       "grammarComprehension": null
@@ -295,7 +567,7 @@
       "book": "the-great-gatsby",
       "sampleCharacters": 50000,
       "tokens": 9003,
-      "matchedSurfaceTokens": 2363,
+      "matchedSurfaceTokens": 2400,
       "multiwordCandidates": [
         {
           "unitId": "m0004",
@@ -376,6 +648,86 @@
         {
           "unitId": "m0239",
           "matched": "as long\nas"
+        },
+        {
+          "unitId": "m0252",
+          "matched": "have to"
+        },
+        {
+          "unitId": "m0255",
+          "matched": "'d better"
+        },
+        {
+          "unitId": "m0301",
+          "matched": "there were"
+        },
+        {
+          "unitId": "m0305",
+          "matched": "kind of"
+        },
+        {
+          "unitId": "m0306",
+          "matched": "was going to"
+        },
+        {
+          "unitId": "m0315",
+          "matched": "should have"
+        },
+        {
+          "unitId": "m0316",
+          "matched": "could have"
+        },
+        {
+          "unitId": "m0317",
+          "matched": "must have"
+        },
+        {
+          "unitId": "m0318",
+          "matched": "might have"
+        },
+        {
+          "unitId": "m0329",
+          "matched": "as if"
+        },
+        {
+          "unitId": "m0335",
+          "matched": "the less"
+        },
+        {
+          "unitId": "m0342",
+          "matched": "take you down"
+        },
+        {
+          "unitId": "m0343",
+          "matched": "put away"
+        },
+        {
+          "unitId": "m0344",
+          "matched": "bring back"
+        },
+        {
+          "unitId": "m0347",
+          "matched": "worked out"
+        },
+        {
+          "unitId": "m0351",
+          "matched": "Get on"
+        },
+        {
+          "unitId": "m0352",
+          "matched": "getting off"
+        },
+        {
+          "unitId": "m0353",
+          "matched": "getting into"
+        },
+        {
+          "unitId": "m0367",
+          "matched": "for\ninstance"
+        },
+        {
+          "unitId": "m0374",
+          "matched": "in particular"
         }
       ],
       "grammarComprehension": null

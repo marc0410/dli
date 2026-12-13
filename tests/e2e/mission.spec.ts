@@ -294,26 +294,22 @@ test("validated backup restores notes and rejects unsupported versions without d
   ];
   await page.goto("/mission");
   await page.getByText("Sauvegarde locale et import", { exact: true }).click();
-  await page
-    .getByLabel("Choisir une sauvegarde JSON")
-    .setInputFiles({
-      name: "valid.json",
-      mimeType: "application/json",
-      buffer: Buffer.from(JSON.stringify(backup)),
-    });
+  await page.getByLabel("Choisir une sauvegarde JSON").setInputFiles({
+    name: "valid.json",
+    mimeType: "application/json",
+    buffer: Buffer.from(JSON.stringify(backup)),
+  });
   await expect(
     page.getByText("Sauvegarde vérifiée.", { exact: false }),
   ).toBeVisible();
   await page
     .getByRole("button", { name: "Fusionner et reprendre la session importée" })
     .click();
-  await page
-    .getByLabel("Choisir une sauvegarde JSON")
-    .setInputFiles({
-      name: "future.json",
-      mimeType: "application/json",
-      buffer: Buffer.from(JSON.stringify({ ...backup, version: 99 })),
-    });
+  await page.getByLabel("Choisir une sauvegarde JSON").setInputFiles({
+    name: "future.json",
+    mimeType: "application/json",
+    buffer: Buffer.from(JSON.stringify({ ...backup, version: 99 })),
+  });
   await expect(
     page.getByText("version non prise en charge", { exact: false }),
   ).toBeVisible();
@@ -327,18 +323,78 @@ test("validated backup restores notes and rejects unsupported versions without d
   ).toBeVisible();
 });
 
-
-test("new complete batch exposes unit 250 and separability without content errors", async ({ page }) => {
+test("new complete batch exposes unit 250 and separability without content errors", async ({
+  page,
+}) => {
   const errors: string[] = [];
-  page.on("pageerror", e => errors.push(e.message));
+  page.on("pageerror", (e) => errors.push(e.message));
   await page.goto("/mission/library?unit=m0250");
-  await expect(page.getByRole("heading", {name:"through",exact:true})).toBeVisible();
+  await expect(
+    page.getByRole("heading", { name: "through", exact: true }),
+  ).toBeVisible();
   await expect(page.locator("#unit-detail article")).toHaveCount(6);
-  await expect(page.getByText("We walked through the park.", {exact:true})).toBeVisible();
-  await expect(page.getByText("Nous avons traversé le parc à pied.", {exact:true})).toBeVisible();
+  await expect(
+    page.getByText("We walked through the park.", { exact: true }),
+  ).toBeVisible();
+  await expect(
+    page.getByText("Nous avons traversé le parc à pied.", { exact: true }),
+  ).toBeVisible();
   await page.goto("/mission/library?unit=m0216");
-  await expect(page.getByRole("heading", {name:"come back",exact:true})).toBeVisible();
-  await expect(page.locator("#unit-detail").getByText("Construction : intransitive", {exact:false})).toBeVisible();
+  await expect(
+    page.getByRole("heading", { name: "come back", exact: true }),
+  ).toBeVisible();
+  await expect(
+    page
+      .locator("#unit-detail")
+      .getByText("Construction : intransitive", { exact: false }),
+  ).toBeVisible();
   await expect(page.locator("#unit-detail article")).toHaveCount(6);
+  expect(errors).toEqual([]);
+});
+
+test("Core 400 additions load complete bilingual examples across all new batches", async ({
+  page,
+  request,
+}) => {
+  const errors: string[] = [];
+  page.on("pageerror", (error) => errors.push(error.message));
+  for (const [id, canonical, construction] of [
+    ["m0251", "be able to", ""],
+    ["m0339", "whose + nom", ""],
+    ["m0349", "check in", "intransitive"],
+    ["m0355", "come across", "inséparable"],
+    ["m0400", "according to", ""],
+  ]) {
+    const response = await request.get(`/mission/content/${id}`);
+    expect(response.ok()).toBeTruthy();
+    const data = await response.json();
+    const examples = Array.isArray(data) ? data : data.examples;
+    expect(examples).toHaveLength(6);
+    for (const cycle of [1, 2, 3]) {
+      expect(
+        examples.filter(
+          (example: { cycle: number }) => example.cycle === cycle,
+        ),
+      ).toHaveLength(2);
+    }
+    await page.goto(`/mission/library?unit=${id}`);
+    await expect(
+      page.getByRole("heading", { name: canonical, exact: true }),
+    ).toBeVisible();
+    await expect(page.locator("#unit-detail article")).toHaveCount(6);
+    await expect(
+      page.locator("#unit-detail").getByText(examples[0].en, { exact: true }),
+    ).toBeVisible();
+    await expect(
+      page.locator("#unit-detail").getByText(examples[0].fr, { exact: true }),
+    ).toBeVisible();
+    if (construction) {
+      await expect(
+        page
+          .locator("#unit-detail")
+          .getByText(`Construction : ${construction}`, { exact: false }),
+      ).toBeVisible();
+    }
+  }
   expect(errors).toEqual([]);
 });

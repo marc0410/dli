@@ -1,14 +1,18 @@
-# État sauvegardé — 12 décembre 2026
+# État sauvegardé — 13 décembre 2026
 
-- 250 unités distinctes, 1 500 exemples originaux EN/FR, 283 sens annotés.
-- 48 questions indépendantes ; six lectures aux paliers 50 et 100.
-- Onglet Mission 2000 visible dans l’en-tête sur ordinateur et mobile.
-- Validation structurelle : aucune erreur, aucun doublon exact ou quasi-doublon signalé. Révision linguistique humaine en attente pour les 250 unités.
-- Build de production et 17 tests de domaine/stockage réussis ; deux tests navigateur du nouveau lot réussis (ordinateur et mobile). Lint sans erreur, avertissement postcss préexistant.
-- Les paliers Core 400, 1000 et 2000 restent incomplets. Ne pas présenter le parcours comme achevé.
+- 400 unités distinctes, 2 400 exemples originaux EN/FR, 433 sens annotés.
+- Chaque unité contient six exemples : deux par cycle, sur les trois cycles existants.
+- Les douze quotas du Core 400 sont remplis exactement. Les paliers 1000 et 2000 restent incomplets.
+- 48 questions indépendantes ; six lectures aux paliers 50 et 100. Les lectures des paliers supérieurs restent à produire.
+- Onglet Mission 2000 visible dans l’en-tête sur ordinateur et mobile ; nouvelles fiches accessibles dans sa bibliothèque.
+- Validation stricte `npm run content:export -- --target=400` : aucune erreur, aucun doublon exact ou quasi-doublon signalé. Les contrôles automatiques ne remplacent pas la révision linguistique humaine, en attente pour les 400 unités.
+- Build de production et 17 tests de domaine/stockage réussis. Lint sans erreur, avertissement postcss préexistant. 16 tests navigateur des parcours existants réussis sur ordinateur/mobile ; les deux tests du Core 400 réussissent après correction du libellé attendu dans le test (18 scénarios au total). Le build et les 17 tests ont également été relancés avec succès après le resserrement des variantes grammaticales de repérage.
+- Huit exports de 50 unités avec empreintes SHA-256 vérifiées ; prochain rang : 401.
 
 ## Reprise économique
 
-Lire seulement `mission-content/editorial-index.json` pour les formes existantes et les quotas disponibles. Ne pas relire ni régénérer les lots déjà publiés. Le checkpoint et les cinq exports de 50 unités sont dans `mission-content/`.
+Lire `mission-content/editorial-index.json` pour les formes déjà présentes dans toutes les catégories et les quotas disponibles. Ne pas relire ni régénérer les lots déjà publiés. Écrire les ajouts directement dans un fichier de contenu au format existant, avec six contextes bilingues distincts, puis les intégrer dans `catalogue.ts`. Vérifier les sens travaillés, les constructions et la séparabilité avant publication. Utiliser les outils pour les comptages, la détection de doublons, les exports et les statistiques ; ne pas retranscrire le corpus dans la conversation. Regrouper les contrôles après intégration et ne relancer que les contrôles affectés par une correction.
 
-Instruction actuelle de l’utilisateur : chaque nouvelle unité doit être complète, avec six exemples bilingues, deux par cycle. La proposition de référentiel incomplet a été remplacée par cette instruction. Le lot 201–250 contient 50 unités complètes. Arrêter la production à 250 ; attendre une nouvelle instruction avant d’aller plus loin.
+Le checkpoint et les huit exports se trouvent dans `mission-content/`. Les lots 251–300, 301–350 et 351–400 sont complets ; les unités précédentes n’ont pas été régénérées. Les liens pédagogiques, les prérequis et les annotations de recyclage ont été enrichis sans changer les identifiants existants.
+
+Instruction actuelle de l’utilisateur : atteindre 400 unités complètes, rapidement et en préservant le quota. Chaque nouvelle unité doit avoir six exemples bilingues, deux par cycle ; la proposition de référentiel incomplet est abandonnée. Arrêter la production à 400 et attendre une nouvelle instruction avant d’ajouter d’autres unités. Ne pas présenter l’ensemble de la mission 2000 comme achevé.

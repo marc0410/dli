@@ -1,5 +1,5 @@
 {
-  "nextRank": 251,
+  "nextRank": 401,
   "existing": [
     {
       "id": "m0001",
@@ -1500,6 +1500,906 @@
       "rank": 250,
       "canonical": "through",
       "category": "Prépositions et combinaisons"
+    },
+    {
+      "id": "m0251",
+      "rank": 251,
+      "canonical": "be able to",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0252",
+      "rank": 252,
+      "canonical": "have to",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0253",
+      "rank": 253,
+      "canonical": "don't have to",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0254",
+      "rank": 254,
+      "canonical": "mustn't",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0255",
+      "rank": 255,
+      "canonical": "had better",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0256",
+      "rank": 256,
+      "canonical": "would rather",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0257",
+      "rank": 257,
+      "canonical": "too … to",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0258",
+      "rank": 258,
+      "canonical": "enough … to",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0259",
+      "rank": 259,
+      "canonical": "so … that",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0260",
+      "rank": 260,
+      "canonical": "such … that",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0261",
+      "rank": 261,
+      "canonical": "you're welcome",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0262",
+      "rank": 262,
+      "canonical": "excuse me",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0263",
+      "rank": 263,
+      "canonical": "I'm afraid",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0264",
+      "rank": 264,
+      "canonical": "it's a pity",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0265",
+      "rank": 265,
+      "canonical": "what a shame",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0266",
+      "rank": 266,
+      "canonical": "help yourself",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0267",
+      "rank": 267,
+      "canonical": "make yourself at home",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0268",
+      "rank": 268,
+      "canonical": "it's worth it",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0269",
+      "rank": 269,
+      "canonical": "that reminds me",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0270",
+      "rank": 270,
+      "canonical": "as a matter of fact",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0271",
+      "rank": 271,
+      "canonical": "for the time being",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0272",
+      "rank": 272,
+      "canonical": "sooner or later",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0273",
+      "rank": 273,
+      "canonical": "once in a while",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0274",
+      "rank": 274,
+      "canonical": "on second thought",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0275",
+      "rank": 275,
+      "canonical": "all the best",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0276",
+      "rank": 276,
+      "canonical": "under the weather",
+      "category": "Idiomes"
+    },
+    {
+      "id": "m0277",
+      "rank": 277,
+      "canonical": "break the ice",
+      "category": "Idiomes"
+    },
+    {
+      "id": "m0278",
+      "rank": 278,
+      "canonical": "in the same boat",
+      "category": "Idiomes"
+    },
+    {
+      "id": "m0279",
+      "rank": 279,
+      "canonical": "out of the blue",
+      "category": "Idiomes"
+    },
+    {
+      "id": "m0280",
+      "rank": 280,
+      "canonical": "on the same page",
+      "category": "Idiomes"
+    },
+    {
+      "id": "m0281",
+      "rank": 281,
+      "canonical": "the last straw",
+      "category": "Idiomes"
+    },
+    {
+      "id": "m0282",
+      "rank": 282,
+      "canonical": "a long shot",
+      "category": "Idiomes"
+    },
+    {
+      "id": "m0283",
+      "rank": 283,
+      "canonical": "ring a bell",
+      "category": "Idiomes"
+    },
+    {
+      "id": "m0284",
+      "rank": 284,
+      "canonical": "keep an eye on",
+      "category": "Idiomes"
+    },
+    {
+      "id": "m0285",
+      "rank": 285,
+      "canonical": "at the end of the day",
+      "category": "Idiomes"
+    },
+    {
+      "id": "m0286",
+      "rank": 286,
+      "canonical": "make progress",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0287",
+      "rank": 287,
+      "canonical": "do research",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0288",
+      "rank": 288,
+      "canonical": "take notes",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0289",
+      "rank": 289,
+      "canonical": "raise a question",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0290",
+      "rank": 290,
+      "canonical": "reach an agreement",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0291",
+      "rank": 291,
+      "canonical": "meet a deadline",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0292",
+      "rank": 292,
+      "canonical": "make a difference",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0293",
+      "rank": 293,
+      "canonical": "have trouble",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0294",
+      "rank": 294,
+      "canonical": "draw a conclusion",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0295",
+      "rank": 295,
+      "canonical": "solve a problem",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0296",
+      "rank": 296,
+      "canonical": "moreover",
+      "category": "Connecteurs"
+    },
+    {
+      "id": "m0297",
+      "rank": 297,
+      "canonical": "nevertheless",
+      "category": "Connecteurs"
+    },
+    {
+      "id": "m0298",
+      "rank": 298,
+      "canonical": "even so",
+      "category": "Connecteurs"
+    },
+    {
+      "id": "m0299",
+      "rank": 299,
+      "canonical": "instead",
+      "category": "Connecteurs"
+    },
+    {
+      "id": "m0300",
+      "rank": 300,
+      "canonical": "as a result",
+      "category": "Connecteurs"
+    },
+    {
+      "id": "m0301",
+      "rank": 301,
+      "canonical": "there is / there are",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0302",
+      "rank": 302,
+      "canonical": "there seems to be",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0303",
+      "rank": 303,
+      "canonical": "it takes … to",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0304",
+      "rank": 304,
+      "canonical": "it is … to",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0305",
+      "rank": 305,
+      "canonical": "it is … of someone to",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0306",
+      "rank": 306,
+      "canonical": "be going to",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0307",
+      "rank": 307,
+      "canonical": "be + -ing (arrangement futur)",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0308",
+      "rank": 308,
+      "canonical": "if + présent, will",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0309",
+      "rank": 309,
+      "canonical": "if + prétérit, would",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0310",
+      "rank": 310,
+      "canonical": "if + past perfect, would have",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0311",
+      "rank": 311,
+      "canonical": "wish + prétérit",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0312",
+      "rank": 312,
+      "canonical": "wish + would",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0313",
+      "rank": 313,
+      "canonical": "if only",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0314",
+      "rank": 314,
+      "canonical": "would have + participe passé",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0315",
+      "rank": 315,
+      "canonical": "should have + participe passé",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0316",
+      "rank": 316,
+      "canonical": "could have + participe passé",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0317",
+      "rank": 317,
+      "canonical": "must have + participe passé",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0318",
+      "rank": 318,
+      "canonical": "might have + participe passé",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0319",
+      "rank": 319,
+      "canonical": "can't have + participe passé",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0320",
+      "rank": 320,
+      "canonical": "be allowed to",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0321",
+      "rank": 321,
+      "canonical": "be made to",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0322",
+      "rank": 322,
+      "canonical": "have something done",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0323",
+      "rank": 323,
+      "canonical": "let someone do",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0324",
+      "rank": 324,
+      "canonical": "want someone to",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0325",
+      "rank": 325,
+      "canonical": "ask someone to",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0326",
+      "rank": 326,
+      "canonical": "tell someone to",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0327",
+      "rank": 327,
+      "canonical": "remind someone to",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0328",
+      "rank": 328,
+      "canonical": "prevent someone from",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0329",
+      "rank": 329,
+      "canonical": "as if",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0330",
+      "rank": 330,
+      "canonical": "not only … but also",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0331",
+      "rank": 331,
+      "canonical": "either … or",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0332",
+      "rank": 332,
+      "canonical": "neither … nor",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0333",
+      "rank": 333,
+      "canonical": "both … and",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0334",
+      "rank": 334,
+      "canonical": "whether … or",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0335",
+      "rank": 335,
+      "canonical": "the more … the more",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0336",
+      "rank": 336,
+      "canonical": "as … as",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0337",
+      "rank": 337,
+      "canonical": "not as … as",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0338",
+      "rank": 338,
+      "canonical": "prefer … to",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0339",
+      "rank": 339,
+      "canonical": "whose + nom",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0340",
+      "rank": 340,
+      "canonical": "what + proposition (relative)",
+      "category": "Structures grammaticales"
+    },
+    {
+      "id": "m0341",
+      "rank": 341,
+      "canonical": "set up",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0342",
+      "rank": 342,
+      "canonical": "take down",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0343",
+      "rank": 343,
+      "canonical": "put away",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0344",
+      "rank": 344,
+      "canonical": "bring back",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0345",
+      "rank": 345,
+      "canonical": "try on",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0346",
+      "rank": 346,
+      "canonical": "try out",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0347",
+      "rank": 347,
+      "canonical": "work out",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0348",
+      "rank": 348,
+      "canonical": "sort out",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0349",
+      "rank": 349,
+      "canonical": "check in",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0350",
+      "rank": 350,
+      "canonical": "check out",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0351",
+      "rank": 351,
+      "canonical": "get on",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0352",
+      "rank": 352,
+      "canonical": "get off",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0353",
+      "rank": 353,
+      "canonical": "get into",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0354",
+      "rank": 354,
+      "canonical": "get out of",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0355",
+      "rank": 355,
+      "canonical": "come across",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0356",
+      "rank": 356,
+      "canonical": "go through",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0357",
+      "rank": 357,
+      "canonical": "deal with",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0358",
+      "rank": 358,
+      "canonical": "get over",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0359",
+      "rank": 359,
+      "canonical": "grow up",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0360",
+      "rank": 360,
+      "canonical": "show up",
+      "category": "Phrasal verbs"
+    },
+    {
+      "id": "m0361",
+      "rank": 361,
+      "canonical": "I see",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0362",
+      "rank": 362,
+      "canonical": "I suppose so",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0363",
+      "rank": 363,
+      "canonical": "I don't think so",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0364",
+      "rank": 364,
+      "canonical": "I'm not sure",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0365",
+      "rank": 365,
+      "canonical": "as far as I'm concerned",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0366",
+      "rank": 366,
+      "canonical": "to some extent",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0367",
+      "rank": 367,
+      "canonical": "for instance",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0368",
+      "rank": 368,
+      "canonical": "on the whole",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0369",
+      "rank": 369,
+      "canonical": "in the meantime",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0370",
+      "rank": 370,
+      "canonical": "in the long run",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0371",
+      "rank": 371,
+      "canonical": "in advance",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0372",
+      "rank": 372,
+      "canonical": "on purpose",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0373",
+      "rank": 373,
+      "canonical": "by mistake",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0374",
+      "rank": 374,
+      "canonical": "in particular",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0375",
+      "rank": 375,
+      "canonical": "at most",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0376",
+      "rank": 376,
+      "canonical": "more or less",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0377",
+      "rank": 377,
+      "canonical": "not necessarily",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0378",
+      "rank": 378,
+      "canonical": "it doesn't matter",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0379",
+      "rank": 379,
+      "canonical": "let me know",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0380",
+      "rank": 380,
+      "canonical": "no hurry",
+      "category": "Expressions quotidiennes"
+    },
+    {
+      "id": "m0381",
+      "rank": 381,
+      "canonical": "peace of mind",
+      "category": "Idiomes"
+    },
+    {
+      "id": "m0382",
+      "rank": 382,
+      "canonical": "once in a blue moon",
+      "category": "Idiomes"
+    },
+    {
+      "id": "m0383",
+      "rank": 383,
+      "canonical": "spill the beans",
+      "category": "Idiomes"
+    },
+    {
+      "id": "m0384",
+      "rank": 384,
+      "canonical": "hit the nail on the head",
+      "category": "Idiomes"
+    },
+    {
+      "id": "m0385",
+      "rank": 385,
+      "canonical": "back to square one",
+      "category": "Idiomes"
+    },
+    {
+      "id": "m0386",
+      "rank": 386,
+      "canonical": "call it a day",
+      "category": "Idiomes"
+    },
+    {
+      "id": "m0387",
+      "rank": 387,
+      "canonical": "better late than never",
+      "category": "Idiomes"
+    },
+    {
+      "id": "m0388",
+      "rank": 388,
+      "canonical": "a blessing in disguise",
+      "category": "Idiomes"
+    },
+    {
+      "id": "m0389",
+      "rank": 389,
+      "canonical": "bite the bullet",
+      "category": "Idiomes"
+    },
+    {
+      "id": "m0390",
+      "rank": 390,
+      "canonical": "pay a fine",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0391",
+      "rank": 391,
+      "canonical": "keep a record",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0392",
+      "rank": 392,
+      "canonical": "make an appointment",
+      "category": "Collocations"
+    },
+    {
+      "id": "m0393",
+      "rank": 393,
+      "canonical": "furthermore",
+      "category": "Connecteurs"
+    },
+    {
+      "id": "m0394",
+      "rank": 394,
+      "canonical": "consequently",
+      "category": "Connecteurs"
+    },
+    {
+      "id": "m0395",
+      "rank": 395,
+      "canonical": "during",
+      "category": "Prépositions et combinaisons"
+    },
+    {
+      "id": "m0396",
+      "rank": 396,
+      "canonical": "by",
+      "category": "Prépositions et combinaisons"
+    },
+    {
+      "id": "m0397",
+      "rank": 397,
+      "canonical": "within",
+      "category": "Prépositions et combinaisons"
+    },
+    {
+      "id": "m0398",
+      "rank": 398,
+      "canonical": "against",
+      "category": "Prépositions et combinaisons"
+    },
+    {
+      "id": "m0399",
+      "rank": 399,
+      "canonical": "beyond",
+      "category": "Prépositions et combinaisons"
+    },
+    {
+      "id": "m0400",
+      "rank": 400,
+      "canonical": "according to",
+      "category": "Prépositions et combinaisons"
     }
   ],
   "remainingQuotas": [
@@ -1511,45 +2411,45 @@
     },
     {
       "category": "Phrasal verbs",
-      "to400": 20,
-      "to1000": 70,
-      "to2000": 120
+      "to400": 0,
+      "to1000": 50,
+      "to2000": 100
     },
     {
       "category": "Expressions quotidiennes",
-      "to400": 35,
-      "to1000": 125,
-      "to2000": 225
-    },
-    {
-      "category": "Structures grammaticales",
-      "to400": 50,
-      "to1000": 110,
+      "to400": 0,
+      "to1000": 90,
       "to2000": 190
     },
     {
+      "category": "Structures grammaticales",
+      "to400": 0,
+      "to1000": 60,
+      "to2000": 140
+    },
+    {
       "category": "Collocations",
-      "to400": 13,
-      "to1000": 63,
-      "to2000": 133
+      "to400": 0,
+      "to1000": 50,
+      "to2000": 120
     },
     {
       "category": "Idiomes",
-      "to400": 19,
-      "to1000": 49,
-      "to2000": 99
+      "to400": 0,
+      "to1000": 30,
+      "to2000": 80
     },
     {
       "category": "Connecteurs",
-      "to400": 7,
-      "to1000": 32,
-      "to2000": 62
+      "to400": 0,
+      "to1000": 25,
+      "to2000": 55
     },
     {
       "category": "Prépositions et combinaisons",
-      "to400": 6,
-      "to1000": 26,
-      "to2000": 56
+      "to400": 0,
+      "to1000": 20,
+      "to2000": 50
     },
     {
       "category": "Adjectifs",
